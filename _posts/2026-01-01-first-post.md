@@ -10,7 +10,7 @@ title: "关于这个译文博客"
 
 这里将陆续发布我的译文、阅读札记与相关资料。
 
-![示例图](/assets/images/PixPin_ .png)
+![示例图](/assets/images/illustration-01.png)
 
 
 ## 译文说明
