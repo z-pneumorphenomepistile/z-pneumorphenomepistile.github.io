@@ -9,6 +9,33 @@
   <meta name="description"
         content="{{ page.description | default: site.description | escape }}">
 
+      #markdown-toc {
+      margin: 0 0 32px;
+      padding: 18px 24px;
+      border-left: 2px solid #dddddd;
+      background: #fafafa;
+      list-style: none;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    #markdown-toc ul {
+      margin: 6px 0;
+      padding-left: 20px;
+      list-style: none;
+    }
+
+    #markdown-toc li {
+      margin: 6px 0;
+    }
+
+    #markdown-toc a {
+      text-decoration: none;
+    }
+
+    #markdown-toc a:hover {
+      text-decoration: underline;
+    }
   <style>
     * {
       box-sizing: border-box;
