@@ -2,27 +2,140 @@
 layout: default
 ---
 
-<h1>{{ site.title | escape }}</h1>
-<p>{{ site.description | escape }}</p>
+<style>
+  .home-intro {
+    padding: 12px 0 52px;
+  }
 
-<section style="margin-top: 48px;">
-  <h2>译文</h2>
+  .home-intro h1 {
+    margin: 0 0 18px;
+    font-size: clamp(32px, 5vw, 42px);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  .home-intro p {
+    margin: 0;
+    color: #777777;
+    font-size: 15px;
+  }
+
+  .archive-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #dddddd;
+  }
+
+  .archive-heading h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .archive-heading span {
+    color: #888888;
+    font-size: 12px;
+  }
+
+  .home-posts {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .home-posts li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 24px;
+    align-items: baseline;
+    padding: 24px 0;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .home-post-title {
+    font-size: 18px;
+    line-height: 1.6;
+    text-decoration: none;
+  }
+
+  .home-post-title:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
+
+  .home-post-author {
+    margin: 8px 0 0;
+    color: #888888;
+    font-size: 13px;
+  }
+
+  .home-posts time {
+    color: #888888;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .home-empty {
+    padding: 24px 0;
+    color: #888888;
+    font-size: 14px;
+  }
+
+  @media (max-width: 600px) {
+    .home-intro {
+      padding-bottom: 36px;
+    }
+
+    .home-posts li {
+      grid-template-columns: 1fr;
+      gap: 8px;
+      padding: 20px 0;
+    }
+
+    .home-post-title {
+      font-size: 17px;
+    }
+  }
+</style>
+
+<section class="home-intro">
+  <h1>{{ site.title | escape }}</h1>
+  <p>{{ site.description | escape }}</p>
+</section>
+
+<section aria-labelledby="archive-title">
+  <div class="archive-heading">
+    <h2 id="archive-title">文章</h2>
+    <span>{{ site.posts.size }} 篇</span>
+  </div>
 
   {% if site.posts.size > 0 %}
-    <ul style="list-style: none; padding: 0;">
+    <ul class="home-posts">
       {% for post in site.posts %}
-        <li style="margin-bottom: 28px;">
-          <a href="{{ post.url | relative_url }}">
-            {{ post.title | escape }}
-          </a>
+        <li>
+          <div>
+            <a class="home-post-title"
+               href="{{ post.url | relative_url }}">
+              {{ post.title | escape }}
+            </a>
 
-          <div style="font-size: 13px; color: #777777;">
-            {{ post.date | date: "%Y.%m.%d" }}
+            {% if post.author %}
+              <p class="home-post-author">
+                {{ post.author | escape }}
+              </p>
+            {% endif %}
           </div>
+
+          <time datetime="{{ post.date | date_to_xmlschema }}">
+            {{ post.date | date: "%Y.%m.%d" }}
+          </time>
         </li>
       {% endfor %}
     </ul>
   {% else %}
-    <p style="color: #777777;">第一篇译文正在整理中。</p>
+    <p class="home-empty">第一篇译文正在整理中。</p>
   {% endif %}
 </section>
