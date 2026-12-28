@@ -71,9 +71,15 @@
 </head>
 
 <body>
-  <header>
+   <header>
     <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-    <a href="{{ '/' | relative_url }}">文章</a>
+
+    <nav aria-label="主导航">
+      <a href="{{ '/' | relative_url }}">文章</a>
+      <a href="{{ '/about/' | relative_url }}" style="margin-left: 24px;">
+        关于
+      </a>
+    </nav>
   </header>
 
   <main>
