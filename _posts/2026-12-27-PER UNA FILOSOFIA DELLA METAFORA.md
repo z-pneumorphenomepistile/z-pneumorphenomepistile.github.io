@@ -2,7 +2,8 @@
 layout: post
 title: "迈向一种隐喻的哲学"
 author: "恩佐·梅兰德里（Enzo Melandri）"
-translator: "ChatGPT，无校对。本著作之版权属于原作者本人及相关单位。该机翻译稿仅作最泛泛的普及之用，不用于商业用途；勿要将该译稿内容径直用于正式的学术发表之上，勿要稗贩章句、窜易首尾、以眩有司。若原作者本人或相关单位有任何不便，即行删除。"
+translator: "ChatGPT，无校对"
+translation_note: "本著作之版权属于原作者本人及相关单位。该机翻译稿仅作最泛泛的普及之用，不用于商业用途；勿要将该译稿内容径直用于正式的学术发表之上，勿要稗贩章句、窜易首尾、以眩有司。若原作者本人或相关单位有任何不便，即行删除。"
 source_title: "Enzo Melandri, “Per una filosofia della metafora”, introduzione a Hans Blumenberg, *Paradigmi per una metaforologia*, traduzione italiana a cura di Maria Vittoria Serra Hansberg, Bologna: Il Mulino, collana «Collezione di testi e di studi. Filosofia», 1969, pp. VII‑XIV."
 source_url: "https://welib.gl/slow_download/6a447831c62c92cf1fb103e67ed6129d/0/0"
 ---
