@@ -5,32 +5,34 @@ layout: default
 <article>
   <h1>{{ page.title | escape }}</h1>
 
-  <div style="color: #777777; font-size: 14px; margin-bottom: 40px;">
+  <div style="color: #777777; font-size: 14px;">
     <p>
-      发布日期：{{ page.date | date: "%Y.%m.%d" }}
+      <strong>发布日期：</strong>
+      {{ page.date | date: "%Y.%m.%d" }}
     </p>
 
     {% if page.author %}
       <p>
-        原作者：{{ page.author | escape }}
+        <strong>原作者：</strong>
+        {{ page.author | escape }}
       </p>
     {% endif %}
 
     {% if page.translator %}
       <p>
-        译者：{{ page.translator | escape }}
+        <strong>译者：</strong>
+        {{ page.translator | escape }}
       </p>
     {% endif %}
 
     {% if page.source_title %}
-      <p>
-        原文出处：{{ page.source_title | escape }}
-      </p>
+      {% assign source_line = "**原文出处：** " | append: page.source_title %}
+      {{ source_line | markdownify }}
     {% endif %}
 
     {% if page.source_url and page.source_url != "" %}
       <p>
-        原文链接：
+        <strong>原文链接：</strong>
         <a href="{{ page.source_url | escape }}">
           {{ page.source_url | escape }}
         </a>
@@ -39,10 +41,13 @@ layout: default
 
     {% if page.translation_note and page.translation_note != "" %}
       <p>
-        译文说明：{{ page.translation_note | escape }}
+        <strong>译文说明：</strong>
+        {{ page.translation_note | escape }}
       </p>
     {% endif %}
   </div>
+
+  <hr style="border: 0; border-top: 1px solid #dddddd; margin: 40px 0;">
 
   <div>
     {{ content }}
