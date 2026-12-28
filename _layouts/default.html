@@ -166,13 +166,69 @@
       text-align: left;
     }
 
+    /* 正文中的脚注标记：显示为粗体【1】 */
+
+    sup[id^="fnref:"] {
+      vertical-align: baseline;
+      font-size: 1em;
+      line-height: inherit;
+    }
+
+    a.footnote {
+      color: #222222;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a.footnote::before {
+      content: "【";
+    }
+
+    a.footnote::after {
+      content: "】";
+    }
+
+    a.footnote:hover {
+      text-decoration: underline;
+    }
+
+    /* 文章底部的注释列表 */
+
     .footnotes {
       margin-top: 48px;
       padding-top: 20px;
       border-top: 1px solid #dddddd;
       color: #666666;
-      font-size: 13px;
+      font-size: 14px;
     }
+
+    .footnotes > ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: footnote-number;
+    }
+
+    .footnotes > ol > li {
+      position: relative;
+      margin: 16px 0;
+      padding-left: 3.5em;
+      counter-increment: footnote-number;
+    }
+
+    .footnotes > ol > li::before {
+      content: "【" counter(footnote-number) "】";
+      position: absolute;
+      left: 0;
+      color: #222222;
+      font-weight: 700;
+    }
+
+    .footnotes > ol > li > p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 文章目录 */
 
     #markdown-toc {
       margin: 0 0 32px;
