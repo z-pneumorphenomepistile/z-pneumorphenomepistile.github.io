@@ -1,0 +1,20 @@
+---
+layout: null
+permalink: /search.json
+---
+[
+{% for post in site.posts %}
+  {% capture searchable %}
+    {{ post.title }}
+    {{ post.author }}
+    {{ post.translator }}
+    {{ post.source_title }}
+    {{ post.translation_note }}
+    {{ post.content | markdownify | strip_html }}
+  {% endcapture %}
+  {
+    "url": {{ post.url | relative_url | jsonify }},
+    "text": {{ searchable | normalize_whitespace | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]
