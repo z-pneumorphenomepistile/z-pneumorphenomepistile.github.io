@@ -20,6 +20,45 @@ layout: default
     font-size: 15px;
   }
 
+  .home-search {
+    margin-bottom: 36px;
+  }
+
+  .home-search label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+
+  .home-search input {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dddddd;
+    border-radius: 0;
+    background: #ffffff;
+    color: #262626;
+    font: inherit;
+    font-size: 15px;
+    appearance: none;
+  }
+
+  .home-search input:focus {
+    border-color: #777777;
+    outline: 2px solid #eeeeee;
+    outline-offset: 2px;
+  }
+
+  .home-search input::placeholder {
+    color: #999999;
+  }
+
+  .search-status {
+    margin: 10px 0 0;
+    color: #888888;
+    font-size: 12px;
+  }
+
   .archive-heading {
     display: flex;
     justify-content: space-between;
@@ -52,6 +91,10 @@ layout: default
     align-items: baseline;
     padding: 24px 0;
     border-bottom: 1px solid #eeeeee;
+  }
+
+  .home-posts li[hidden] {
+    display: none;
   }
 
   .home-post-title {
@@ -106,16 +149,32 @@ layout: default
   <p>{{ site.description | escape }}</p>
 </section>
 
+<div class="home-search" role="search">
+  <label for="article-search">检索文章</label>
+
+  <input
+    id="article-search"
+    type="search"
+    placeholder="输入标题、作者或正文关键词……"
+    aria-controls="article-list"
+    aria-describedby="search-status"
+    autocomplete="off">
+
+  <p id="search-status" class="search-status" role="status">
+    输入即检索，清空后显示全部文章。
+  </p>
+</div>
+
 <section aria-labelledby="archive-title">
   <div class="archive-heading">
     <h2 id="archive-title">文章</h2>
-    <span>{{ site.posts.size }} 篇</span>
+    <span id="article-count">{{ site.posts.size }} 篇</span>
   </div>
 
   {% if site.posts.size > 0 %}
-    <ul class="home-posts">
+    <ul id="article-list" class="home-posts">
       {% for post in site.posts %}
-        <li>
+        <li data-post-url="{{ post.url | relative_url | escape }}">
           <div>
             <a class="home-post-title"
                href="{{ post.url | relative_url }}">
@@ -139,3 +198,109 @@ layout: default
     <p class="home-empty">第一篇译文正在整理中。</p>
   {% endif %}
 </section>
+
+<script>
+  (() => {
+    const input = document.getElementById("article-search");
+    const status = document.getElementById("search-status");
+    const count = document.getElementById("article-count");
+    const rows = Array.from(
+      document.querySelectorAll("#article-list > li")
+    );
+
+    const indexUrl = {{ '/search.json' | relative_url | jsonify }};
+    let indexPromise = null;
+    let requestId = 0;
+
+    function loadIndex() {
+      if (!indexPromise) {
+        indexPromise = fetch(indexUrl, { cache: "no-cache" })
+          .then(response => {
+            if (!response.ok) {
+              throw new Error("无法加载检索数据");
+            }
+            return response.json();
+          })
+          .then(posts => {
+            return new Map(
+              posts.map(post => [
+                post.url,
+                String(post.text || "").toLowerCase()
+              ])
+            );
+          })
+          .catch(error => {
+            indexPromise = null;
+            throw error;
+          });
+      }
+
+      return indexPromise;
+    }
+
+    function showAll() {
+      rows.forEach(row => {
+        row.hidden = false;
+      });
+      count.textContent = rows.length + " 篇";
+    }
+
+    async function search() {
+      const currentRequest = ++requestId;
+      const query = input.value.trim().toLowerCase();
+
+      if (!query) {
+        showAll();
+        status.textContent = "输入即检索，清空后显示全部文章。";
+        return;
+      }
+
+      status.textContent = "正在检索……";
+
+      try {
+        const index = await loadIndex();
+
+        if (currentRequest !== requestId) {
+          return;
+        }
+
+        const keywords = query.split(/\s+/);
+        let matches = 0;
+
+        rows.forEach(row => {
+          const text = index.get(row.dataset.postUrl) || "";
+          const matched = keywords.every(word => text.includes(word));
+
+          row.hidden = !matched;
+
+          if (matched) {
+            matches += 1;
+          }
+        });
+
+        count.textContent = matches + " 篇";
+
+        status.textContent = matches > 0
+          ? "找到 " + matches + " 篇文章。清空输入框可恢复全部文章。"
+          : "没有找到匹配的文章，请换一个关键词。";
+      } catch (error) {
+        if (currentRequest !== requestId) {
+          return;
+        }
+
+        showAll();
+        status.textContent =
+          "暂时无法加载检索数据，已显示全部文章。请稍后重新输入关键词。";
+      }
+    }
+
+    input.addEventListener("input", search);
+
+    input.addEventListener("keydown", event => {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        search();
+      }
+    });
+  })();
+</script>
