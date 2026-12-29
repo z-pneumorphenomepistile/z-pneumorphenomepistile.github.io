@@ -44,9 +44,13 @@ The transforming influence of climate is recognized by Polybius, who expatiates 
 
 波利比乌斯（Polybius）认识到了气候使人发生变化的影响，并详加论述“气候所造成的差异”（αἱ ἐκ τοῦ περιέχοντος διαφοραί；hai ek tou periechontos diaphorai）；泰奥弗拉斯托斯（Theophrastus）的《植物研究》（Enquiry into Plants，第VIII卷，第vii章，第6节）中则有这样的说法：“对于生长和营养，气候（ἡ τοῦ ἀέρος κρᾶσις；hē tou aeros krasis：字面意思是‘空气的混合’）是最重要的因素……而当地盛行怎样的空气和风，也同样大有影响（αἱ χῶραι διαφέρουσι . . . καὶ τῷ ἀέρι περιέχοντι καὶ τοῖς πνεύμασιν；hai chōrai diapherousi . . . kai tōi aeri periechonti kai tois pneumasin：‘各地……还因周围的空气和风而有所不同’）。”盖伦（Galen）在论及波塞多尼奥斯（Poseidonius）关于自然（气候）对人的影响的观点时（《论希波克拉底和柏拉图的学说》（De placitis Hippocratis et Platonis），Iwan Müller编，第I卷，442页），引述这位哲学家在其《相术》（φυσιογνωμονία；physiognōmonia）中的话说（我引的是十六世纪的拉丁语译本）：
 
-atque enim terras si spectes, non paulum mores hominum inter se differre timiditate et audacia vel voluptatis et laboris studio, cum affectus animi motiones semper corporis sequantur habitum, qui ex aeris ambientis temperatione (ἐκ τῆς κατὰ τὸ περιέχον κράσεως).
+> atque enim terras si spectes, non paulum mores hominum inter se differre timiditate et audacia vel voluptatis et laboris studio, cum affectus animi motiones semper corporis sequantur habitum, qui ex aeris ambientis temperatione (ἐκ τῆς κατὰ τὸ περιέχον κράσεως).
 
-确实，倘若考察各个地区，就会看到人们的性情彼此差异甚大，无论在胆怯与勇敢方面，还是在对享乐与劳作的爱好方面，因为心灵的情感和活动总是随从身体的状态，而身体的状态则来自周围空气的调和（atque enim terras si spectes, non paulum mores hominum inter se differre timiditate et audacia vel voluptatis et laboris studio, cum affectus animi motiones semper corporis sequantur habitum, qui ex aeris ambientis temperatione (ἐκ τῆς κατὰ τὸ περιέχον κράσεως).；ἐκ τῆς κατὰ τὸ περιέχον κράσεως，ek tēs kata to periechon kraseōs，意为“出于周围环境的调和”）。
+<!-- 引文段落结束 -->
+
+> 确实，倘若考察各个地区，就会看到人们的性情彼此差异甚大，无论在胆怯与勇敢方面，还是在对享乐与劳作的爱好方面，因为心灵的情感和活动总是随从身体的状态，而身体的状态则来自周围空气的调和（atque enim terras si spectes, non paulum mores hominum inter se differre timiditate et audacia vel voluptatis et laboris studio, cum affectus animi motiones semper corporis sequantur habitum, qui ex aeris ambientis temperatione (ἐκ τῆς κατὰ τὸ περιέχον κράσεως).；ἐκ τῆς κατὰ τὸ περιέχον κράσεως，ek tēs kata to periechon kraseōs，意为“出于周围环境的调和”）。
+
+<!-- 引文段落结束 -->
 
 (Cf. also Strabo II, 3, 6: ‘Indos Aethiopibus praestare . . . quia robustiores sint minusque aeris siccitate adusti.’) In Aristotle too (Περὶ ζῴων γενέσεως, p. 782, B31) we are told that ὁ ἀὴρ ὁ περιέχων is the causative factor of the ‘dampness’ of the Scythians and Thracians, and the ‘dryness’ of the Ethiopians: the Greeks, living between the colder regions of the Europeans and the warmer clime of the Asiatics, possess a μέσον of disposition—falling neither into the extreme of courage and too little thought (a European trait) nor into that of thoughtfulness mixed with cowardice (characteristic of the Asiatics). Here we have a clear anticipation of Montesquieu’s theory of the influence of climate (or nature) on both the body and mind of man.[^n2]
 
@@ -60,17 +64,25 @@ In the examples just above the ‘air’ in question is less akin to ‘climate�
 
 在上面这些例子中，所说的‘空气’与其说近于‘气候’，不如说近于‘空间’。而实际上，我们最容易见到‘环绕者’（τὸ περιέχον；to periechon）一词用于后一种关联。例如，阿那克西曼德（Anaximander）教导我们（据残篇11，即希波吕托斯（Hippolytus）的《驳异端》（refutatio），载狄尔斯（Diels）编《前苏格拉底哲学家残篇》（Fragmente der Vorsokratiker），第16页）：
 
-ἀρχὴν . . . τῶν ὄντων φύσιν τινα τοῦ ἀπείρου, ἐξ ἧς γίνεσθαι τοὺς οὐρανοὺς καὶ τοὺς ἐν αὐτοῖς κόσμους, ταύτην δ’ ἀΐδιον εἶναι καὶ ἀγήρω, ἣν καὶ πάντας περιέχειν
+> ἀρχὴν . . . τῶν ὄντων φύσιν τινα τοῦ ἀπείρου, ἐξ ἧς γίνεσθαι τοὺς οὐρανοὺς καὶ τοὺς ἐν αὐτοῖς κόσμους, ταύτην δ’ ἀΐδιον εἶναι καὶ ἀγήρω, ἣν καὶ πάντας περιέχειν
 
-万物的本原……是某种无限的本性，诸天以及其中的诸世界从它生成；它永恒而不衰老，而且包容着这一切。（ἀρχὴν . . . τῶν ὄντων φύσιν τινα τοῦ ἀπείρου, ἐξ ἧς γίνεσθαι τοὺς οὐρανοὺς καὶ τοὺς ἐν αὐτοῖς κόσμους, ταύτην δ’ ἀΐδιον εἶναι καὶ ἀγήρω, ἣν καὶ πάντας περιέχειν；archēn . . . tōn ontōn physin tina tou apeirou, ex hēs ginesthai tous ouranous kai tous en autois kosmous, tautēn d’ aidion einai kai agērō, hēn kai pantas periechein）
+<!-- 引文段落结束 -->
+
+> 万物的本原……是某种无限的本性，诸天以及其中的诸世界从它生成；它永恒而不衰老，而且包容着这一切。（ἀρχὴν . . . τῶν ὄντων φύσιν τινα τοῦ ἀπείρου, ἐξ ἧς γίνεσθαι τοὺς οὐρανοὺς καὶ τοὺς ἐν αὐτοῖς κόσμους, ταύτην δ’ ἀΐδιον εἶναι καὶ ἀγήρω, ἣν καὶ πάντας περιέχειν；archēn . . . tōn ontōn physin tina tou apeirou, ex hēs ginesthai tous ouranous kai tous en autois kosmous, tautēn d’ aidion einai kai agērō, hēn kai pantas periechein）
+
+<!-- 引文段落结束 -->
 
 ‘the worlds are born of the infinite space that contains them all.’ (Aristotle will repeat, ibid., p. 7, αὕτη ἀρχή, the ultimate genesis of the infinite, τῶν ἄλλων εἶναι [ἀρχὴν] καὶ περιέχειν πάντα καὶ πάντα κυβερνᾶν.) And then, in accordance with his theory of the birth of the worlds by ‘detachment’ from the infinite (fragment 10, Diels, ibid.) Anaximander continues:
 
 ‘诸世界诞生于那包容着它们全体的无限空间。’（亚里士多德（Aristotle）后来也会重申，同上，第7页：‘这一本原’（αὕτη ἀρχή；hautē archē），即无限者的最终起源，‘是其他事物的［本原］，并包容一切、支配一切’（τῶν ἄλλων εἶναι [ἀρχὴν] καὶ περιέχειν πάντα καὶ πάντα κυβερνᾶν；tōn allōn einai [archēn] kai periechein panta kai panta kybernan）。）接着，依据其关于诸世界通过从无限者中‘分离’而诞生的理论（残篇10，狄尔斯（Diels）本，同上），阿那克西曼德（Anaximander）继续说：
 
-τὸ δὲ ἐκ τοῦ ἀϊδίου γόνιμον θερμοῦ τε καὶ ψυχροῦ κατὰ τὴν γένεσιν τοῦδε τοῦ κόσμου ἀποκριθῆναι καὶ τινα ἐκ τούτου φλογὸς σφαῖραν περιφυῆναι τῷ περὶ τὴν γῆν ἀέρι ὡς τῷ δένδρῳ φλοιόν.[^n3]
+> τὸ δὲ ἐκ τοῦ ἀϊδίου γόνιμον θερμοῦ τε καὶ ψυχροῦ κατὰ τὴν γένεσιν τοῦδε τοῦ κόσμου ἀποκριθῆναι καὶ τινα ἐκ τούτου φλογὸς σφαῖραν περιφυῆναι τῷ περὶ τὴν γῆν ἀέρι ὡς τῷ δένδρῳ φλοιόν.[^n3]
 
-而在这个世界生成之际，从永恒者中分离出了一个能产生热与冷的胚芽；由此，在环绕大地的空气外面长出了一层球形火焰，就像树皮长在树外一样。（τὸ δὲ ἐκ τοῦ ἀϊδίου γόνιμον θερμοῦ τε καὶ ψυχροῦ κατὰ τὴν γένεσιν τοῦδε τοῦ κόσμου ἀποκριθῆναι καὶ τινα ἐκ τούτου φλογὸς σφαῖραν περιφυῆναι τῷ περὶ τὴν γῆν ἀέρι ὡς τῷ δένδρῳ φλοιόν.；to de ek tou aidiou gonimon thermou te kai psychrou kata tēn genesin toude tou kosmou apokrithēnai kai tina ek toutou phlogos sphairan periphynai tō peri tēn gēn aeri hōs tō dendrō phloion.）[^n3]
+<!-- 引文段落结束 -->
+
+> 而在这个世界生成之际，从永恒者中分离出了一个能产生热与冷的胚芽；由此，在环绕大地的空气外面长出了一层球形火焰，就像树皮长在树外一样。（τὸ δὲ ἐκ τοῦ ἀϊδίου γόνιμον θερμοῦ τε καὶ ψυχροῦ κατὰ τὴν γένεσιν τοῦδε τοῦ κόσμου ἀποκριθῆναι καὶ τινα ἐκ τούτου φλογὸς σφαῖραν περιφυῆναι τῷ περὶ τὴν γῆν ἀέρι ὡς τῷ δένδρῳ φλοιόν.；to de ek tou aidiou gonimon thermou te kai psychrou kata tēn genesin toude tou kosmou apokrithēnai kai tina ek toutou phlogos sphairan periphynai tō peri tēn gēn aeri hōs tō dendrō phloion.）[^n3]
+
+<!-- 引文段落结束 -->
 
 This cosmo-organic image of the bark of the tree, compared to the sphere of fire surrounding the air, which, in turn, surrounds the earth, and developing from a germ (γόνιμος) detached from the infinite—this will be repeated throughout the Middle Ages; already we glimpse Dante’s concentric heavens surrounding the universe, and witness the encrustation and tautening of the formless. According to an Orphic fragment preserved by Aristophanes (Birds, 690, in O. Kern, “Orphicorum fragmenta,” p. 80) there was at first only Chaos, Night, Erebus and Tartarus: in the depths of Erebus, Night engendered an egg from which was hatched Eros: he united with Chaos near Tartarus, and became the ancestor of the human race aspiring to the light—if the universe is an egg[^n4] its shell would then be the heavenly limit of the universe, and the earth as the centre of the universe would be the yolk of the egg.[^n5]
 
@@ -88,9 +100,13 @@ Particularly important is the conception of τὸ περιέχον as found in A
 
 尤其重要的是亚里士多德（Aristotle）的《物理学》（Physics）中所见的容纳者（τὸ περιέχον；to periechon）概念。应当注意，这位斯塔吉拉人（Stagirite）把空间说成场所（τόπος；topos）[^n7]，说成容纳着的物体（σῶμα περιέχον；sōma periechon），认为它是某种物理性的而非数学性的物体[^n8]，因为他把空间比作容器，把物体比作盛在其中的液体（希腊语把‘容纳’（περιέχειν；periechein）与‘果皮’（περιοχή；periochē）联系在一起）。[^n9]空间既包含最外层容纳物的边界，也包含被容纳物的边界；整个宇宙空间的界限是最外面的天球，可以说是最终的包壳，再往外，亚里士多德式（Aristotelian）宇宙论的‘不可再逾越’（ne plus ultra）就在我们眼前设下一道‘禁止！’（verboten!）[^n10]（参见亚里士多德（Aristotle），《物理学》（Physics），IV，5–7，转引自E.卡西尔（E. Cassirer），《文艺复兴哲学中的个体与宇宙》（Individuum und Kosmos in der Philosophie der Renaissance），1927，第191页）。关于这一点，O. Hamelin在《亚里士多德的体系》（Le système d’Aristote），1931，第290页，写道：
 
-L’espace, avons-nous dit, est “comme un vase.” C’est là une métaphore sans doute, mais si juste qu’elle exprime adéquatement la nature de l’espace, à l’exception d’un seul trait. Un vase se transporte, l’espace non: un vase c’est un lieu transportable; l’espace est un vase qu’on ne peut mouvoir. Il n’y a qu’à traduire cette image en termes abstraits pour obtenir la définition cherchée: “L’espace est la limite immobile et immédiate du contenant.” La proposition que cette limite est immédiate veut dire qu’elle enveloppe sans aucun intermédiaire le contenu. Il faut bien comprendre d’ailleurs que la limite, ainsi caractérisée, du contenant est contiguë (συνεχόμενον) et non pas continue (συνεχές) avec celle du contenu. Il ne peut y avoir ici continuité: il faut que le contenant et le contenu soient séparés l’un de l’autre, autrement il n’y aurait pas rapport de contenu à contenant, mais de partie à tout. Mais, si la continuité est, comme nous le savons, une identité de limite, la contiguïté est simplement une coïncidence de limites, et la coïncidence n’empêche pas la dualité.
+> L’espace, avons-nous dit, est “comme un vase.” C’est là une métaphore sans doute, mais si juste qu’elle exprime adéquatement la nature de l’espace, à l’exception d’un seul trait. Un vase se transporte, l’espace non: un vase c’est un lieu transportable; l’espace est un vase qu’on ne peut mouvoir. Il n’y a qu’à traduire cette image en termes abstraits pour obtenir la définition cherchée: “L’espace est la limite immobile et immédiate du contenant.” La proposition que cette limite est immédiate veut dire qu’elle enveloppe sans aucun intermédiaire le contenu. Il faut bien comprendre d’ailleurs que la limite, ainsi caractérisée, du contenant est contiguë (συνεχόμενον) et non pas continue (συνεχές) avec celle du contenu. Il ne peut y avoir ici continuité: il faut que le contenant et le contenu soient séparés l’un de l’autre, autrement il n’y aurait pas rapport de contenu à contenant, mais de partie à tout. Mais, si la continuité est, comme nous le savons, une identité de limite, la contiguïté est simplement une coïncidence de limites, et la coïncidence n’empêche pas la dualité.
 
-我们说过，空间‘就像一个容器’。这当然是一个比喻，但它如此贴切，以至于除了一个特征之外，充分表达了空间的本性。容器可以搬动，空间却不能：容器是可以搬动的场所；空间则是无法移动的容器。只须用抽象术语表达这一意象，就能得到我们所寻求的定义：‘空间是容纳物的不动而直接的界限。’说这一界限是直接的，意思是说，它包围着被容纳物，二者之间没有任何中介。此外，必须充分理解，具有上述特征的容纳物界限，与被容纳物的界限是邻接的（συνεχόμενον；synechomenon），而不是连续的（συνεχές；syneches）。这里不可能存在连续性：容纳物与被容纳物必须彼此分开，否则，二者就不是被容纳物与容纳物的关系，而是部分与整体的关系。不过，正如我们所知，如果说连续性是边界的同一性，那么邻接性便仅仅是边界的重合，而重合并不排除二重性。
+<!-- 引文段落结束 -->
+
+> 我们说过，空间‘就像一个容器’。这当然是一个比喻，但它如此贴切，以至于除了一个特征之外，充分表达了空间的本性。容器可以搬动，空间却不能：容器是可以搬动的场所；空间则是无法移动的容器。只须用抽象术语表达这一意象，就能得到我们所寻求的定义：‘空间是容纳物的不动而直接的界限。’说这一界限是直接的，意思是说，它包围着被容纳物，二者之间没有任何中介。此外，必须充分理解，具有上述特征的容纳物界限，与被容纳物的界限是邻接的（συνεχόμενον；synechomenon），而不是连续的（συνεχές；syneches）。这里不可能存在连续性：容纳物与被容纳物必须彼此分开，否则，二者就不是被容纳物与容纳物的关系，而是部分与整体的关系。不过，正如我们所知，如果说连续性是边界的同一性，那么邻接性便仅仅是边界的重合，而重合并不排除二重性。
+
+<!-- 引文段落结束 -->
 
 Elsewhere Aristotle says that every object has its particular and natural τόπος: the fall to earth of a heavy object, like the rising movement of a light one, is the natural movement to its natural place. Here we have the idea of “the (natural) place of something”—the ancestor of le (mi)lieu de quelqu’un—which merged with the idea of τὸ περιέχον.[^n11]
 
@@ -112,25 +128,45 @@ What we might have expected to find is the substantive ambiens or the expression
 
 我们原本或许会期待找到的是名词ambiens，或‘周围的空气’（aer ambiens）这一表达，因为拉丁语动词ambire不仅具有希腊语动词περιέχειν（periechein）的字面意义，也同样带有保护、温暖环抱的意味：可参看‘房屋被葡萄的枝条和绵延缠绕的长蔓围住’（domis ambiri vitium palmitibus ac sequacibus loris）（普林尼（Pliny）：异文作amplecti，即‘环抱’），以及‘我们所有人都被世界的怀抱环绕、遮护和托住’（mundi omnes amplexibus ambimur, tegimur atque sustinemur）（Arnobius）。此外，Michaëlsson提到的16世纪法语air ambiant，也只有假定存在一个（新）拉丁语的‘周围的空气’（aer ambiens）才能得到解释。在古典拉丁语中，我既未能找到这一表达，也未能找到作名词使用的ambiens（不过，必须记住，亚里士多德（Aristotle）著作的拉丁译本已经佚失）。但是，让我们立足于手头的证据，考察一下动词ambire（περιέχειν，periechein）[^n13]本身在古典拉丁语中的用法：正是这种用法，使‘周围的空气’（aer ambiens）这一表达最终有可能产生。例如，在下列段落中，ambire（与表示‘环抱’的amplecti、‘围束’的coercere、‘从四面环绕’的circumfundere交替使用）被用来指海洋的环抱：
 
-Catullus LXIV, 31—Oceanusque mari totum amplectitur orbem.
+> Catullus LXIV, 31—Oceanusque mari totum amplectitur orbem.
 
-卡图卢斯（Catullus）LXIV，31——大洋神俄刻阿诺斯（Oceanus）以海水环抱整个世界。（Oceanusque mari totum amplectitur orbem.）
+<!-- 引文段落结束 -->
 
-Ovid, Fast., 81–82—Oceanus . . . qui terram liquidis, qua patet, ambit aquis (variant: amplectitur).
+> 卡图卢斯（Catullus）LXIV，31——大洋神俄刻阿诺斯（Oceanus）以海水环抱整个世界。（Oceanusque mari totum amplectitur orbem.）
 
-奥维德（Ovid），《岁时记》（Fast.），81–82——大洋神俄刻阿诺斯（Oceanus）……以澄澈的海水环抱大地所伸展的一切地方。（Oceanus . . . qui terram liquidis, qua patet, ambit aquis）（异文作表示‘环抱’的amplectitur）。
+<!-- 引文段落结束 -->
 
-Ovid, Metam. I, 30—circumfluus umor (the Ocean) . . . solidumque coercuit orbem.
+> Ovid, Fast., 81–82—Oceanus . . . qui terram liquidis, qua patet, ambit aquis (variant: amplectitur).
 
-奥维德（Ovid），《变形记》（Metam.）I，30——周流的水（海洋）……把坚实的大地围束起来。（circumfluus umor . . . solidumque coercuit orbem.）
+<!-- 引文段落结束 -->
 
-Ovid, Metam. I, 37—iussit (freta) et ambitae circumdare litora terrae.
+> 奥维德（Ovid），《岁时记》（Fast.），81–82——大洋神俄刻阿诺斯（Oceanus）……以澄澈的海水环抱大地所伸展的一切地方。（Oceanus . . . qui terram liquidis, qua patet, ambit aquis）（异文作表示‘环抱’的amplectitur）。
 
-奥维德（Ovid），《变形记》（Metam.）I，37——他又命令（海水）环绕被它围抱的大地之岸。（iussit (freta) et ambitae circumdare litora terrae.）
+<!-- 引文段落结束 -->
 
-Cicero, Somn. Scip. 13—omnis enim terra . . . parva quaedam insula est circumfusa illo mari quod Atlanticum magnum, quem Oceanum appellatis in terris.
+> Ovid, Metam. I, 30—circumfluus umor (the Ocean) . . . solidumque coercuit orbem.
 
-西塞罗（Cicero），《西庇阿之梦》（Somn. Scip.）13——因为整个大地……只是一个小岛，周围环绕着那片称为大西洋（Atlanticum magnum）的海，你们在人间把它叫作大洋（Oceanum）。（omnis enim terra . . . parva quaedam insula est circumfusa illo mari quod Atlanticum magnum, quem Oceanum appellatis in terris.）
+<!-- 引文段落结束 -->
+
+> 奥维德（Ovid），《变形记》（Metam.）I，30——周流的水（海洋）……把坚实的大地围束起来。（circumfluus umor . . . solidumque coercuit orbem.）
+
+<!-- 引文段落结束 -->
+
+> Ovid, Metam. I, 37—iussit (freta) et ambitae circumdare litora terrae.
+
+<!-- 引文段落结束 -->
+
+> 奥维德（Ovid），《变形记》（Metam.）I，37——他又命令（海水）环绕被它围抱的大地之岸。（iussit (freta) et ambitae circumdare litora terrae.）
+
+<!-- 引文段落结束 -->
+
+> Cicero, Somn. Scip. 13—omnis enim terra . . . parva quaedam insula est circumfusa illo mari quod Atlanticum magnum, quem Oceanum appellatis in terris.
+
+<!-- 引文段落结束 -->
+
+> 西塞罗（Cicero），《西庇阿之梦》（Somn. Scip.）13——因为整个大地……只是一个小岛，周围环绕着那片称为大西洋（Atlanticum magnum）的海，你们在人间把它叫作大洋（Oceanum）。（omnis enim terra . . . parva quaedam insula est circumfusa illo mari quod Atlanticum magnum, quem Oceanum appellatis in terris.）
+
+<!-- 引文段落结束 -->
 
 And it is in such examples of ambire that we have the real germ of (aer) ambiens, and not in those copied from the ThLL by Michaëlsson most of which contain the idea “to revolve,” “to run through a course” (cf. Macrobius, l.c. I, xxxi: “quod eadem signa Saturnus annis triginta, luna diebus viginti octo ambit et permeat”; a similar concept also underlies the derivative ambitus).
 
@@ -140,9 +176,13 @@ I have not found the verb ambire used to refer precisely to the air, the space, 
 
 我没有发现动词ambire被专门用来指围绕大地的空气、空间。但是，περιέχον（periechon）的‘天空’性质，在马克罗比乌斯（Macrobius）为《西庇阿之梦》（Somnium Scipionis）所作注释中的以下一段有所暗示（这部著作后来成为中世纪的权威：但丁（Dante）、克雷蒂安·德·特鲁瓦（Chrestien de Troyes）等人都以它为据）；这里描写的是诸天球，ambire作为表示‘容纳’的continere的一种更富诗意的变体出现：
 
-Verum solis circo superiorum stellarum circos certum est esse maiores, si eo quod continetur id quod continet maius est, cum hic sit caelestium sphaerarum ordo, ut a superiore unaquaeque inferior ambiatur.
+> Verum solis circo superiorum stellarum circos certum est esse maiores, si eo quod continetur id quod continet maius est, cum hic sit caelestium sphaerarum ordo, ut a superiore unaquaeque inferior ambiatur.
 
-但是，太阳之上诸星的圆轨，显然比太阳的圆轨更大，只要容纳者大于被容纳者这一点成立；因为天球的秩序就是这样：每一个较低的天球都由较高的天球环抱着。（Verum solis circo superiorum stellarum circos certum est esse maiores, si eo quod continetur id quod continet maius est, cum hic sit caelestium sphaerarum ordo, ut a superiore unaquaeque inferior ambiatur.）
+<!-- 引文段落结束 -->
+
+> 但是，太阳之上诸星的圆轨，显然比太阳的圆轨更大，只要容纳者大于被容纳者这一点成立；因为天球的秩序就是这样：每一个较低的天球都由较高的天球环抱着。（Verum solis circo superiorum stellarum circos certum est esse maiores, si eo quod continetur id quod continet maius est, cum hic sit caelestium sphaerarum ordo, ut a superiore unaquaeque inferior ambiatur.）
+
+<!-- 引文段落结束 -->
 
 (We have here already the Galileo-like turn of sentence noted above—cf. also “circulos per quem sol discurrit a Mercurii circulo, ut inferior ambitur,” I, xix).
 
@@ -156,9 +196,13 @@ To these I add a passage from the Somnium Scipionis (IV, 9) which along with Mac
 
 在这些例子之外，我再补上《西庇阿之梦》（Somnium Scipionis）（IV，9）中的一段；这部著作连同马克罗比乌斯（Macrobius）的注释，曾对中世纪宇宙论产生极大影响（尤其是但丁（Dante）的宇宙论——参见E. Moore，《但丁研究》（Studies in Dante）III，14）：
 
-Nonne aspicis quae in templa veneris? Novem tibi orbibus vel potius globis connexa sunt omnia, quorum unus est caelestis, extimus, qui reliquos omnes complectitur, summus ipse deus, arcens et continens ceteros . . .
+> Nonne aspicis quae in templa veneris? Novem tibi orbibus vel potius globis connexa sunt omnia, quorum unus est caelestis, extimus, qui reliquos omnes complectitur, summus ipse deus, arcens et continens ceteros . . .
 
-你难道没有看到，你来到了怎样的殿宇？在你眼前，万物由九个圆轨，或者更确切地说，由九个球体联结而成，其中有一个是最外层的天球，它环抱着其余一切，本身就是至高的神，约束并容纳着其他各层……（Nonne aspicis quae in templa veneris? Novem tibi orbibus vel potius globis connexa sunt omnia, quorum unus est caelestis, extimus, qui reliquos omnes complectitur, summus ipse deus, arcens et continens ceteros . . .）
+<!-- 引文段落结束 -->
+
+> 你难道没有看到，你来到了怎样的殿宇？在你眼前，万物由九个圆轨，或者更确切地说，由九个球体联结而成，其中有一个是最外层的天球，它环抱着其余一切，本身就是至高的神，约束并容纳着其他各层……（Nonne aspicis quae in templa veneris? Novem tibi orbibus vel potius globis connexa sunt omnia, quorum unus est caelestis, extimus, qui reliquos omnes complectitur, summus ipse deus, arcens et continens ceteros . . .）
+
+<!-- 引文段落结束 -->
 
 in which arcens is equivalent to coërcens; to this we may compare Cicero, De nat. deorum: “ipsius mundi, qui omnia complexu coërcet et continet” and (ibid. II, 91): (the earth) “est circumfusa undique . . . hac animali spirabilique natura cui nomen est aer” (thus “air” = “nature” is a living container); and again “hunc (the air) rursus amplectitur immensus aether”; (98): “. . . restat ultimus, et a domiciliis nostris altissimus omnia cingens et coercens coeli complexus, qui idem aether vocatur.” Cf. also the passage from Ovid. Metam. I, 12, describing the chaotic stage of the universe: “nec circumfuso pendebat in aere tellus”; Lafaye translates “dans l’air environnant.”
 
@@ -168,9 +212,13 @@ At this point it is interesting to observe the procedure of Apuleius in his tran
 
 谈到这里，考察阿普列尤斯（Apuleius）翻译希腊著作《论宇宙》（περὶ κόσμου，peri kosmou）的方法，颇为有趣（参见Siegfried Müller，〈阿普列尤斯（Apulejus）的《论宇宙》（De mundo）与其底本的关系〉（Das Verhältnis von Apulejus’ De mundo zu seiner Vorlage），《语文学家》（Philologus），增刊XXXII，2，1939，22页）；希腊文中指大洋环抱的‘（亚洲（Asia））由这片（地中海（the Mediterranean））和外围的大洋环绕着’（περιεχόμενον (Asia) ὑπὸ δὲ ταύτης (the Mediterranean) καὶ τοῦ πέριξ Ὠκεανοῦ；periechomenon (Asia) hypo de tautes (the Mediterranean) kai tou perix Okeanou），被译作‘并由大洋之带和我们这片海的联接围束起来’（constringiturque Oceani cingulo et societate nostri maris）（前文曾用‘海的环绕’（ambitus pelagi）指海）。因此，Müller可以确立一个‘翻译等式’（Übersetzungsgleichung）：περιέχεσθαι（periechesthai，‘被环绕’）＝cingulo constringi（‘被带子束住’）。（我们稍后将看到，在中世纪的译本中，这被简单地译作‘被容纳’（contineri）。）在44页，‘整个大地是一个岛……由所谓大西洋（Ἀτλαντικῆς）环流围绕着’（ἡ σύμπασα μία νῆσος . . . ὑπὸ τῆς Ἀτλαντικῆς καλουμένης θαλάσσης περιρρεομένη；he sympasa mia nesos . . . hypo tes Atlantikes kaloumenes thalasses perirrheomene）被译作‘这整片广袤的大地受到大西洋（Atlantici maris）的环绕围束，而且它连同其所有岛屿合为一个岛；因为在这里，大洋环绕着另一些相似的岛屿和另一些较小的岛屿’（omnem hanc terrenam immensitatem Atlantici maris ambitu coerceri insulamque hanc esse cum omnibus insulis suis; nam similes hic alias et alias minores circumfundit Oceanus）；这里，περιρρεῖσθαι（perirrheisthai，‘被环流围绕’）＝ambitu coerceri（‘被环绕围束’）（还可将circumfundit与西塞罗（Cicero）的‘某个小岛由那片海环绕着’（quaedam insula est circumfusa illo mari）相比较）。Müller把这种翻译方式称作‘从底本出发的扩展’（Erweiterung aus der Vorlage heraus）：一种将隐含之意明说出来的增写：
 
-‘hanc terrenam immensitatem’ wird frei hinzugefügt . . . ambitu coerceri steht als vollerer Ausdruck für das einfache περιρρεῖσθαι; beide Erweiterungen haben offenbar den Sinn, diese ungewöhnliche Tatsache, dass der ganze Erdkreis eine Insel ist, durch eine Antithese “immensitas—ambitu coerceri” noch mehr hervorzuheben. . . . Seine Krönung erfährt der Satz aber mit dem letzten Kolon “insulamque . . . cum insulis suis omnibus.’
+> ‘hanc terrenam immensitatem’ wird frei hinzugefügt . . . ambitu coerceri steht als vollerer Ausdruck für das einfache περιρρεῖσθαι; beide Erweiterungen haben offenbar den Sinn, diese ungewöhnliche Tatsache, dass der ganze Erdkreis eine Insel ist, durch eine Antithese “immensitas—ambitu coerceri” noch mehr hervorzuheben. . . . Seine Krönung erfährt der Satz aber mit dem letzten Kolon “insulamque . . . cum insulis suis omnibus.’
 
-‘这广袤的大地’（hanc terrenam immensitatem）是自由添加的……ambitu coerceri（‘被环绕围束’）用来替代简单的περιρρεῖσθαι（perirrheisthai，‘被环流围绕’），表达更为丰满；这两处扩展的意图，显然都是要通过‘广袤——被环绕围束’（immensitas—ambitu coerceri）这一对举，更加突出整个大地是一个岛屿这一不寻常的事实。……而这句话又以最后一个分句‘而且是一个岛屿……连同它的所有岛屿’（insulamque . . . cum insulis suis omnibus）达到顶点。
+<!-- 引文段落结束 -->
+
+> ‘这广袤的大地’（hanc terrenam immensitatem）是自由添加的……ambitu coerceri（‘被环绕围束’）用来替代简单的περιρρεῖσθαι（perirrheisthai，‘被环流围绕’），表达更为丰满；这两处扩展的意图，显然都是要通过‘广袤——被环绕围束’（immensitas—ambitu coerceri）这一对举，更加突出整个大地是一个岛屿这一不寻常的事实。……而这句话又以最后一个分句‘而且是一个岛屿……连同它的所有岛屿’（insulamque . . . cum insulis suis omnibus）达到顶点。
+
+<!-- 引文段落结束 -->
 
 The Roman has an eye for the narrowest strip of the boundless expanse: his gaze follows the Mediterranean to the Pillars of Heracles which are, for him, the point where the river begins to broaden; but to the Greek, this is the point where the Ocean narrows.
 
@@ -200,17 +248,25 @@ In Ockham we find: “talia (quae moventur et in aliquo continentur) nota locali
 
 在奥卡姆（Ockham）那里，我们读到：“这类东西（即运动着并被容纳于某物之中的东西）在位置上并不获得任何内在于自身的东西……但它们仍会获得一个环绕它们的位置（talia (quae moventur et in aliquo continentur) nota localiter non acquirunt aliquem rem sibi inherentem . . . sed tamen adquirunt locum ambientem）”；这里，“环绕的位置”（locus ambiens）＝“环抱的位置”（τόπος περιέχων，topos periechōn），是 locus circumdans 或 corpus circumdans（环绕的位置或环绕的物体）的变体；后两个说法见于著名的托马斯学派对于“位置”（locus）的定义（《逻辑大全》（Summa logicae）3, 6）：“位置乃是容纳物体的、不动的表面……环绕物体的表面中与被环绕物体相接的那个表面，称为位置。（Est autem locus superficies corporis continentis immobilis . . . superficies corporis circumdantis illam, quae contigua est corpori circumdato, dicitur esse locus.）”“环绕的位置”（locus (circum)ambiens）也见于后来对托马斯·阿奎那（Thomas Aquinas）的评注中，例如 Toletus 的《物理学讲解》（de Physica auscultatione，1574）：
 
-Locus est duplex: alter intrinsecus rei ipsi, alter extrinsecus. Extrinsecus quidem est circumambiens ipsum corpus locatum, videlicet corpus continens, aut ejus superficies ultima, de quo locutus est Aristoteles. Intrinsecus vero locus rei est spatium illud quod ipsa res vere intra se occupat . . .
+> Locus est duplex: alter intrinsecus rei ipsi, alter extrinsecus. Extrinsecus quidem est circumambiens ipsum corpus locatum, videlicet corpus continens, aut ejus superficies ultima, de quo locutus est Aristoteles. Intrinsecus vero locus rei est spatium illud quod ipsa res vere intra se occupat . . .
 
-位置有两种：一种内在于事物本身，另一种则在事物之外。外在的位置就是环绕处于某位置上的那个物体的东西，也就是说，是容纳它的物体，或这个容纳物体的最外表面；亚里士多德（Aristoteles）所谈的就是这种位置。而事物的内在位置，则是事物本身确实在自身内部所占据的那一空间……（Locus est duplex: alter intrinsecus rei ipsi, alter extrinsecus. Extrinsecus quidem est circumambiens ipsum corpus locatum, videlicet corpus continens, aut ejus superficies ultima, de quo locutus est Aristoteles. Intrinsecus vero locus rei est spatium illud quod ipsa res vere intra se occupat . . .）
+<!-- 引文段落结束 -->
+
+> 位置有两种：一种内在于事物本身，另一种则在事物之外。外在的位置就是环绕处于某位置上的那个物体的东西，也就是说，是容纳它的物体，或这个容纳物体的最外表面；亚里士多德（Aristoteles）所谈的就是这种位置。而事物的内在位置，则是事物本身确实在自身内部所占据的那一空间……（Locus est duplex: alter intrinsecus rei ipsi, alter extrinsecus. Extrinsecus quidem est circumambiens ipsum corpus locatum, videlicet corpus continens, aut ejus superficies ultima, de quo locutus est Aristoteles. Intrinsecus vero locus rei est spatium illud quod ipsa res vere intra se occupat . . .）
+
+<!-- 引文段落结束 -->
 
 and in Eustachius a Sancto Paulo, Summa philosophica (1609):
 
 又如 Eustachius a Sancto Paulo 的《哲学大全》（Summa philosophica，1609）：
 
-. . . locus externus duplex est, realis nempe et imaginarius. Realis est vera et realis superficies corporis continentis, imaginarius vero est imaginaria superficies qua corpus quod a nullo alio corpore continetur, ambiri concipitur quomodo Coelum Empyreum ambiri a loco imaginario.[^n16]
+> . . . locus externus duplex est, realis nempe et imaginarius. Realis est vera et realis superficies corporis continentis, imaginarius vero est imaginaria superficies qua corpus quod a nullo alio corpore continetur, ambiri concipitur quomodo Coelum Empyreum ambiri a loco imaginario.[^n16]
 
-……外在的位置有两种，即真实的位置和想象的位置。真实的位置是容纳物体的真切而实在的表面；想象的位置则是一个想象的表面，人们设想它环绕着一个不被任何其他物体容纳的物体，正如设想至高天（Coelum Empyreum）被一个想象的位置所环绕。（. . . locus externus duplex est, realis nempe et imaginarius. Realis est vera et realis superficies corporis continentis, imaginarius vero est imaginaria superficies qua corpus quod a nullo alio corpore continetur, ambiri concipitur quomodo Coelum Empyreum ambiri a loco imaginario.）[^n16]
+<!-- 引文段落结束 -->
+
+> ……外在的位置有两种，即真实的位置和想象的位置。真实的位置是容纳物体的真切而实在的表面；想象的位置则是一个想象的表面，人们设想它环绕着一个不被任何其他物体容纳的物体，正如设想至高天（Coelum Empyreum）被一个想象的位置所环绕。（. . . locus externus duplex est, realis nempe et imaginarius. Realis est vera et realis superficies corporis continentis, imaginarius vero est imaginaria superficies qua corpus quod a nullo alio corpore continetur, ambiri concipitur quomodo Coelum Empyreum ambiri a loco imaginario.）[^n16]
+
+<!-- 引文段落结束 -->
 
 In all of the passages above there is continued Aristotle’s definition of space (place) as representing both the limit of the body that contains and the body contained. Let us now consider the following passages dealing with medieval French theories, chosen from Ch.-V. Langlois’ work, La connaissance du monde et de la nature au moyen âge (1911). In the chapter “De la force du firmament” in L’image du monde (13th century), p. 77, we find a statement which sums up Anaximander’s egg-shell theory: “Le monde est rond comme une pelote. Le ciel entoure la terre de toutes parts comme l’eschaille l’œuf.” (The word eschaille, “coque,” goes back to German Schale.) On page 282 is a passage from the dialogue Placides et Timeo which elaborates this “classical comparison”: “Dieu fit le firmament ‘tout à la ronde’ et superposa à l’intérieur les quatre éléments dans l’ordre de la pesanteur: terre, eau, air, feu. Comparez la disposition concentrique des diverses parties d’un oeuf: la coque, c’est le firmament; la peau blanche par dessous, c’est la terre; le blanc, c’est l’eau; le jaune, c’est le feu.” And finally from Le livre du trésor of P. Brunetto Latini: “Le grand philosophe Aristote dit qu’il y a un cinquième élément (quinta essentia): c’est ‘uns ciels reons qui environne et enclost dedanz soi touz les autres elemenz,’ comme l’écaille d’un oeuf. Admirable prévoyance de la nature, d’avoir fait rond ce ciel, et par conséquent, le monde qu’il enserre! Regardez les tonneaux et les cuves des charpentiers, les voûtes des maisons et des ponts: la forme ronde est la meilleure. Le monde est comme un oeuf, où les diverses matières sont déposées concentriquement par ordre de pesanteur . . .” (here, environne et enclost together render the idea of ambire).
 
@@ -220,35 +276,43 @@ As regards Dante’s astronomy (cf. E. Moore, l.c.) I quote first the passage de
 
 至于但丁（Dante）的天文学（参见 E. Moore，前引处），我首先引述他谈论环绕地球的同心天层的那一段（《天堂篇》（Paradiso）II, 112）；这里出现了动词 contenere（容纳）：
 
-Dentro dal ciel della divina pace (the empyrean)
-Si gira un corpo (the Primum mobile), nella cui virtute
-L’esser di tutto suo contento giace.
-Lo ciel seguente (of the fixed stars) c’ha tante vedute,
-Quell’esser parte per diverse essenze
-Da lui distinte e da lui contenute
+> Dentro dal ciel della divina pace (the empyrean)
+> Si gira un corpo (the Primum mobile), nella cui virtute
+> L’esser di tutto suo contento giace.
+> Lo ciel seguente (of the fixed stars) c’ha tante vedute,
+> Quell’esser parte per diverse essenze
+> Da lui distinte e da lui contenute
 
-在神圣安宁之天（至高天）的内部，
-旋转着一个天体（第一动天，Primum mobile），它的力量
-维系着其中所容纳的一切的存在。
-接下来的天层（恒星天）有如此众多可见的星辰，
-它把那种存在分配给不同的本质，
-这些本质有别于它，却又为它所容纳
+<!-- 引文段落结束 -->
+
+> 在神圣安宁之天（至高天）的内部，
+> 旋转着一个天体（第一动天，Primum mobile），它的力量
+> 维系着其中所容纳的一切的存在。
+> 接下来的天层（恒星天）有如此众多可见的星辰，
+> 它把那种存在分配给不同的本质，
+> 这些本质有别于它，却又为它所容纳
+
+<!-- 引文段落结束 -->
 
 (here we find the Aristotelian idea of the lack of continuity between the “containing” and the “contained”—of the συνεχόμενον, not συνεχές). This idea of the completely closed spheres around the world is responsible for the idea of Dante that the greater is a celestial body the more forces it “contains” (Paradiso XXVIII, 64):
 
 （这里我们发现了亚里士多德式的（Aristotelian）观念：“容纳者”与“被容纳者”之间并不连续——是相接的（συνεχόμενον，synechomenon），而非连续的（συνεχές，syneches）。）正是这种环绕世界、完全封闭的球层观念，产生了但丁（Dante）的下述想法：一个天体越大，它所“容纳”的力量就越多（《天堂篇》（Paradiso）XXVIII, 64）：
 
-Li cerchi corporai【16a】 sono ampi ed arti,
-Secondo il più e il meno della virtute,
-Che si distende per tutte lor parti,
-Maggior bontà vuol far maggior salute;
-Maggior salute maggior corpo cape
+> Li cerchi corporai【16a】 sono ampi ed arti,
+> Secondo il più e il meno della virtute,
+> Che si distende per tutte lor parti,
+> Maggior bontà vuol far maggior salute;
+> Maggior salute maggior corpo cape
 
-有形的天圈【16a】有宽有窄，
-取决于力量的多寡，
-这力量遍布于它们的各个部分；
-更大的善要施予更大的福祉；
-更大的天体容纳更大的福祉
+<!-- 引文段落结束 -->
+
+> 有形的天圈【16a】有宽有窄，
+> 取决于力量的多寡，
+> 这力量遍布于它们的各个部分；
+> 更大的善要施予更大的福祉；
+> 更大的天体容纳更大的福祉
+
+<!-- 引文段落结束 -->
 
 the space is permeated by the potenze, the forces of the soul—later on the physicists will have space pierced by interstellar forces.
 
@@ -262,51 +326,91 @@ We now come to the translations of Aristotle dating from the Renaissance. The fo
 
 现在我们来看文艺复兴时期的亚里士多德（Aristotle）译本。以下各段是 Friedländer 教授从柏林（Berlin）的普鲁士科学院出版的亚里士多德（Aristotle）著作版本（第III卷）中为我抄录的；从中我们可以看到 περιέχον（periechon，环抱者）是如何翻译的：
 
-De gener. et corr.: quod est universale et cuncta ambit continetque (Vatablus)
+> De gener. et corr.: quod est universale et cuncta ambit continetque (Vatablus)
 
-《论生成与消灭》（De gener. et corr.）：普遍存在、环绕并容纳万物者（quod est universale et cuncta ambit continetque）（Vatablus）
+<!-- 引文段落结束 -->
 
-Meteor.: ob id quod ambit continetque (Vatablus)
+> 《论生成与消灭》（De gener. et corr.）：普遍存在、环绕并容纳万物者（quod est universale et cuncta ambit continetque）（Vatablus）
 
-《气象学》（Meteor.）：由于那环绕并容纳者（ob id quod ambit continetque）（Vatablus）
+<!-- 引文段落结束 -->
 
-De gener. anim.: continens aër (Theodorus Lazas)
+> Meteor.: ob id quod ambit continetque (Vatablus)
 
-《论动物的生成》（De gener. anim.）：容纳着的空气（continens aër）（Theodorus Lazas）
+<!-- 引文段落结束 -->
 
-De mundo: in aere (Budaeus)[^n18]
+> 《气象学》（Meteor.）：由于那环绕并容纳者（ob id quod ambit continetque）（Vatablus）
 
-《论宇宙》（De mundo）：在空气中（in aere）（Budaeus）[^n18]
+<!-- 引文段落结束 -->
 
-De caelo: quod quidem caelos universos inquiunt continere (Argyropoulos)[^n19]
+> De gener. anim.: continens aër (Theodorus Lazas)
 
-《论天》（De caelo）：他们说，那容纳着所有天层的东西（quod quidem caelos universos inquiunt continere）（Argyropoulos）[^n19]
+<!-- 引文段落结束 -->
 
-De gener. et corr.: infinitum et id quod comprehendit atque continet (Vatablus)
+> 《论动物的生成》（De gener. anim.）：容纳着的空气（continens aër）（Theodorus Lazas）
 
-《论生成与消灭》（De gener. et corr.）：无限者以及那包罗并容纳者（infinitum et id quod comprehendit atque continet）（Vatablus）
+<!-- 引文段落结束 -->
 
-De juvent. et senect.: totum illud quod nos ambit (Vatablus)
+> De mundo: in aere (Budaeus)[^n18]
 
-《论青年与老年》（De juvent. et senect.）：那环绕着我们的整个东西（totum illud quod nos ambit）（Vatablus）
+<!-- 引文段落结束 -->
 
-Meteor.: in mundo terrae circumfuso ambientes magnitudines (Vatablus)
+> 《论宇宙》（De mundo）：在空气中（in aere）（Budaeus）[^n18]
 
-《气象学》（Meteor.）：在环绕大地的宇宙中，环绕着的广延（in mundo terrae circumfuso ambientes magnitudines）（Vatablus）
+<!-- 引文段落结束 -->
 
-Phys.: continens; quod haec omnia continet (Argyropoulos)
+> De caelo: quod quidem caelos universos inquiunt continere (Argyropoulos)[^n19]
 
-《物理学》（Phys.）：容纳者；那容纳这一切者（continens; quod haec omnia continet）（Argyropoulos）
+<!-- 引文段落结束 -->
+
+> 《论天》（De caelo）：他们说，那容纳着所有天层的东西（quod quidem caelos universos inquiunt continere）（Argyropoulos）[^n19]
+
+<!-- 引文段落结束 -->
+
+> De gener. et corr.: infinitum et id quod comprehendit atque continet (Vatablus)
+
+<!-- 引文段落结束 -->
+
+> 《论生成与消灭》（De gener. et corr.）：无限者以及那包罗并容纳者（infinitum et id quod comprehendit atque continet）（Vatablus）
+
+<!-- 引文段落结束 -->
+
+> De juvent. et senect.: totum illud quod nos ambit (Vatablus)
+
+<!-- 引文段落结束 -->
+
+> 《论青年与老年》（De juvent. et senect.）：那环绕着我们的整个东西（totum illud quod nos ambit）（Vatablus）
+
+<!-- 引文段落结束 -->
+
+> Meteor.: in mundo terrae circumfuso ambientes magnitudines (Vatablus)
+
+<!-- 引文段落结束 -->
+
+> 《气象学》（Meteor.）：在环绕大地的宇宙中，环绕着的广延（in mundo terrae circumfuso ambientes magnitudines）（Vatablus）
+
+<!-- 引文段落结束 -->
+
+> Phys.: continens; quod haec omnia continet (Argyropoulos)
+
+<!-- 引文段落结束 -->
+
+> 《物理学》（Phys.）：容纳者；那容纳这一切者（continens; quod haec omnia continet）（Argyropoulos）
+
+<!-- 引文段落结束 -->
 
 From these excerpts we may notice how the synonymatic richness of the medieval philosophers has given way to stereotyped terms; in the place of the variety achieved by the Schoolmen who, as they rethought the Aristotelian cosmology, sought always the proper term, we find here (with the exception of one appearance of comprehendere) only the two verbs continere and ambire. It was one of these two verbs, then, that must furnish the nominal expression for περιέχειν; and since continens was already employed in a particular reference (“the continent”), ambiens alone was accessible as the technical term for “space as a container.” And, though I have not been able to find this term in Latin, its existence is proven by the creation in Italian of ambiente (obviously a Latinism) which we find in Galileo:
 
 从这些摘录中，我们可以看出，中世纪哲学家丰富的同义表达如何让位于定型的术语；经院哲学家在重新思考亚里士多德式（Aristotelian）宇宙论时，总是力求找到恰当的词语，由此产生了多样的表达，而在这里，取代它们的却只有 continere（容纳）和 ambire（环绕）这两个动词（除了 comprehendere，即“包罗”，出现过一次）。因此，περιέχειν（periechein，环抱、容纳）的名词性表达就必须由这两个动词中的一个来提供；而由于 continens 已经用于一个特定的指称（“大陆”），就只有 ambiens 可供用作“作为容纳者的空间”这一意义的技术术语。而且，尽管我未能在拉丁语中找到这个术语，它的存在却由意大利语 ambiente（显然是一个拉丁语借词）的产生得到证实；我们在伽利略（Galileo）那里可以读到：
 
-In questa [costituzione] l’ambiente niente preme l’ambito, ed
-in quella l’ambito punto non ispigne contro l’ambiente.[^n20]
+> In questa [costituzione] l’ambiente niente preme l’ambito, ed
+> in quella l’ambito punto non ispigne contro l’ambiente.[^n20]
 
-在这种［构造］中，环绕者（l’ambiente）丝毫不压迫被环绕者（l’ambito），而
-在那种构造中，被环绕者（l’ambito）也丝毫不向外推挤环绕者（l’ambiente）。[^n20]
+<!-- 引文段落结束 -->
+
+> 在这种［构造］中，环绕者（l’ambiente）丝毫不压迫被环绕者（l’ambito），而
+> 在那种构造中，被环绕者（l’ambito）也丝毫不向外推挤环绕者（l’ambiente）。[^n20]
+
+<!-- 引文段落结束 -->
 
 Thus there is a filiation leading from Aristotle’s περιέχον through the medieval and Renaissance translations to Italian ambiente.[^n21]
 
@@ -320,9 +424,13 @@ Professor Lovejoy, in his masterly work The Great Chain of Being, would see an a
 
 洛夫乔伊（Lovejoy）教授在他出色的著作《存在巨链》（The Great Chain of Being）中，似乎认为中世纪宇宙论与其形而上学之间存在一种二律背反：“在欧洲思想中，我们发现了一种反常现象：形而上学上和实践上的出世倾向，竟与宇宙论上的有限论并存”（第142页）。然而，必须指出的是：虽然基督教本身是出世的，基督教的上帝却并非如此；恰恰相反（正如我们在但丁（Dante）那里所见），祂虽然超乎大地之上，却属于这个世界。大地及其中的一切，以及高悬于大地之上的诸天，都是祂亲手创造的——也都是祂关怀的对象。此外，洛夫乔伊（Lovejoy）教授还把中世纪宇宙论与中世纪艺术相对照：
 
-And—unlike medieval towns and other medieval things—this cosmical scheme had the essential qualities of a work of classical art: indeed the most classical thing in the Middle Ages may be said to have been the universe. Men preferred to worship in Gothic churches, but the architecture of the heavens was not a piece of Gothic design, which is not surprising since it was, in fact, a Grecian edifice.
+> And—unlike medieval towns and other medieval things—this cosmical scheme had the essential qualities of a work of classical art: indeed the most classical thing in the Middle Ages may be said to have been the universe. Men preferred to worship in Gothic churches, but the architecture of the heavens was not a piece of Gothic design, which is not surprising since it was, in fact, a Grecian edifice.
 
-而且，与中世纪的城镇及其他中世纪事物不同，这一宇宙图式具有古典艺术作品的基本特质：事实上，可以说，中世纪最具古典性的东西就是宇宙。人们喜欢在哥特式教堂里礼拜，但诸天的建筑结构却并非哥特式设计；这并不奇怪，因为它实际上是一座希腊式的建筑。
+<!-- 引文段落结束 -->
+
+> 而且，与中世纪的城镇及其他中世纪事物不同，这一宇宙图式具有古典艺术作品的基本特质：事实上，可以说，中世纪最具古典性的东西就是宇宙。人们喜欢在哥特式教堂里礼拜，但诸天的建筑结构却并非哥特式设计；这并不奇怪，因为它实际上是一座希腊式的建筑。
+
+<!-- 引文段落结束 -->
 
 But I should think that it is not so much the Gothic spire, stabbing and piercing the sky (this later manifestation of a Germanic Unendlichkeitsdrang), as it is the earlier Romanic church with its massive enclosure of the Holy of Holies or the Byzantine cupola, finite image of the infinite world,[^n22] which represent the typically medieval and Mediterraneo-Oriental parallels to the Greek-inspired cosmology. In the light of these reflections, the anomaly of which Professor Lovejoy speaks seems to me to disappear; the Middle Ages are more Grecian in their philosophical outlook, as in their art, than is generally admitted. Their thinking went toward the visual and the finite, as is shown also by their capacity of seeing, as did the Greeks, abstractions as well-defined personalities or allegories.
 
@@ -332,13 +440,21 @@ Thus such phrases as aer ambiens, locus ambiens, which we find in the Renaissanc
 
 因此，我们在文艺复兴时期发现的 aer ambiens（环绕的空气）、locus ambiens（环绕的位置）等短语，带有施惠、欣然自限和有限论的意味。但是，对于那些渴望自由——身体、心智与灵魂的自由——并力求与无限融为一体的文艺复兴思想家而言，这些短语当然只能意味着强制与囚禁——现代思想家面对这些短语所代表的观念时，也往往会有同样的感受：在洛夫乔伊（Lovejoy）的著作中，我们可以饶有兴味地看到，摆脱了中世纪世界“封闭容器说”的现代历史学家，在评价那个时代时，会如何使用带有压迫和“密不透气”意味的比喻；古代和中世纪所见的只是庇护与温存的善意，他所见的却是枷锁：
 
-The medieval world was . . . definitely limited and fenced about[^n23] . . . the men of the fifteenth century still lived in a walled universe as well as in walled towns (p. 101).
+> The medieval world was . . . definitely limited and fenced about[^n23] . . . the men of the fifteenth century still lived in a walled universe as well as in walled towns (p. 101).
 
-中世纪的世界……边界分明，四周围有栅栏[^n23]……15世纪的人们仍生活在一个有围墙的宇宙中，正如他们生活在有围墙的城镇里一样（第101页）。
+<!-- 引文段落结束 -->
 
-. . . (a universe) limited and boxed in . . . (p. 104)
+> 中世纪的世界……边界分明，四周围有栅栏[^n23]……15世纪的人们仍生活在一个有围墙的宇宙中，正如他们生活在有围墙的城镇里一样（第101页）。
 
-……（一个宇宙）受到限制，被封闭在匣子里……（第104页）
+<!-- 引文段落结束 -->
+
+> . . . (a universe) limited and boxed in . . . (p. 104)
+
+<!-- 引文段落结束 -->
+
+> ……（一个宇宙）受到限制，被封闭在匣子里……（第104页）
+
+<!-- 引文段落结束 -->
 
 Let us follow Professor Lovejoy as he traces the outline of the revolution which took place in the cosmology of the Renaissance:[^n24] “his (Copernicus’) world, though not geocentric, was still centered, still spherical in shape, still securely walled in by the outermost sphere, se ipsam et omnia continens”[^n25] (p. 104). Here we recognize the ambiens and ambitum of the Middle Ages. “Precisely by means of the heliocentric system, he (Kepler) was able to find new reasons for conceiving the world to be as definitely limited and enclosed as it had been in the system of Ptolemy” (p. 106).
 
@@ -348,25 +464,37 @@ To Kepler the universe is a sphere, for metaphysical reasons: (1) because a sphe
 
 对开普勒（Kepler）来说，宇宙是一个球体，理由在于形而上学：（1）因为球体能够容纳最多东西（又是 continens—ambiens〔容纳者—环抱者〕这一主题！）；（2）因为球体如同上帝，是最完美的形式（龙萨〔Ronsard〕：En la forme ronde gît la perfection qui toute en soi abonde〔圆形之中蕴藏着完美，它自身充盈无缺〕）。下面这段文字令人想起 περιέχον（periechon，环抱者）—περιοχή（periochē，环绕区域）的关系：
 
-The function of the outer sphere is to 'throw back and multiply the light of the sun, like an opaque and illuminated wall.' It may also be described as the skin or shirt of the universe (mundi cutis sive tunica).
+> The function of the outer sphere is to 'throw back and multiply the light of the sun, like an opaque and illuminated wall.' It may also be described as the skin or shirt of the universe (mundi cutis sive tunica).
 
-外层天球的功能是“像一面不透明而受到照亮的墙壁那样，把太阳的光反射回去，并使之倍增”。它也可以被描述为宇宙的皮肤或衬衣（mundi cutis sive tunica）。
+<!-- 引文段落结束 -->
+
+> 外层天球的功能是“像一面不透明而受到照亮的墙壁那样，把太阳的光反射回去，并使之倍增”。它也可以被描述为宇宙的皮肤或衬衣（mundi cutis sive tunica）。
+
+<!-- 引文段落结束 -->
 
 Professor Lovejoy concludes that it is not the heliocentric theories of Copernicus and Kepler that caused the revolution in cosmology during the 16th and 17th centuries, but five theses of which two only interest us here: (2) "the shattering of the outer wall of the medieval universe"; (5) "the assertion of the actual infinity of the physical universe in space. . . .” Giordano Bruno argued that beyond the universe there could not be nothingness because of the infinitude of the divine essence (the idea of the "plenary universe"). And though a Galileo still compromises with the Aristotelians who would have a finite and spherical universe, Descartes rejects the idea of the enveloping sphere (we may remember his abhorrence at shutting up the universe "dans une boule"), and for this Addison was later to praise him—in terms which perhaps inspired the metaphors of Professor Lovejoy cited above. And, a generation before Addison, Fontenelle (1686) had succeeded in gaining the support of his Marchioness for the theory of the "pluralité des mondes" by his argument that the universe had been throttled by the ancient cosmology. In regard to Descartes, Lovejoy continues:
 
 洛夫乔伊（Lovejoy）教授得出的结论是：引起16、17世纪宇宙论革命的，并非哥白尼（Copernicus）和开普勒（Kepler）的日心理论，而是五个论点，其中只有两个与我们这里有关：（2）“打碎中世纪宇宙的外墙”；（5）“断言物理宇宙在空间中实际具有无限性……”。焦尔达诺·布鲁诺（Giordano Bruno）主张，由于神的本质具有无限性，宇宙以外不可能是虚无（“充盈宇宙”的观念）。虽然连伽利略（Galileo）仍向主张宇宙有限而呈球形的亚里士多德学派（Aristotelians）妥协，笛卡尔（Descartes）却拒绝了环包天球的观念（我们可以想起，他多么厌恶把宇宙封“在一个球里”〔dans une boule〕）；后来，艾迪生（Addison）为此赞颂他——所用的措辞，或许启发了前引洛夫乔伊（Lovejoy）教授的那些比喻。而早于艾迪生（Addison）一代的丰特奈尔（Fontenelle）（1686年），已经凭借古代宇宙论扼住了宇宙咽喉这一论点，成功赢得了他笔下那位女侯爵对“世界复多”（pluralité des mondes）理论的支持。关于笛卡尔（Descartes），洛夫乔伊（Lovejoy）接着写道：
 
-(Descartes) destroyed those orbs of glass which the whims of antiquity had fixed above . . . (he) scorned to be any longer bounded within the straits[^n26] and crystalline walls of an Aristotelic world.
+> (Descartes) destroyed those orbs of glass which the whims of antiquity had fixed above . . . (he) scorned to be any longer bounded within the straits[^n26] and crystalline walls of an Aristotelic world.
 
-（笛卡尔〔Descartes〕）摧毁了那些由古人的奇想固定在上空的玻璃天球……（他）不屑再受束缚，局限于亚里士多德式（Aristotelic）世界的狭窄空间[^n26]与水晶墙壁之内。
+<!-- 引文段落结束 -->
+
+> （笛卡尔〔Descartes〕）摧毁了那些由古人的奇想固定在上空的玻璃天球……（他）不屑再受束缚，局限于亚里士多德式（Aristotelic）世界的狭窄空间[^n26]与水晶墙壁之内。
+
+<!-- 引文段落结束 -->
 
 But in his departure from the Scholastics, not always did Descartes reject or destroy outright: in some cases, by his new interpretation and qualifications of a theory apparently accepted by him, he manages to undermine gently the theory itself. For example Aristotelian and Scholastic physics had insisted that all action of one body on another could occur only by contact; in the case of activity at a distance, the same was still achieved by interposition of intermediary bodies: cf. St Paulo: "omnis actio fit per contactum, quo fit ut nihil agat in distans nisi per aliquid medium." In discussing this theory Descartes makes use of the old terminology (". . . in sola enim superficie fit contactus"), but as the passage in question shows, when quoted at greater length, the ancient theory has suffered a strange sea-change:
 
 但是，笛卡尔（Descartes）在背离经院学派时，并不总是径直拒斥或摧毁其学说：有时，他通过对自己表面上接受的某一理论加以新的解释和限定，不动声色地动摇了理论本身。例如，亚里士多德式（Aristotelian）和经院学派的物理学曾坚持认为，一个物体对另一个物体的一切作用，都只能通过接触发生；即使是远距离作用，也是通过居间物体的介入实现的：参见 St Paulo：“omnis actio fit per contactum, quo fit ut nihil agat in distans nisi per aliquid medium”〔一切作用都通过接触发生，因此，没有任何东西能够在不借助某种媒介的情况下产生远距离作用〕。笛卡尔（Descartes）讨论这一理论时，使用了旧术语（“. . . in sola enim superficie fit contactus”〔……因为接触只发生在表面〕）；但把有关段落引述得更完整一些，就可以看出，这一古代理论已发生了奇异的蜕变：
 
-. . . nihil plane illud esse a quo sensus nostri afficiantur praeter solam illam superficiem, quae est terminus dimensionum ejus corporis quod sentitur: in sola enim superficie fit contactus; et nullum sensum affici nisi per contactum, non ego solus, sed fere omnes philosophi cum ipso Aristotele affirmant. Ita ut, exempli causâ, panis vel vinum non sentiatur nisi quatenus ejus superficies, vel immediate a sensûs organo, vel mediante aëre aliisve corporibus, ut ego judico, vel, ut ajunt plerique Philosophi: mediantibus speciebus intentionalibus (= the pictures of things which the objects themselves transmit to our senses), attingitur. (VII, 249.)
+> . . . nihil plane illud esse a quo sensus nostri afficiantur praeter solam illam superficiem, quae est terminus dimensionum ejus corporis quod sentitur: in sola enim superficie fit contactus; et nullum sensum affici nisi per contactum, non ego solus, sed fere omnes philosophi cum ipso Aristotele affirmant. Ita ut, exempli causâ, panis vel vinum non sentiatur nisi quatenus ejus superficies, vel immediate a sensûs organo, vel mediante aëre aliisve corporibus, ut ego judico, vel, ut ajunt plerique Philosophi: mediantibus speciebus intentionalibus (= the pictures of things which the objects themselves transmit to our senses), attingitur. (VII, 249.)
 
-. . . nihil plane illud esse a quo sensus nostri afficiantur praeter solam illam superficiem, quae est terminus dimensionum ejus corporis quod sentitur: in sola enim superficie fit contactus; et nullum sensum affici nisi per contactum, non ego solus, sed fere omnes philosophi cum ipso Aristotele affirmant. Ita ut, exempli causâ, panis vel vinum non sentiatur nisi quatenus ejus superficies, vel immediate a sensûs organo, vel mediante aëre aliisve corporibus, ut ego judico, vel, ut ajunt plerique Philosophi: mediantibus speciebus intentionalibus (= the pictures of things which the objects themselves transmit to our senses), attingitur. (VII, 249.)〔……除了那个表面之外，根本没有什么东西能使我们的感官受到作用；这个表面，就是被感知物体各个维度的界限：因为接触只发生在表面；而感官若非通过接触便不会受到作用，不仅我这样断言，几乎所有哲学家，连同亚里士多德（Aristotele）本人，也都如此断言。因此，例如，面包或酒只有在其表面被触及时，才会被感知；这接触或者直接来自感觉器官，或者像我所判断的那样，以空气或其他物体为中介，或者像大多数哲学家所说的那样，以意向形相为中介（＝物体自身传递给我们感官的事物图像）。（第VII卷，第249页。）〕
+<!-- 引文段落结束 -->
+
+> . . . nihil plane illud esse a quo sensus nostri afficiantur praeter solam illam superficiem, quae est terminus dimensionum ejus corporis quod sentitur: in sola enim superficie fit contactus; et nullum sensum affici nisi per contactum, non ego solus, sed fere omnes philosophi cum ipso Aristotele affirmant. Ita ut, exempli causâ, panis vel vinum non sentiatur nisi quatenus ejus superficies, vel immediate a sensûs organo, vel mediante aëre aliisve corporibus, ut ego judico, vel, ut ajunt plerique Philosophi: mediantibus speciebus intentionalibus (= the pictures of things which the objects themselves transmit to our senses), attingitur. (VII, 249.)〔……除了那个表面之外，根本没有什么东西能使我们的感官受到作用；这个表面，就是被感知物体各个维度的界限：因为接触只发生在表面；而感官若非通过接触便不会受到作用，不仅我这样断言，几乎所有哲学家，连同亚里士多德（Aristotele）本人，也都如此断言。因此，例如，面包或酒只有在其表面被触及时，才会被感知；这接触或者直接来自感觉器官，或者像我所判断的那样，以空气或其他物体为中介，或者像大多数哲学家所说的那样，以意向形相为中介（＝物体自身传递给我们感官的事物图像）。（第VII卷，第249页。）〕
+
+<!-- 引文段落结束 -->
 
 For this mediante aëre aliisve corporibus is an allusion to none other than that famous invention of Descartes, the "matière subtile": that tenuous substance with which he imagined all space to be filled (thereby echoing the πνεῦμα of the ancients and anticipating the "ether" of modern physicists) and which also, according to him, could penetrate the interstices of all bodies—including the human body. Thus the "surface at which all contact must occur" becomes, at the hands of Descartes, itself subtly transformed, conditioned by this new element he has introduced.
 
@@ -384,9 +512,13 @@ The matière subtile of Descartes was accepted by Newton (who calls it spiritus 
 
 牛顿（Newton）只在极短距离作用的情况下，接受笛卡尔（Descartes）的精微物质（matière subtile）（他称之为 spiritus subtilis〔精微之气〕）：如黏附、感觉、电和光。但是，对于跨越“immensas distantias〔无垠距离〕”而起作用的引力定律，牛顿（Newton）则完全否认任何此类元素的效力：
 
-[vis gravitatis] agit non pro quantitate superficierum particularum in quas agit (ut solent causae Mechanicae),[^n27] sed pro quantitate materiae solidae; et unius actio in immensas distantias undique extenditur. . . . (p. 484 of the Principia).
+> [vis gravitatis] agit non pro quantitate superficierum particularum in quas agit (ut solent causae Mechanicae),[^n27] sed pro quantitate materiae solidae; et unius actio in immensas distantias undique extenditur. . . . (p. 484 of the Principia).
 
-[vis gravitatis] agit non pro quantitate superficierum particularum in quas agit (ut solent causae Mechanicae),[^n27] sed pro quantitate materiae solidae; et unius actio in immensas distantias undique extenditur. . . . (p. 484 of the Principia).〔［引力］的作用，并非与它所作用的微粒表面的大小成比例（机械性原因通常如此）[^n27]，而是与实质物质的量成比例；一个物体的作用，向四面八方延伸至无垠距离……（《原理》〔Principia〕第484页）。〕
+<!-- 引文段落结束 -->
+
+> [vis gravitatis] agit non pro quantitate superficierum particularum in quas agit (ut solent causae Mechanicae),[^n27] sed pro quantitate materiae solidae; et unius actio in immensas distantias undique extenditur. . . . (p. 484 of the Principia).〔［引力］的作用，并非与它所作用的微粒表面的大小成比例（机械性原因通常如此）[^n27]，而是与实质物质的量成比例；一个物体的作用，向四面八方延伸至无垠距离……（《原理》〔Principia〕第484页）。〕
+
+<!-- 引文段落结束 -->
 
 The Principia mathematica naturalis philosophiae (1684) give us a picture of interstellar space pierced by vital forces working in a vacuum.[^n28] According to him the attraction of the stars is due to tension in the ether; one mass attracts the other "as the rope unites the horse and the load" (chapter De Mundi Systemate). Material bodies (in the words of Bloch, La philosophie de Newton, 1909, p. 330) ". . . se cherchent mutuellement, ou s'agitent l’un l’autre par des émanations, soit qu'elles soient produites par l’action de l’éther, de l'air ou de tel autre milieu qu'on voudra, corporel ou incorporel, qui pousse l'un vers l'autre d'une manière quelconque les corps qui y nagent." Moreover, the famous proposition of the Second Book of the Principia, which aroused the bitter opposition of the Cartesians, established the fact: "si une sphère tourne d'un mouvement uniforme autour d'un axe donné de position, dans un fluide homogène et infini, que le fluide soit mû circulairement par cette seule impulsion, et que chaque partie de ce fluide continue uniformément dans son mouvement, les temps périodiques des parties du fluide seront comme les carrés de leur distance du centre de la sphère" (from Mme du Chatelet's translation).
 
@@ -404,21 +536,37 @@ However, this is not to say that the medium of Newton is actually and throughout
 
 不过，这并不意味着，牛顿（Newton）的 medium 实际上处处都应被界定为“传递影响的媒介”或类似说法；就他的 aetherial medium〔以太介质〕而言，这样的译法至多也只能算笨拙——而在其他许多场合，尤其在《光学》（Opticks）中，medium 更不可能译得如此具体。因为这个名词并不专用于空气，而可以指性质各异的任何物质：
 
-But the truth of this Proposition will further appear by observing, that in the Superficies interceding two transparent Mediums (such as are Air, Glasses, Island Glasses, white transparent Arsenick, Diamonds, &c), the Reflection is stronger or weaker accordingly, as the Superficies hath a greater or less refracting Power (Opticks, Whittaker edition of 1931, p. 247).
+> But the truth of this Proposition will further appear by observing, that in the Superficies interceding two transparent Mediums (such as are Air, Glasses, Island Glasses, white transparent Arsenick, Diamonds, &c), the Reflection is stronger or weaker accordingly, as the Superficies hath a greater or less refracting Power (Opticks, Whittaker edition of 1931, p. 247).
 
-不过，只要观察两种透明介质（如空气、玻璃、冰洲石、透明白砷、金刚石等等）之间的表面，就会进一步看出这一命题的真实性：表面的折射能力较强或较弱，反射也就相应地较强或较弱（《光学》〔Opticks〕，惠特克〔Whittaker〕1931年版，第247页）。
+<!-- 引文段落结束 -->
 
-. . . vibrations in the refracting or reflecting Medium or Substance . . . (ibid., p. 280).
+> 不过，只要观察两种透明介质（如空气、玻璃、冰洲石、透明白砷、金刚石等等）之间的表面，就会进一步看出这一命题的真实性：表面的折射能力较强或较弱，反射也就相应地较强或较弱（《光学》〔Opticks〕，惠特克〔Whittaker〕1931年版，第247页）。
 
-……折射或反射的介质或物质中的振动……（同上，第280页）。
+<!-- 引文段落结束 -->
 
-A very little variation of obliquity will change the reflected Colour, where the thin Body or small Particles is rarer than the ambient Medium (ibid., p. 254).
+> . . . vibrations in the refracting or reflecting Medium or Substance . . . (ibid., p. 280).
 
-当薄体或微粒比周围介质更为稀薄时，倾斜度极微小的变化，就会改变反射的颜色（同上，第254页）。
+<!-- 引文段落结束 -->
 
-Hallucinantur igitur qui credunt agitationem partium Flammae ad pressionem, per Medium ambiens, secum lineas propagandam conducere (Principia, 1714 edition).
+> ……折射或反射的介质或物质中的振动……（同上，第280页）。
 
-Hallucinantur igitur qui credunt agitationem partium Flammae ad pressionem, per Medium ambiens, secum lineas propagandam conducere (Principia, 1714 edition).〔因此，那些相信火焰各部分的激荡有助于压力通过周围介质沿线传播的人，陷入了错觉（《原理》〔Principia〕，1714年版）。〕
+<!-- 引文段落结束 -->
+
+> A very little variation of obliquity will change the reflected Colour, where the thin Body or small Particles is rarer than the ambient Medium (ibid., p. 254).
+
+<!-- 引文段落结束 -->
+
+> 当薄体或微粒比周围介质更为稀薄时，倾斜度极微小的变化，就会改变反射的颜色（同上，第254页）。
+
+<!-- 引文段落结束 -->
+
+> Hallucinantur igitur qui credunt agitationem partium Flammae ad pressionem, per Medium ambiens, secum lineas propagandam conducere (Principia, 1714 edition).
+
+<!-- 引文段落结束 -->
+
+> Hallucinantur igitur qui credunt agitationem partium Flammae ad pressionem, per Medium ambiens, secum lineas propagandam conducere (Principia, 1714 edition).〔因此，那些相信火焰各部分的激荡有助于压力通过周围介质沿线传播的人，陷入了错觉（《原理》〔Principia〕，1714年版）。〕
+
+<!-- 引文段落结束 -->
 
 The one interpretation which is always fitting is simply "element (or substance)." Thus the aetherial (etc.) medium = "the aetherial element" (sc. the air); transparent, refracting medium = "any element of transparent property," "any element serving to aid refraction"; ambient medium = "any element immediately surrounding a body." At the same time, it is also true that a functional connotation (of varying intensity) is ever-present with the term medium; the very choice of this word in reference to the various elements reflects the point of view of a scientist conscious of the potentialities, the properties of all elements with which he has to deal; who in his experiments, in the formulation of his theories, sees any given element as a "factor": as, in some way, an active entity, a means to an end—in the largest sense, as a means through which the efficacy of physical laws manifests itself.
 
@@ -436,13 +584,21 @@ In this Newtonian universe of objective and infinite grandeur man appears in all
 
 在这个具有客观而无限的宏伟规模的牛顿式宇宙中，人被整体、被大全压倒，显得无比渺小；他什么也不是，充其量也只具有相对的价值。[^n35]有些人能够使自己适应这个新宇宙；的确，对于卢梭（Rousseau）和沙夫茨伯里（Shaftsbury）来说，牛顿体系中的无限论激发了与整体神秘地融为一体的冲动。然而，这种全然不顾人的宇宙图景在本质上有某种凄冷之感；在哥白尼（Copernicus）那里，地球已不再是中心，【35a】到了牛顿（Newton）这里，人自身也从其崇高地位跌落，不再是‘万物的尺度’。因而也就不难理解，歌德（Goethe）这样的人何以会反抗这一体系（克罗齐（Croce）在《批评》（Critica）XXXVIII，170中称之为‘la vana e assurda polemica contro il Newton’，即‘对牛顿（Newton）的徒劳而荒谬的论战’），因为他渴望感到，自己的宇宙受到一种施惠的大气的护佑：
 
-Die Erde empfand er als ein kugelhaft in sich abgeschlossenes Lebewesen, gleichsam mit einem eignen körperartigen Organismus und eigner Atmosphäre, die er durch eigne Normen tätig und leidend wissen wollte, ohne willkürlich masslose und zufällige Eingriffe aus dem unermesslichen und gestaltlosen Weltraum. Mit andren Worten: seine Vorstellungsart war selbst bei Betrachtung der anorganischen Naturreiche, der Luft und der Steinwelt, wesentlich bedingt durch das eigentliche Körpergefühl, auch hier war ihm der menschliche Organismus, die begrenzte, in sich abgeschlossene, aber von inneren eignen Bildungskräften erfüllte Gestalt, das Mass, ja das Bild der Erscheinungen.
+> Die Erde empfand er als ein kugelhaft in sich abgeschlossenes Lebewesen, gleichsam mit einem eignen körperartigen Organismus und eigner Atmosphäre, die er durch eigne Normen tätig und leidend wissen wollte, ohne willkürlich masslose und zufällige Eingriffe aus dem unermesslichen und gestaltlosen Weltraum. Mit andren Worten: seine Vorstellungsart war selbst bei Betrachtung der anorganischen Naturreiche, der Luft und der Steinwelt, wesentlich bedingt durch das eigentliche Körpergefühl, auch hier war ihm der menschliche Organismus, die begrenzte, in sich abgeschlossene, aber von inneren eignen Bildungskräften erfüllte Gestalt, das Mass, ja das Bild der Erscheinungen.
 
-他感到地球是一个呈球状、自身封闭的生命体，仿佛具有自身的身体般的有机组织和自身的大气；他愿相信，它依其自身的规范而能动、受动，不受那无边无际、无形无状的宇宙空间所施加的任意无度而偶然的干预。换言之：即使在考察无机的自然诸界、空气和岩石世界时，他的表象方式也从根本上受本真的身体感觉所制约；在这里，人的有机体——这一有界限、自身封闭、却充满内在的自身塑形力量的形态——对他而言同样是显象的尺度，甚至是显象的图像。
+<!-- 引文段落结束 -->
 
-Seine ganze Naturlehre ist die ins Theoretische projizierte, auf alle Naturreiche angewandte Umsetzung eines mit seinem Leib schon gegebnen Instinkts, der ihn bis in die entlegensten Forschungen hinein führte, und dieser Instinkt war eben der griechische, wie er sich in dem Wort πάντων μέτρον ἄνθρωπος manifestiert, auf deutsch: der Leib ist die Grundlage unsrer Erkenntnis, der Sinn der Welt.[^n36]
+> 他感到地球是一个呈球状、自身封闭的生命体，仿佛具有自身的身体般的有机组织和自身的大气；他愿相信，它依其自身的规范而能动、受动，不受那无边无际、无形无状的宇宙空间所施加的任意无度而偶然的干预。换言之：即使在考察无机的自然诸界、空气和岩石世界时，他的表象方式也从根本上受本真的身体感觉所制约；在这里，人的有机体——这一有界限、自身封闭、却充满内在的自身塑形力量的形态——对他而言同样是显象的尺度，甚至是显象的图像。
 
-他的整个自然学说，都是一种与他的活的身体一同已然给定的本能的转化，是将这种本能投射到理论领域，并运用于自然诸界；这种本能引导他深入最偏远的研究领域，而它恰恰就是希腊式的本能，表现在‘πάντων μέτρον ἄνθρωπος’（pantōn metron anthrōpos，‘人是万物的尺度’）这句话中，换成德语来说就是：活的身体是我们认识的基础，是世界的意义。[^n36]
+<!-- 引文段落结束 -->
+
+> Seine ganze Naturlehre ist die ins Theoretische projizierte, auf alle Naturreiche angewandte Umsetzung eines mit seinem Leib schon gegebnen Instinkts, der ihn bis in die entlegensten Forschungen hinein führte, und dieser Instinkt war eben der griechische, wie er sich in dem Wort πάντων μέτρον ἄνθρωπος manifestiert, auf deutsch: der Leib ist die Grundlage unsrer Erkenntnis, der Sinn der Welt.[^n36]
+
+<!-- 引文段落结束 -->
+
+> 他的整个自然学说，都是一种与他的活的身体一同已然给定的本能的转化，是将这种本能投射到理论领域，并运用于自然诸界；这种本能引导他深入最偏远的研究领域，而它恰恰就是希腊式的本能，表现在‘πάντων μέτρον ἄνθρωπος’（pantōn metron anthrōpos，‘人是万物的尺度’）这句话中，换成德语来说就是：活的身体是我们认识的基础，是世界的意义。[^n36]
+
+<!-- 引文段落结束 -->
 
 (To be continued)
 
