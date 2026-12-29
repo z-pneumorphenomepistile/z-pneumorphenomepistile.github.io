@@ -11,6 +11,14 @@ permalink: /search.json
     {{ post.source_title }}
     {{ post.translation_note }}
     {{ post.content | markdownify | strip_html }}
+
+    {% if post.book_id %}
+      {% assign chapters = site.pages | where: "book_id", post.book_id | sort: "chapter_order" %}
+      {% for chapter in chapters %}
+        {{ chapter.title }}
+        {{ chapter.content | markdownify | strip_html }}
+      {% endfor %}
+    {% endif %}
   {% endcapture %}
   {
     "url": {{ post.url | relative_url | jsonify }},
