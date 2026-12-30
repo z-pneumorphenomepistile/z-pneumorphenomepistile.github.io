@@ -14,7 +14,7 @@ permalink: /books/book-01/chapter-02/
 
 [← 返回全书目录]({{ '/books/book-01/' | relative_url }})
 
-# MILIEU AND AMBIANCE: AN ESSAY IN HISTORICAL SEMANTICS
+
 环境和气氛：一篇历史语义学论文（Milieu and Ambiance: An Essay in Historical Semantics）
 
 
