@@ -1,0 +1,194 @@
+---
+layout: default
+---
+
+<style>
+  .book-back {
+    margin: 0 0 36px;
+    font-size: 13px;
+    color: #777777;
+  }
+
+  .book-back a {
+    text-decoration: none;
+  }
+
+  .book-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 56px;
+    align-items: start;
+  }
+
+  .book-info,
+  .book-contents {
+    min-width: 0;
+  }
+
+  .book-title {
+    margin: 0 0 24px;
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .book-meta {
+    margin-bottom: 30px;
+    color: #777777;
+    font-size: 14px;
+  }
+
+  .book-meta p {
+    margin: 0 0 10px;
+  }
+
+  .book-cover {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin: 0 0 30px;
+  }
+
+  .book-intro {
+    font-size: 15px;
+    line-height: 1.95;
+  }
+
+  .book-intro h2 {
+    margin: 30px 0 14px;
+    font-size: 18px;
+  }
+
+  .book-contents-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #dddddd;
+  }
+
+  .book-contents-heading h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  .book-contents-heading span {
+    flex-shrink: 0;
+    color: #888888;
+    font-size: 12px;
+  }
+
+  .book-chapters {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .book-chapters li {
+    margin: 0;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .book-chapters a {
+    display: block;
+    padding: 20px 0;
+    font-size: 16px;
+    line-height: 1.7;
+    text-decoration: none;
+  }
+
+  .book-chapters a:hover {
+    color: #777777;
+    text-decoration: underline;
+  }
+
+  .book-empty {
+    padding: 20px 0;
+    color: #888888;
+    font-size: 14px;
+  }
+
+  @media (max-width: 700px) {
+    .book-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .book-back {
+      margin-bottom: 28px;
+    }
+
+    .book-cover {
+      max-width: 240px;
+    }
+  }
+</style>
+
+{% assign chapters = site.pages | where: "book_id", page.book_id | sort: "chapter_order" %}
+
+<p class="book-back">
+  <a href="{{ '/' | relative_url }}">← 返回文章列表</a>
+</p>
+
+<div class="book-grid">
+  <section class="book-info" aria-labelledby="book-title">
+    <h1 id="book-title" class="book-title">
+      {{ page.title | escape }}
+    </h1>
+
+    <div class="book-meta">
+      {% if page.author %}
+        <p>
+          <strong>原作者：</strong>{{ page.author | escape }}
+        </p>
+      {% endif %}
+
+      {% if page.translator %}
+        <p>
+          <strong>译者：</strong>{{ page.translator | escape }}
+        </p>
+      {% endif %}
+
+      {% if page.date %}
+        <p>
+          <strong>发布日期：</strong>{{ page.date | date: "%Y.%m.%d" }}
+        </p>
+      {% endif %}
+    </div>
+
+    {% if page.cover and page.cover != "" %}
+      <img
+        class="book-cover"
+        src="{{ page.cover | relative_url }}"
+        alt="{{ page.title | escape }}封面">
+    {% endif %}
+
+    <div class="book-intro">
+      {{ content }}
+    </div>
+  </section>
+
+  <nav class="book-contents" aria-labelledby="book-contents-title">
+    <div class="book-contents-heading">
+      <h2 id="book-contents-title">章节目录</h2>
+      <span>{{ chapters.size }} 个章节</span>
+    </div>
+
+    {% if chapters.size > 0 %}
+      <ul class="book-chapters">
+        {% for chapter in chapters %}
+          <li>
+            <a href="{{ chapter.url | relative_url }}">
+              {{ chapter.title | escape }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="book-empty">章节正在整理中。</p>
+    {% endif %}
+  </nav>
+</div>
