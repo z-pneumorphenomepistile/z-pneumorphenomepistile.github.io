@@ -1,306 +1,108 @@
 ---
 layout: default
 ---
-
 <style>
-  .home-intro {
-    padding: 12px 0 52px;
-  }
-
-  .home-intro h1 {
-    margin: 0 0 18px;
-    font-size: clamp(32px, 5vw, 42px);
-    font-weight: 500;
-    letter-spacing: 0.04em;
-  }
-
-  .home-intro p {
-    margin: 0;
-    color: #777777;
-    font-size: 15px;
-  }
-
-  .home-search {
-    margin-bottom: 36px;
-  }
-
-  .home-search label {
-    display: block;
-    margin-bottom: 10px;
-    font-size: 14px;
-  }
-
-  .home-search input {
-    display: block;
-    width: 100%;
-    padding: 12px 14px;
-    border: 1px solid #dddddd;
-    border-radius: 0;
-    background: #ffffff;
-    color: #262626;
-    font: inherit;
-    font-size: 15px;
-    appearance: none;
-  }
-
-  .home-search input:focus {
-    border-color: #777777;
-    outline: 2px solid #eeeeee;
-    outline-offset: 2px;
-  }
-
-  .home-search input::placeholder {
-    color: #999999;
-  }
-
-  .search-status {
-    margin: 10px 0 0;
-    color: #888888;
-    font-size: 12px;
-  }
-
-  .archive-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    padding-bottom: 16px;
-    border-bottom: 1px solid #dddddd;
-  }
-
-  .archive-heading h2 {
-    margin: 0;
-    font-size: 16px;
-    font-weight: 500;
-  }
-
-  .archive-heading span {
-    color: #888888;
-    font-size: 12px;
-  }
-
-  .home-posts {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .home-posts li {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 24px;
-    align-items: baseline;
-    padding: 24px 0;
-    border-bottom: 1px solid #eeeeee;
-  }
-
-  .home-posts li[hidden] {
-    display: none;
-  }
-
-  .home-post-title {
-    font-size: 18px;
-    line-height: 1.6;
-    text-decoration: none;
-  }
-
-  .home-post-title:hover {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-  }
-
-  .home-post-author {
-    margin: 8px 0 0;
-    color: #888888;
-    font-size: 13px;
-  }
-
-  .home-posts time {
-    color: #888888;
-    font-size: 12px;
-    font-variant-numeric: tabular-nums;
-    white-space: nowrap;
-  }
-
-  .home-empty {
-    padding: 24px 0;
-    color: #888888;
-    font-size: 14px;
-  }
-
-  @media (max-width: 600px) {
-    .home-intro {
-      padding-bottom: 36px;
-    }
-
-    .home-posts li {
-      grid-template-columns: 1fr;
-      gap: 8px;
-      padding: 20px 0;
-    }
-
-    .home-post-title {
-      font-size: 17px;
-    }
+  .library { display:grid; grid-template-columns: 17rem minmax(0,1fr); gap: 2rem; }
+  .subjects { align-self:start; position:sticky; top:24px; font-size:14px; }
+  .subjects a { display:flex; justify-content:space-between; gap:8px; text-decoration:none; padding:6px 8px; color:#555; overflow-wrap:anywhere; }
+  .subjects a[aria-current] { color:#222; background:#f4f3ef; font-weight:600; }
+  .subjects a:hover, .entries a:hover { text-decoration:underline; }
+  .subjects small { flex-shrink:0; color:#777; }
+  .library h1 { margin-bottom:8px; }
+  .intro { color:#666; font-size:15px; }
+  .library input { display:block; width:100%; padding:10px 12px; border:1px solid #ccc; font:inherit; font-size:15px; margin:22px 0 8px; }
+  #status { font-size:13px; color:#666; }
+  .entries { list-style:none; padding:0; margin:0; border-top:1px solid #ddd; }
+  .entries li { padding:20px 0; border-bottom:1px solid #eee; }
+  .entries a { display:block; font-size:18px; text-decoration:none; line-height:1.6; }
+  .entries time { float:right; margin:4px 0 0 12px; color:#666; font-size:12px; }
+  .entries p { margin:6px 0 0; color:#666; font-size:13px; }
+  .entries .tag { font-size:12px; color:#58654d; }
+  @media(max-width:720px) {
+    .library { grid-template-columns:1fr; gap:24px; }
+    .subjects { position:static; }
+    .entries time { float:none; display:block; margin:0 0 6px; }
   }
 </style>
-
-<section class="home-intro">
-  <h1>{{ site.title | escape }}</h1>
-  <p>{{ site.description | escape }}</p>
-</section>
-
-<div class="home-search" role="search">
-  <label for="article-search">检索文章</label>
-
-  <input
-    id="article-search"
-    type="search"
-    placeholder="输入标题、作者或正文关键词……"
-    aria-controls="article-list"
-    aria-describedby="search-status"
-    autocomplete="off">
-
-  <p id="search-status" class="search-status" role="status">
-    输入即检索，清空后显示全部文章。
-  </p>
-</div>
-
-<section aria-labelledby="archive-title">
-  <div class="archive-heading">
-    <h2 id="archive-title">文章</h2>
-    <span id="article-count">{{ site.posts.size }} 篇</span>
-  </div>
-
-  {% if site.posts.size > 0 %}
-    <ul id="article-list" class="home-posts">
+<div class="library">
+  <nav class="subjects" aria-label="学术方向">
+    {% assign topics = "引譬連類|Morphologie-Wissenspoetik|Metaphorologie-Unbegrifflichkeit|Épistémologie Historique|Rhetorik-EPISTYLE|Literaturwissenschaft" | split: "|" %}
+    {% for topic in topics %}
+      {% assign items = site.posts | where: "subject", topic %}
+      <a href="#topic-{{ forloop.index }}" data-topic="{{ topic | escape }}">
+        {{ topic | escape }} <small>{{ items.size }}</small>
+      </a>
+    {% endfor %}
+  </nav>
+  <section>
+    <h1>{{ site.title | escape }}</h1>
+    <p class="intro">{{ site.description | escape }}</p>
+    <input type="search" id="query" placeholder="检索标题、作者或正文" aria-label="检索文章与书籍">
+    <p id="status" role="status">{{ site.posts.size }} 篇</p>
+    <ul class="entries">
       {% for post in site.posts %}
-        <li data-post-url="{{ post.url | relative_url | escape }}">
-          <div>
-            <a class="home-post-title"
-               href="{{ post.url | relative_url }}">
-              {{ post.title | escape }}
-            </a>
-
-            {% if post.author %}
-              <p class="home-post-author">
-                {{ post.author | escape }}
-              </p>
-            {% endif %}
-          </div>
-
-          <time datetime="{{ post.date | date_to_xmlschema }}">
-            {{ post.date | date: "%Y.%m.%d" }}
-          </time>
+        {% assign label = "未分类" %}
+        {% if topics contains post.subject %}
+          {% assign label = post.subject %}
+        {% endif %}
+        <li data-topic="{{ label | escape }}" data-url="{{ post.url | relative_url | escape }}">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+          <a href="{{ post.url | relative_url | escape }}">{{ post.title | escape }}</a>
+          <p><span class="tag">{{ label | escape }}</span>{% if post.author %} · {{ post.author | escape }}{% endif %}</p>
         </li>
       {% endfor %}
     </ul>
-  {% else %}
-    <p class="home-empty">第一篇译文正在整理中。</p>
-  {% endif %}
-</section>
-
+  </section>
+</div>
 <script>
-  (() => {
-    const input = document.getElementById("article-search");
-    const status = document.getElementById("search-status");
-    const count = document.getElementById("article-count");
-    const rows = Array.from(
-      document.querySelectorAll("#article-list > li")
-    );
+  const links = Array.from(document.querySelectorAll('.subjects a'));
+  const rows = Array.from(document.querySelectorAll('.entries li'));
+  const input = document.getElementById('query');
+  const statusLine = document.getElementById('status');
+  let index = null;
+  let loading = false;
+  let failed = false;
 
-    const indexUrl = {{ '/search.json' | relative_url | jsonify }};
-    let indexPromise = null;
-    let requestId = 0;
-
-    function loadIndex() {
-      if (!indexPromise) {
-        indexPromise = fetch(indexUrl, { cache: "no-cache" })
-          .then(response => {
-            if (!response.ok) {
-              throw new Error("无法加载检索数据");
-            }
-            return response.json();
-          })
-          .then(posts => {
-            return new Map(
-              posts.map(post => [
-                post.url,
-                String(post.text || "").toLowerCase()
-              ])
-            );
-          })
-          .catch(error => {
-            indexPromise = null;
-            throw error;
-          });
-      }
-
-      return indexPromise;
+  function filterEntries() {
+    const selected = links.find(link => link.hash === location.hash);
+    links.forEach(link => link.removeAttribute('aria-current'));
+    if (selected) selected.setAttribute('aria-current', 'true');
+    const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    if (words.length && !index && !loading && !failed) {
+      loading = true;
+      fetch({{ '/search.json' | relative_url | jsonify }}, {cache:'no-cache'})
+        .then(response => {
+          if (!response.ok) throw new Error('检索数据加载失败');
+          return response.json();
+        })
+        .then(posts => {
+          index = new Map(posts.map(post => [post.url, String(post.text).toLowerCase()]));
+        })
+        .catch(() => { failed = true; })
+        .finally(() => { loading = false; filterEntries(); });
     }
-
-    function showAll() {
-      rows.forEach(row => {
-        row.hidden = false;
-      });
-      count.textContent = rows.length + " 篇";
+    let count = 0;
+    for (const row of rows) {
+      const inTopic = !selected || selected.dataset.topic === row.dataset.topic;
+      const text = row.textContent.toLowerCase() + ' ' + (index?.get(row.dataset.url) || '');
+      row.hidden = !inTopic || !words.every(word => text.includes(word));
+      if (!row.hidden) count++;
     }
+    statusLine.textContent = (selected ? selected.dataset.topic + ' · ' : '') + count + ' 篇' +
+      (!count && !words.length ? ' · 暂无内容' : '') +
+      (!count && words.length && !loading ? ' · 没有匹配的记录' : '') +
+      (words.length && loading ? ' · 正在加载正文' : '') +
+      (words.length && failed ? ' · 暂时仅检索列表文字' : '');
+  }
 
-    async function search() {
-      const currentRequest = ++requestId;
-      const query = input.value.trim().toLowerCase();
-
-      if (!query) {
-        showAll();
-        status.textContent = "输入即检索，清空后显示全部文章。";
-        return;
-      }
-
-      status.textContent = "正在检索……";
-
-      try {
-        const index = await loadIndex();
-
-        if (currentRequest !== requestId) {
-          return;
-        }
-
-        const keywords = query.split(/\s+/);
-        let matches = 0;
-
-        rows.forEach(row => {
-          const text = index.get(row.dataset.postUrl) || "";
-          const matched = keywords.every(word => text.includes(word));
-
-          row.hidden = !matched;
-
-          if (matched) {
-            matches += 1;
-          }
-        });
-
-        count.textContent = matches + " 篇";
-
-        status.textContent = matches > 0
-          ? "找到 " + matches + " 篇文章。清空输入框可恢复全部文章。"
-          : "没有找到匹配的文章，请换一个关键词。";
-      } catch (error) {
-        if (currentRequest !== requestId) {
-          return;
-        }
-
-        showAll();
-        status.textContent =
-          "暂时无法加载检索数据，已显示全部文章。请稍后重新输入关键词。";
-      }
+  links.forEach(link => link.addEventListener('click', event => {
+    input.value = '';
+    if (location.hash === link.hash) {
+      event.preventDefault();
+      location.hash = '';
     }
-
-    input.addEventListener("input", search);
-
-    input.addEventListener("keydown", event => {
-      if (event.key === "Enter") {
-        event.preventDefault();
-        search();
-      }
-    });
-  })();
+  }));
+  window.addEventListener('hashchange', filterEntries);
+  input.addEventListener('input', filterEntries);
+  filterEntries();
 </script>
