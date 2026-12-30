@@ -17,7 +17,6 @@ permalink: /books/book-01/chapter-02/
 # MILIEU AND AMBIANCE: AN ESSAY IN HISTORICAL SEMANTICS
 环境和气氛：一篇历史语义学论文（Milieu and Ambiance: An Essay in Historical Semantics）
 
-## 3
 
 Continued
 
@@ -251,9 +250,11 @@ Thus, at the touch of a poet's hand, a cycle is completed: from physics to biolo
 
 这样，诗人手一触，一个循环便完成了：从物理学到生物学，到社会学，到民众语言——再由这里到新物理学！<a id="b01-c02-main-ref-69-2" href="#b01-c02-main-note-69" style="font-weight:700;text-decoration:none;">【69】</a>词语材料竟有如此可惊叹的恒常性，历经观念变化的流转而存活！仿佛西方人更善于把现成词语的细微差别、内涵及其内在财富加以增殖，而不是创造新的词语材料；一个新的思想似乎力求披上熟悉旧装束。福斯勒（Vossler）曾说过：“思想只有从它语言性的前生命的幼虫中脱出，并扔掉死去的蛹壳，才能成为概念。”但他忽略了这样一个真理：在语言中，蛹可以同蝴蝶一起继续活着。我们永远随身携带着这些蛹，这些人类思维的原始“蛋壳”。<a id="b01-c02-main-ref-70-2" href="#b01-c02-main-note-70" style="font-weight:700;text-decoration:none;">【70】</a>
 
-* * * * * * * * * * * * *
 
-## 4
+* * * * *   * * * * *   * * * * *
+
+* * * * *   * * * * *   * * * * *
+
 
 This paper has represented an attempt to trace the reflections of Greek περιέχον through the centuries. We have sought on the one hand, to follow the history of a word: the word περιέχον as this was continued by the Romance ambiens: "that which embraces, envelops, enfolds." This περιέχονambiens has suffered peripeties as great as the rise and fall of the world empires pictured by Bossuet: once the expression of sympathy and harmony between universe and man, it became, at the hands of Newton, a trivial stereotyped epithet applicable to any substance serving in an experiment. But then, infused with vitality by the biologists, its contact with mankind, too, renewed, it has finally come into its old inheritance of warmth and sympathy; ambiance is our spiritual περιέχον.
 
@@ -278,6 +279,12 @@ LEO SPITZER.
 THE JOHNS HOPKINS UNIVERSITY, BALTIMORE, MARYLAND.
 
 约翰斯·霍普金斯大学（The Johns Hopkins University），巴尔的摩，马里兰。
+
+
+
+* * * * *   * * * * *   * * * * *
+
+
 
 ## APPENDIX: EUROPEAN SYNONYMS OF THE TAINIAN milieu
 
@@ -335,6 +342,10 @@ Among the European languages, Italian is particularly loyal to its indigenous wo
 
 在欧洲语言中，意大利语尤其忠实于它本土的词语材料，倾向于用新的语义细微差别来丰富它的旧词。
 
+
+* * * * *   * * * * *   * * * * *
+
+
 ### II. IN SPANISH
 
 II. 西班牙语
@@ -350,6 +361,10 @@ According to this conservative thinker, so concerned with Spanish values, the ta
 Ortega could not have been aware of the threatening nuance which had accrued to the Latin circumstare (v. note 12); I feel confident that, conversant as he is with German philosophy and poetry, he has simply translated the German Umwelt (does not "the silent things" remind us of Rilke?) while, at the same time, he has introduced something of his "Mediterranean" philosophy, according to which the "presence" of a phenomenon is more important than its "essence." La circunstancia is as "present" as is the ego: man, living with his ego in the circunstancia, must restore its significance and thus free himself from the tyranny of biology. Américo Castro, speaking of Ortega's egotistic manner of philosophizing, comments: "The Iberian mind can never 'take off' from the vital base on which it is grounded"; this leads up to his final statement about Spanish civilization: "for the Spaniard, man and his milieu form a vital unity"—a statement which should be interpreted in the light of Ortega's yo y mi circunstancia.
 
 奥特加（Ortega）不可能知道拉丁语circumstare（参见注12）所积累的那种威胁性细微差别；我确信，既然他熟悉德国哲学与诗歌，他只是翻译了德语Umwelt（“沉默的事物”不也让我们想起里尔克［Rilke］吗？），同时又引入了他的“地中海”哲学中的某些东西；按照这种哲学，一个现象的“在场”比它的“本质”更重要。La circunstancia与自我一样是“在场”的：与他的自我一起生活在circunstancia中的人，必须恢复它的意义，从而把自己从生物学的暴政中解放出来。阿梅里科·卡斯特罗（Américo Castro）在谈到奥特加（Ortega）那种自我中心的哲思方式时评论说：“伊比利亚心灵永远不能从它所扎根的生命基础起飞”；这引向他对西班牙文明的最后论断：“对西班牙人而言，人与他的环境构成一个生命统一体”——这个论断应当联系奥特加（Ortega）的“yo y mi circunstancia”（我就是我，以及我的境况）来理解。
+
+
+* * * * *   * * * * *   * * * * *
+
 
 ### III. IN ENGLISH
 
@@ -390,6 +405,10 @@ Surroundings（周围环境）译自法语的les environs，但很少带有接�
 As a reaction against the deterministic element prevalent in environment, William James used the word tone (in the meaning of róvos "tension," tonic = "strengthening," etc., and yet also with a punning allusion to the musical tone) in reference to that part of the ambiente which can and, according to James' activistic philosophy, which should, be created by man; cf. his essay "Great Men and their Environment "(1880): "the tone created by these great men is taken (over) by others."
 
 为了反抗environment中盛行的决定论要素，威廉·詹姆斯（William James）使用tone一词（其含义为τόνος［tonos，张力］，“tonic”意为“增强”，等等，同时又双关地暗指音乐上的音调），指代ambiente中能够、并且按照詹姆斯（James）的行动主义哲学应当由人来创造的那一部分；参见他的文章〈大人物及其环境〉（"Great Men and their Environment"，1880）：“这些大人物所创造出来的音调（tone），被其他人接受（接续）。”
+
+
+* * * * *   * * * * *   * * * * *
+
 
 ### IV. GERMAN UMWELT
 
