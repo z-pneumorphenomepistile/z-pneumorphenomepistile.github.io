@@ -20,9 +20,12 @@ Milieu and Ambiance: An Essay in Historical Semantics[^n1]
 
 ---
 
-“. . . Everything is the center of a paradise” (Novalis)
+> “. . . Everything is the center of a paradise” (Novalis)
 
 “……万物都是乐园的中心”（诺瓦利斯（Novalis））
+
+<!-- 引文段落结束 -->
+
 
 In Studia neophilologica XII (Uppsala 1939-40), 91-119, Karl Michaëlsson, the well-known Swedish linguist, has investigated a problem of exciting interest for modern times. Taking as his point of departure the Swedish word stämning, which, according to Bellessort's work, La Suède (1910), suggests the idea of an inexpressible harmony between men, things, and situations, and comparing with it the French neologism ambiance (more intellectual, and, unlike stämning, inapplicable to the état d’âme of a human being), he finds in both these terms an expression of that modern and anti-Cartesian desire to penetrate "les sombres tunnels de l'inexprimable." He then points out that (1) air ambiant was a Latinized expression of the savants of the sixteenth century (the translators of Aristotle; A. Paré, etc.) which paralleled the use of ambire in Pliny and Seneca (hic ventus circumactus et ambiens locum ... turbo est). He shows further that (2) the eighteenth-century translations of Newton revived the use of ambiant (milieu ambiant translating the English ambient medium): l’air ambiant appears in Rousseau and Lamartine; (3) along with the numerous modern examples of ambiance (which is attested first with Edmond de Goncourt), there are also frequent examples of atmosphère and climat; (4) aria ambiente is found in Italian with Galileo as early as 1656, and the substantive ambiente, attested in the seventeenth century, is quite frequent in this language (cf. the modern derivative ambientarsi "to acclimate oneself") and may indeed have contributed to the development of the French cognate; in Spanish, el ambiente is attested since 1692 (Michaëlsson fails to note that aire ambiente is to be found as early as 1587 in Virues' epic Monserrate).
 
