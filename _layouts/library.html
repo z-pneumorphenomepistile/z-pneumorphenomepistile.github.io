@@ -7,13 +7,28 @@ layout: default
     padding-inline: clamp(24px, 3vw, 56px);
   }
   .library {
+    --sidebar-width: max(17rem, 22%);
     display: grid;
-    grid-template-columns: minmax(17rem, 22%) minmax(0, 1fr);
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
     gap: clamp(32px, 6vw, 112px);
   }
-  .library section { width: 100%; max-width: 1000px; min-width: 0; }
+  .library section { grid-column: 2; width: 100%; max-width: 1000px; min-width: 0; }
   .library h1 { overflow-wrap: anywhere; }
-  .subjects { align-self:start; position:sticky; top:24px; font-size:14px; }
+  .subjects {
+    position: fixed;
+    left: clamp(24px, 3vw, 56px);
+    top: min(150px, 20vh);
+    width: max(17rem, calc((100% - 2 * clamp(24px, 3vw, 56px)) * 0.22));
+    max-height: 75vh;
+    overflow-y: auto;
+    font-size: 14px;
+  }
+  .entries li[hidden], .pagination[hidden] { display: none; }
+  .pin { font-size: 12px; color: #58654d; margin-right: 10px; }
+  .pagination { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 32px; }
+  .pagination a { padding: 5px 10px; text-decoration: none; color: #686868; }
+  .pagination a:hover { text-decoration: underline; }
+  .pagination [aria-current] { color: #222; font-weight: 700; border-bottom: 1px solid; }
   .subjects a { display:flex; justify-content:space-between; gap:8px; text-decoration:none; padding:6px 8px; color:#555; overflow-wrap:anywhere; }
   .subjects a[aria-current] { color:#222; background:#f4f3ef; font-weight:600; }
   .subjects a:hover, .entries a:hover { text-decoration:underline; }
@@ -31,7 +46,8 @@ layout: default
   @media(max-width:800px) {
     .site-shell { padding-inline: 20px; }
     .library { grid-template-columns:1fr; gap:24px; }
-    .subjects { position:static; }
+    .subjects { position:static; width:auto; max-height:none; }
+    .library section { grid-column: 1; }
     .entries time { float:none; display:block; margin:0 0 6px; }
   }
 </style>
@@ -55,12 +71,9 @@ layout: default
       <h1>{{ page.topic | escape }}</h1>
       {% if page.description %}
         <p class="intro">
-  {% if page.intro_italic %}
-    <em>{{ page.description | escape }}</em>
-  {% else %}
-    {{ page.description | escape }}
-  {% endif %}
-</p>
+          {% if page.intro_italic %}<em>{{ page.description | escape }}</em>
+          {% else %}{{ page.description | escape }}{% endif %}
+        </p>
       {% endif %}
     {% else %}
       <h1>{{ site.title | escape }}</h1>
@@ -69,27 +82,56 @@ layout: default
     <input type="search" id="query" placeholder="检索标题、作者或正文" aria-label="检索文章与书籍">
     <p id="status" role="status">{{ records.size }} 篇{% if records.size == 0 %} · 暂无内容{% endif %}</p>
     <ul class="entries">
-      {% for post in records %}
+      {% assign pinned = records | where: "pinned", true %}
+      {% assign ordinary = records | where_exp: "post", "post.pinned != true" %}
+      {% assign ordered = pinned | concat: ordinary %}
+      {% for post in ordered %}
         {% assign label = "未分类" %}
         {% if topics contains post.subject %}
           {% assign label = post.subject %}
         {% endif %}
         <li data-url="{{ post.url | relative_url | escape }}">
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
-          <a href="{{ post.url | relative_url | escape }}">{{ post.title | escape }}</a>
+          <a href="{{ post.url | relative_url | escape }}">{% if post.pinned == true %}<span class="pin">置顶</span>{% endif %}{{ post.title | escape }}</a>
           <p><span class="tag">{{ label | escape }}</span>{% if post.author %} · {{ post.author | escape }}{% endif %}</p>
         </li>
       {% endfor %}
     </ul>
+    <nav class="pagination" aria-label="分页" hidden></nav>
   </section>
 </div>
 <script>
   const rows = Array.from(document.querySelectorAll('.entries li'));
   const input = document.getElementById('query');
   const statusLine = document.getElementById('status');
+  const pageSize = 10;
+  const pagination = document.querySelector('.pagination');
   let index = null;
   let loading = false;
   let failed = false;
+
+  function pageLink(number, label, current) {
+    const link = document.createElement('a');
+    link.href = '#page-' + number;
+    link.textContent = label;
+    if (number === current) link.setAttribute('aria-current', 'page');
+    pagination.append(link);
+  }
+
+  function showPages(total, current) {
+    pagination.replaceChildren();
+    pagination.hidden = total < 2;
+    if (pagination.hidden) return;
+    if (current > 1) pageLink(current - 1, '上一页', current);
+    let previous = 0;
+    for (let number = 1; number <= total; number++) {
+      if (number !== 1 && number !== total && Math.abs(number - current) > 2) continue;
+      if (number > previous + 1) pagination.append('…');
+      pageLink(number, String(number), current);
+      previous = number;
+    }
+    if (current < total) pageLink(current + 1, '下一页', current);
+  }
 
   function filterEntries() {
     const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -106,20 +148,38 @@ layout: default
         .catch(() => { failed = true; })
         .finally(() => { loading = false; filterEntries(); });
     }
-    let count = 0;
-    for (const row of rows) {
+    const matches = rows.filter(row => {
       const text = row.textContent.toLowerCase() + ' ' + (index?.get(row.dataset.url) || '');
-      row.hidden = !words.every(word => text.includes(word));
-      if (!row.hidden) count++;
-    }
+      return words.every(word => text.includes(word));
+    });
+    const count = matches.length;
+    const total = Math.ceil(count / pageSize);
+    const requested = Number(location.hash.match(/^#page-(\d+)$/)?.[1]) || 1;
+    const current = Math.max(1, Math.min(requested, total));
+    const start = (current - 1) * pageSize;
+    const visible = new Set(matches.slice(start, start + pageSize));
+    rows.forEach(row => { row.hidden = !visible.has(row); });
+    showPages(total, current);
     statusLine.textContent = count + ' 篇' +
+      (total > 1 ? ' · 第 ' + current + ' / ' + total + ' 页' : '') +
       (!count && !words.length ? ' · 暂无内容' : '') +
       (!count && words.length && !loading ? ' · 没有匹配的记录' : '') +
       (words.length && loading ? ' · 正在加载正文' : '') +
       (words.length && failed ? ' · 暂时仅检索列表文字' : '');
   }
 
-  input.addEventListener('input', filterEntries);
+  input.addEventListener('input', () => {
+    if (location.hash.startsWith('#page-')) {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+    filterEntries();
+  });
+  window.addEventListener('hashchange', () => {
+    filterEntries();
+    if (location.hash.startsWith('#page-')) {
+      document.querySelector('.library section').scrollIntoView();
+    }
+  });
   window.addEventListener('pageshow', filterEntries);
   filterEntries();
 </script>
