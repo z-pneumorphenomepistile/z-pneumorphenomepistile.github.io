@@ -58,7 +58,7 @@ layout: default
       {% endif %}
     {% else %}
       <h1>{{ site.title | escape }}</h1>
-      <p class="intro">{{ site.description | escape }}</p>
+      <p class="intro"><em>{{ site.description | escape }}</em></p>
     {% endif %}
     <input type="search" id="query" placeholder="检索标题、作者或正文" aria-label="检索文章与书籍">
     <p id="status" role="status">{{ records.size }} 篇{% if records.size == 0 %} · 暂无内容{% endif %}</p>
