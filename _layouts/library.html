@@ -54,7 +54,13 @@ layout: default
       <a href="{{ '/' | relative_url }}">← 返回首页</a>
       <h1>{{ page.topic | escape }}</h1>
       {% if page.description %}
-        <p class="intro">{{ page.description | escape }}</p>
+        <p class="intro">
+  {% if page.intro_italic %}
+    <em>{{ page.description | escape }}</em>
+  {% else %}
+    {{ page.description | escape }}
+  {% endif %}
+</p>
       {% endif %}
     {% else %}
       <h1>{{ site.title | escape }}</h1>
