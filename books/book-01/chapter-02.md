@@ -5,7 +5,7 @@ date: "2026-12-30"
 author: "莱奥·斯皮策（Leo Spitzer）"
 translator: "ChatGPT，无校对"
 source_title: "Leo Spitzer, “Milieu and Ambiance: An Essay in Historical Semantics” (continued)."
-source_url: ""
+source_url: "http://www.jstor.org/stable/2102775"
 translation_note: "本著作之版权属于原作者本人及相关单位。该机翻译稿仅作最泛泛的普及之用，不用于商业用途；勿要将该译稿内容径直用于正式的学术发表之上，勿要稗贩章句、窜易首尾、以眩有司。若原作者本人或相关单位有任何不便，即行删除。"
 book_id: book-01
 chapter_order: 2
