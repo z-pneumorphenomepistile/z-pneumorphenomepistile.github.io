@@ -53,11 +53,18 @@ layout: default
 </style>
 <div class="library">
   <nav class="subjects" aria-label="学术方向">
-    {% assign topics = "引譬連類|Morphologie-Wissenspoetik|Metaphorologie-Unbegrifflichkeit|Épistémologie Historique|Rhetorik-EPISTYLE|Literaturwissenschaft" | split: "|" %}
-    {% assign paths = "/topics/yinpi-lianlei/|/topics/morphologie/|/topics/metaphorologie/|/topics/epistemologie/|/topics/rhetorik/|/topics/literaturwissenschaft/" | split: "|" %}
+    {% assign topics = "引譬連類|Morphologie|Metaphorologie-Unbegrifflichkeit|Épistémologie Historique|Rhetorik-EPISTYLE|Literaturwissenschaft|Wissenspoetik" | split: "|" %}
+    {% assign paths = "/topics/yinpi-lianlei/|/topics/morphologie/|/topics/metaphorologie/|/topics/epistemologie/|/topics/rhetorik/|/topics/literaturwissenschaft/|/topics/wissenspoetik/" | split: "|" %}
     {% for topic in topics %}
       {% assign path = paths[forloop.index0] %}
-      {% assign items = site.posts | where: "subject", topic %}
+      {% if topic == "Morphologie" %}
+        {% assign items = site.posts | where_exp: "post", "post.subject == 'Morphologie' or post.subject == 'Morphologie-Wissenspoetik'" %}
+      {% else %}
+        {% assign items = site.posts | where: "subject", topic %}
+      {% endif %}
+      {% if page.topic == topic %}
+        {% assign topic_records = items %}
+      {% endif %}
       <a href="{{ path | relative_url }}" {% if page.url == path %}aria-current="page"{% endif %}>
         {{ topic | escape }} <small>{{ items.size }}</small>
       </a>
@@ -66,7 +73,7 @@ layout: default
   <section>
     {% assign records = site.posts %}
     {% if page.topic %}
-      {% assign records = site.posts | where: "subject", page.topic %}
+      {% assign records = topic_records %}
       <a href="{{ '/' | relative_url }}">← 返回首页</a>
       <h1>{{ page.topic | escape }}</h1>
       {% if page.description %}
@@ -87,7 +94,9 @@ layout: default
       {% assign ordered = pinned | concat: ordinary %}
       {% for post in ordered %}
         {% assign label = "未分类" %}
-        {% if topics contains post.subject %}
+        {% if post.subject == "Morphologie-Wissenspoetik" %}
+          {% assign label = "Morphologie" %}
+        {% elsif topics contains post.subject %}
           {% assign label = post.subject %}
         {% endif %}
         <li data-url="{{ post.url | relative_url | escape }}">
