@@ -1,7 +1,7 @@
 ---
 layout: library
-title: "Morphologie-Wissenspoetik"
-topic: "Morphologie-Wissenspoetik"
-description: " "
+title: "Morphologie"
+topic: "Morphologie"
+description: ""
 permalink: /topics/morphologie/
 ---
