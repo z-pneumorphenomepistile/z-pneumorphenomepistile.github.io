@@ -960,7 +960,7 @@ Here the Renaissance feeling of space has become tributary to a reformed Christi
 
 因此，这则界定帕莱斯特里纳（Palestrina）声誉的同时代墓志铭（第185页）也同样可移用于天乐：
 
-> “音阶逐级上升；噢，普雷内斯特人，愿你的声名也如此飞越诸天，直达星辰。”
+> “正如 ut、re、mi、fa、sol、la 次第上行，你的名号（普雷内斯提诺啊）将振翅飞越、通透天穹，直抵星辰。”
 
 <!-- 引文段落结束 -->
 
@@ -1012,7 +1012,7 @@ Bearing in mind the Palestrina choirs performed in the vastness of St. Peter’s
 
 To this Renaissance synesthesia of the classicists, who explain the sensuous by reference to a Pythagorean theoretical speculation on number-harmony, Wellek opposes the Baroque synesthesia in which the individual sensations and sensuousness itself dominate: examples of Baroque synesthesia are, according to Wellek, to be found in Robert Fludd, who sees in light the flute of the spheres, of God, and also, in Athanasius Kircher; here Wellek comments:
 
-与古典派的这种文艺复兴通感相对——他们把感官之物归因于毕达哥拉斯（Pythagoras）式的数之和声理论思辨——韦莱克（Wellek）提出巴洛克通感：在其中，个体的感觉与感官性本身占主导。据韦莱克（Wellek）所说，巴洛克通感的例子可见于罗伯特·弗拉德（Robert Fludd），他在光中看见诸天与上帝的长笛；也可见于阿塔纳修斯·基歇尔（Athanasius Kircher）。对此，韦莱克（Wellek）评论道：
+与古典派的这种文艺复兴通感相对——他们把感官之物归因于毕达哥拉斯（Pythagoras）式的数之和声理论思辨——韦莱克（Wellek）提出巴洛克通感：在其中，个体的感觉与感官性本身占主导。据韦莱克（Wellek）所说，巴洛克通感的例子可见于罗伯特·弗拉德（Robert Fludd），他在光中看见诸天与上帝的长笛；也可见于阿塔纳修斯·基歇尔（Athanasius Kircher）。对此，韦勒克（Wellek）评论道：
 
 > Einem Kepler gegenüber stellt Kircher sowohl als Forscher als auch als Sinnenmensch—charakterologisch und als „Charakter“—den genauen Gegenpol vor; er reiht sich sinnesverwandt zu Fludd. Das Wesentliche ist jedenfalls die sinnliche Besonderung dieser Synästhesien, das Überwiegen der farbigen und klanglichen Synopsie über die allgemeine Sinnensymbolik der Sphärenharmoniker, welch letztere hier nurmehr in verblaßter und verwirrter Form ein spätes Leben fristet; während zweifellos das Ton- und Klangfarbenhören in der ganzen Geschichte der Synästhesie bis auf Kircher nirgends so hoch und mannigfaltig entwickelt anzutreffen war. Hiezu kommt noch seine synoptische Theorie, welche Licht und Klang ausdrücklich und allgemein, nicht erst indirekt und in einem Dritten, untereinander gleich oder wenigstens in engste Beziehung setzt. In diesem Sinne ist Kircher tatsächlich der vollendetste Typ des Barock-Synästhetikers, wie ja des Barock-Menschen überhaupt.<a id="b01-c04-ref-84-1" href="#b01-c04-note-84" style="font-weight:700;text-decoration:none;">【84】</a>
 
@@ -1042,11 +1042,11 @@ For our problem of “Stimmung”, synesthesia is most important: it is thanks t
 
 In satire IX, a slur directed at Malherbe and his school consists of the remark that they believe
 
-> “Que Phœbus à leur son accorde sa vielle”
+> “Que Phœbus à leur son accorde sa vielle” [i.e. that true poetry, Apollinian poetry, must choose their form]. 
 
 <!-- 引文段落结束 -->
 
-[i.e. that true poetry, Apollinian poetry, must choose their form]. Even the little dog Peloton in Du Bellay’s Epitaphe d’un petit chien has, in his way, a concern with artistic performance: when he is catching flies he creates musical harmony:
+Even the little dog Peloton in Du Bellay’s Epitaphe d’un petit chien has, in his way, a concern with artistic performance: when he is catching flies he creates musical harmony:
 
 > “Faisant accorder ses dents<br />Au tintin de sa sonnette<br />Comme un clavier d’épinette.”
 
@@ -1054,29 +1054,16 @@ In satire IX, a slur directed at Malherbe and his school consists of the remark 
 
 D’Aubigné, when looking back (Tragiques, I, 73) to his own juvenilia in the style of Ronsard, remarks:
 
-> “Le luth que j’accordois avec mes chansonnettes<br />Est ores étouffé par l’esclat des trompettes”
+> “Le luth que j’accordois avec mes chansonnettes<br />Est ores étouffé par l’esclat des trompettes” (the tuning, the Stimmung of the Tragiques will be different from that of his love poem, Le Printemps);
 
 <!-- 引文段落结束 -->
 
-(the tuning, the Stimmung of the Tragiques will be different from that of his love poem, Le Printemps); ibid. 1347, the Protestant church music is “tuned to Him” with delight:
+ibid. 1347, the Protestant church music is “tuned to Him” with delight:
 
-> “Tu aimes de ses mains la parfaicte harmonie:<br />Notre luth chantera le principe de vie,<br />Nos doigts ne sont plus doigts que pour trouver tes tons,<br />Nos sons ne sont plus voix qu’à tes sainctes chansons;”
-
-<!-- 引文段落结束 -->
-
-(VI, 68:)
-
-> “Que le haut ciel s’accorde en douces unissons<br />A la saincte fureur de mes vives chansons;”
+> “Tu aimes de ses mains la parfaicte harmonie:<br />Notre luth chantera le principe de vie,<br />Nos doigts ne sont plus doigts que pour trouver tes tons,<br />Nos sons ne sont plus voix qu’à tes sainctes chansons;”(VI, 68:) “Que le haut ciel s’accorde en douces unissons<br />A la saincte fureur de mes vives chansons;”(VII, 1049:)“Où l’accord très parfaict des doulces unissons<br />A l’univers entier accorde ses chansons”[the astonishing feminine testifies to a feeling on the part of the poet that unisson is un-isson, an abstraction unitio “union”].
 
 <!-- 引文段落结束 -->
 
-(VII, 1049:)
-
-> “Où l’accord très parfaict des doulces unissons<br />A l’univers entier accorde ses chansons”
-
-<!-- 引文段落结束 -->
-
-[the astonishing feminine testifies to a feeling on the part of the poet that unisson is un-isson, an abstraction unitio “union”].
 
 古典通感的文学例证，可见莎士比亚（Shakespeare）《威尼斯商人》（The Merchant of Venice）第五幕第一场：<br /><br />月光在这河岸上睡得多甜美！<br />我们坐在这里，让音乐的声音<br />潜入耳中：柔和的寂静与夜色<br />化成甜美和声的触抚。<br />坐下，杰西卡（Jessica）。看那穹苍的地面<br />密密镶着明亮的金盘［参较格拉西安（Gracián）的镶嵌穹隆 artesonada bóveda］：<br />你所望见的最小的天球，<br />在运行中也像天使般歌唱，<br />永远应和着明眸的小天使；——<br />不朽的灵魂里确有这样的和谐；<br />可是当这朽坏的泥衣<br />把它严严封闭，我们便听不见；——<br /><br />巴洛克通感的纲领性段落，则见于克拉肖（Crashaw）的诗句：
 
@@ -1098,23 +1085,10 @@ D’Aubigné, when looking back (Tragiques, I, 73) to his own juvenilia in the s
 
 多比涅（D’Aubigné）回顾自己模仿龙萨（Ronsard）的少年之作时写道（《悲剧集》（Tragiques）I，73）：“我曾用小曲调准的鲁特琴，如今已被号角的喧嚣窒息。”（《悲剧集》（Tragiques）的调律、Stimmung将不同于其爱情诗集《春天》（Le Printemps）。）同书第1347页，新教教会音乐喜悦地“向他调准”：
 
-> “你爱从你手中发出的完美和谐：<br />我们的鲁特琴要歌唱生命的原则，<br />我们的手指存在只为寻得你的音调，<br />我们的声音存在只为唱你的圣歌；”
+> “你爱从你手中发出的完美和谐：<br />我们的鲁特琴要歌唱生命的原则，<br />我们的手指存在只为寻得你的音调，<br />我们的声音存在只为唱你的圣歌；”（VI，68） “愿高天以甜美的同音相和，<br />应和我热烈歌声的神圣狂喜；”（VII，1049） “愿甜美同音的至美协和<br />把它的歌唱调向整个宇宙。”［那个令人惊异的阴性形式透露出诗人的一种感受：unisson 就是 un-isson，是一种抽象的统一或联合（unitio）。］
 
 <!-- 引文段落结束 -->
 
-（VI，68）
-
-> “愿高天以甜美的同音相和，<br />应和我热烈歌声的神圣狂喜；”
-
-<!-- 引文段落结束 -->
-
-（VII，1049）
-
-> “愿甜美同音的至美协和<br />把它的歌唱调向整个宇宙。”
-
-<!-- 引文段落结束 -->
-
-［那个令人惊异的阴性形式透露出诗人的一种感受：unisson 就是 un-isson，是一种抽象的统一或联合（unitio）。］
 
 In these examples we witness no longer the tuning of a musical (or, in the metaphor, poetic) instrument to the exigencies of a musical-poetic genre, but the tuning of man and nature to the mood of God the Archimusicus; with this use of the simile we are in the midst of Stimmung as a religious tuning of the soul—an idea which must have been dear to the fervent adherents of the new Protestantism. In the following passage from Milton, the poet, as he attunes his instrument, still obeys the laws of the poetic genre, but the genre itself is prescribed by God: The Passion (I) prescribes a particular tuning of the poet’s song and soul to the divine:<br /><br />Ere-while of Musick, and Ethereal mirth,<br />Wherewith the stage of Air and Earth did ring,<br />And joyous news of heav’nly Infant’s birth,<br />My Muse with angels did divide to sing<br />[this Milton had done in On the morning of Christ’s nativity, s. above]<br />. . .<br />For now to sorrow must I tune my song<br />And set my Harp to notes of saddest woe.<br /><br />Already in Bunyan’s The Shepherd Boy’s Song we find the figure of the instrument of the souls mystically attuned to God:
 
