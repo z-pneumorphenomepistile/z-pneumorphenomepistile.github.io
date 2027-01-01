@@ -14,11 +14,22 @@ permalink: /books/book-01/chapter-04/
 
 [← 返回全书目录]({{ '/books/book-01/' | relative_url }})
 
-Classical and Christian Ideas of World Harmony——Prolegomena to an Interpretation of the Word “Stimmung” (Part II)<a id="b01-c04-ref-star-1" href="#b01-c04-note-star" style="font-weight:700;text-decoration:none;">*</a>
+CLASSICAL AND CHRISTIAN IDEAS OF WORLD HARMONY
 
-〈世界和谐的古典与基督教观念——“Stimmung”一词阐释导论〉（Classical and Christian Ideas of World Harmony）（第二部分）<a id="b01-c04-ref-star-2" href="#b01-c04-note-star" style="font-weight:700;text-decoration:none;">*</a>
+〈世界和谐的古典与基督教观念〉（Classical and Christian Ideas of World Harmony）
 
----
+Prolegomena to an Interpretation of the Word “Stimmung”
+
+〈“Stimmung”一词阐释导论〉（Prolegomena to an Interpretation of the Word “Stimmung”）
+
+(Part II)<a id="b01-c04-ref-star-1" href="#b01-c04-note-star" style="font-weight:700;text-decoration:none;">*</a>
+
+（第二部分）<a id="b01-c04-ref-star-2" href="#b01-c04-note-star" style="font-weight:700;text-decoration:none;">*</a>
+
+By LEO SPITZER
+
+利奥·斯皮策（Leo Spitzer）著
+
 ---
 
 In discussing the idea of musical World Harmony we have had occasion to mention the tetrachord and the fourth (interval) in their symbolic or allegoric impact. The number 4 is a constitutive element in Pythagorean cosmology since the speculations on the “well-tempered” state—of the soul, of the body, or of the universe itself—rest on the harmonious combination of four elements. So let us return again to Greek primitive thought patterns, and examine the second skein of ideas mentioned above as influential in the shaping of “Stimmung”; we may avail ourselves of the guidance of H. Gomperz:
@@ -129,17 +140,17 @@ Passages such as the afore-mentioned corroborate my belief that the concept of c
 
 上述例证证实了我的信念：concentus—consonantia—ἁρμονία（协奏—协和—和谐）的概念，不能脱离temperare—θερμαίνειν（调和—温热）的概念来处理，反之亦然。两种最终同出一源的思想构型，必然且持续地彼此交织。我们在此面对语义学上的一个显著现象：现代德语词Stimmung不能像通常那样只计一个词源（如拉丁语pater＞法语père），而须计若干词源的混合，即由不同词源互相让渡各自部分语义内容而织成的织物；因此现代Stimmung一词在语义上时而映现这个词源，时而映现另一个。法语accord、英语temper等其他现代词也显出与Stimmung相同的纹理，只是细节各异。古代以某一情感核心为中心的词族，孕育出若干具有各自情感核心的现代分支，因而不能严格地把一个词只解释为出自某一确定词源。可以说，这像一套从同一中心辐射的铁路轨道，又分出新的轨道系统（仍使用同样的轨道材料），并各有新中心。古代的图式是：
 
-temperare —— concentus, concordia / temperantia
-
-temperare（调和）——concentus（协奏）、concordia（协和）／temperantia（节制）。
+<img src="{{ '/books/book-01/chapter-04-ancient.png' | relative_url }}" alt="古代图式：temperare（调和）与 concentus、concordia（协奏、协和）从两侧指向同一个圆。" width="973" height="236" style="display:block; margin:1.5em auto; max-width:100%; height:auto;">
 
 changes into the following modern one, which includes (at least) three systems:
 
 转变成下面至少包含三套系统的现代图式：
 
-Stimmung (temperare + concentus); accord (temperare + concentus); temper / temperance / temperature (temperare + [or + concentus in temperature])
+<img src="{{ '/books/book-01/chapter-04-modern.png' | relative_url }}" alt="现代图式：三个圆分别表示 Stimmung（temperare + concentus）、accord（temperare + concentus）和 temper、temperance、temperature（+ concentus）。" width="1008" height="281" style="display:block; margin:1.5em auto; max-width:100%; height:auto;">
 
-Stimmung（由temperare＋concentus构成）；accord（由temperare＋concentus构成）；temper／temperance／temperature（由temperare构成，temperature还含concentus）——而最后一套系统又能至少分成另外三套。
+—while the last system could again be broken up into at least three others.
+
+——而最后一套系统又能至少分成另外三套。
 
 I doubt that the term Feldforschung, used by modern German linguists (Weisgerber, Trier), can be adequately applied to this linguistic situation (although, of course, our whole study finds its range within one enormous “field”): those linguists are wont to speak of the changing distributions of the field (Feld-Aufteilung) such as sapiens—prudens—cautus etc. which are replaced by Germ. weise—listig—witzig—spähend or Fr. sage—sensé—ingénieux—accort—cointe etc.; this means that some inherited terms share the field with newcomers, just as passengers share the seats of a railroad compartment (sapiens > sage, and even sapiens—weise may be said to be semantically the same word which has adapted its semantic range to that of a more recent word). In the case of concentus—temperare, words derived from the ancient word cluster (e.g. Stimmung, accord, temper) have survived, but not as a texture; even the members of the word family constituting the word cluster have sometimes become estranged from each other: the walls of the compartment which held them together have caved in, because the original emotional nucleus has vanished (for example, temperance—temperature—temper(ament), reflecting an old unit, have developed in different directions). In truth, the field as such no longer exists, and consequently there can be no question of distributing it anew—there is rather Felder-Umbau than Feld-Aufteilung.
 
