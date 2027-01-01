@@ -409,11 +409,11 @@ If, indeed, we think now of our problem of historical semantics: “World Harmon
 
 The Augustinian trend was continued into the Middle Ages by one of the “founders” of this age (as Rand calls them), Boethius. In regard to the problem discussed by the ancient Greeks—whether differences of sound are due to the physiological perception of the ear, of the senses (Aristoxenos), or to the ratio and proportio, i.e. to mathematical data (Pythagoras)—Boethius, like Augustine, sides more with the latter school of thought: “Consonantiam vero licet aurium quoque sensus diiudicet, tamen ratio pependit”; “consonantia dissimilium inter se vocum in unum redacta *concordia*” <a id="b01-c03-ref-26-1" href="#b01-c03-note-26" style="font-weight:700;text-decoration:none;">【26】</a>(and he coined the word unisonus after the pattern of unanimis etc.); “acuti soni gravisque mixtura suaviter uniformiterque auris accidens” (this is the temperatura of Aristoxenos who speaks of a mixture of two half-tones in any tone). The four strings of the tetrachord reflect the “music of the world”, i.e. world harmony as portrayed in Plato’s Timaeus: “ad imitationem [= plagas] musicae mundanae quae ex quattuor elementis constat”; Boethius emphasizes Plato’s saying “mundi animam musica convenientia fuisse coniunctam”: the world-soul is a musical, harmonious soul, and to this our human soul is tuned: “musicam naturaliter nobis coniunctam”; the musica humana sings the accord of body and soul and, with the application of the concept of καλοκαγαθία, we come easily to the influence of music on human morals (“non solum speculationi, verum etiam moralitati coniuncta”). The purely speculative character of this musicology is revealed by the fact that vocal art is missing from the consideration of human music. <a id="b01-c03-ref-27-1" href="#b01-c03-note-27" style="font-weight:700;text-decoration:none;">【27】</a>The musica instrumentalis tends to stress the mechanical and acoustic aspects of music; the study of these different aspects is not the reservation of the musical artist but the concern of any man that reflects about music—of the philosopher: hence the high place assigned to music in the medieval educational system of the quadrivium. The patterning of human and instrumental music upon the musica mundana and the musica elementalis, that is, upon the music of the world, had as a consequence the development of earthly music—to speak in Miltonian terms:
 
+奥古斯丁（Augustine）的路线由中世纪的一位“奠基者”（兰德尔 Rand 等人如此称呼）波爱修斯（Boethius）继承下来。古代希腊人讨论声音的差异究竟源于耳朵、感官的生理知觉（阿里斯多克塞诺斯 Aristoxenos），还是源于比例与相称关系，亦即数学根据（毕达哥拉斯 Pythagoras）；在这场争论中，波爱修斯（Boethius）同奥古斯丁（Augustine）一样，更倾向于后一学派：“协和虽亦由耳之感官判别，然其根据却在理性”；“协和乃彼此相异之诸声化归为一的和谐”<a id="b01-c03-ref-26-2" href="#b01-c03-note-26" style="font-weight:700;text-decoration:none;">【26】</a>（并且他仿照 unanimis 等构词创造了 unisonus［同音］一词）；“高音与低音的混合，柔和而均匀地进入耳中”（这就是阿里斯多克塞诺斯 Aristoxenos 所说的 temperatura，他谈到每一音中两个半音的结合）。四弦组的四根弦映照“世界的音乐”，即柏拉图（Plato）《蒂迈欧篇》（Timaeus）所描绘的世界和谐：“模仿由四元素构成的世俗音乐”；波爱修斯（Boethius）强调柏拉图（Plato）的话：“世界的灵魂是由音乐的和谐联结而成的。”世界灵魂是音乐的、和谐的灵魂，我们人的灵魂则与此调谐：“音乐天然与我们联结”；musica humana［人的音乐］歌唱身体与灵魂的协和，而一旦应用美善合一（καλοκαγαθία； kalokagathia）这一概念，我们便自然走向音乐对人类道德的影响：“不仅与思辨相联，而且与道德相联。”这种音乐学纯思辨的性质，表现在它考察人的音乐时完全不见声乐艺术。<a id="b01-c03-ref-27-2" href="#b01-c03-note-27" style="font-weight:700;text-decoration:none;">【27】</a>musica instrumentalis［器乐］倾向强调音乐的机械与声学面向；对这些不同面向的研究并非音乐艺术家的专属，而是一切思考音乐者的关切——是哲学家的关切：因此音乐在中世纪四艺（quadrivium）教育体系中占有崇高地位。人的音乐与器乐以 musica mundana［宇宙音乐］和 musica elementalis［元素音乐］，也就是以世界的音乐为范型，其结果是尘世音乐的发展——用弥尔顿（Milton）的话说：
+
 > “with heav’nly touch of instrumental sounds In full harmonic number join’d”.
 
 <!-- 引文段落结束 -->
-
-奥古斯丁（Augustine）的路线由中世纪的一位“奠基者”（兰德尔 Rand 等人如此称呼）波爱修斯（Boethius）继承下来。古代希腊人讨论声音的差异究竟源于耳朵、感官的生理知觉（阿里斯多克塞诺斯 Aristoxenos），还是源于比例与相称关系，亦即数学根据（毕达哥拉斯 Pythagoras）；在这场争论中，波爱修斯（Boethius）同奥古斯丁（Augustine）一样，更倾向于后一学派：“协和虽亦由耳之感官判别，然其根据却在理性”；“协和乃彼此相异之诸声化归为一的和谐”<a id="b01-c03-ref-26-2" href="#b01-c03-note-26" style="font-weight:700;text-decoration:none;">【26】</a>（并且他仿照 unanimis 等构词创造了 unisonus［同音］一词）；“高音与低音的混合，柔和而均匀地进入耳中”（这就是阿里斯多克塞诺斯 Aristoxenos 所说的 temperatura，他谈到每一音中两个半音的结合）。四弦组的四根弦映照“世界的音乐”，即柏拉图（Plato）《蒂迈欧篇》（Timaeus）所描绘的世界和谐：“模仿由四元素构成的世俗音乐”；波爱修斯（Boethius）强调柏拉图（Plato）的话：“世界的灵魂是由音乐的和谐联结而成的。”世界灵魂是音乐的、和谐的灵魂，我们人的灵魂则与此调谐：“音乐天然与我们联结”；musica humana［人的音乐］歌唱身体与灵魂的协和，而一旦应用美善合一（καλοκαγαθία； kalokagathia）这一概念，我们便自然走向音乐对人类道德的影响：“不仅与思辨相联，而且与道德相联。”这种音乐学纯思辨的性质，表现在它考察人的音乐时完全不见声乐艺术。<a id="b01-c03-ref-27-2" href="#b01-c03-note-27" style="font-weight:700;text-decoration:none;">【27】</a>musica instrumentalis［器乐］倾向强调音乐的机械与声学面向；对这些不同面向的研究并非音乐艺术家的专属，而是一切思考音乐者的关切——是哲学家的关切：因此音乐在中世纪四艺（quadrivium）教育体系中占有崇高地位。人的音乐与器乐以 musica mundana［宇宙音乐］和 musica elementalis［元素音乐］，也就是以世界的音乐为范型，其结果是尘世音乐的发展——用弥尔顿（Milton）的话说：
 
 > “以天上的手指触动器乐之声，融入完满和谐的数中。”
 
@@ -439,57 +439,21 @@ One aspect of the musica mundana of the world lute, as handed down by the Pythag
 
 毕达哥拉斯学派（Pythagoreans）传至中世纪的世界鲁特琴之宇宙音乐（musica mundana），其一个方面是关于“世界乐器”完整性的观念：其中任何一根琴弦的缺失，都会损害整体的和谐。在这里，我们可以辨认出中世纪关于有限而统一的总体（summa）的观念；因此，音乐音阶，或者说一件乐器全部琴弦的总体，被视为灵魂总体性的代表，也就不足为奇了（灵魂在此既可以指世界灵魂，也可以指人的灵魂），而灵魂正是通过这种方式在其中得到映照：借助八度音程，以及另外两个主要音程——五度音程和四度音程——总体性便能够以形象化的方式得到表现。<a id="b01-c03-ref-28-2" href="#b01-c03-note-28" style="font-weight:700;text-decoration:none;">【28】</a>中世纪保留了由维特鲁威（Vitruvius）传承下来的八度音程的希腊名称：“自然所能调和的协和音程，在希腊语中称为 συμφωνίαι，共有六种，即四度音程（Diatesseron）、五度音程（Diapente）、八度音程（Diapason）、八度加四度音程（Diapason cum Diatesseron）、八度加五度音程（Diapason cum Diapente）以及双八度音程（Disdiapason）”（马尔提阿努斯·卡佩拉〔Martianus Capella〕也有类似论述，参见杜康日词典〔DuCange〕和《拉丁语词汇总汇》（ThLL）；diapason = ἡ διὰ πασῶν [συμφωνία]，diatesseron = ἡ διὰ τεσσέρων，等等）。希腊人依据其和谐化的思想，也将 diapente 和 diatesseron 分别用于医学领域，指由五种或四种元素构成的混合物；此外，diatesseron 还是建筑学中一种柱式的名称。现代音乐学家会注意到，这份音程清单中缺少了三度音程；E. 弗兰克（E. Frank）在前引著作第18页指出，这一缺失可以追溯到柏拉图的数论思辨。尽管亚里士多德及其学生阿里斯托克塞诺斯（Aristoxenos）曾对这种思辨提出批评，但它最终还是取得了胜利，并被接受为“规范性”（canonic）体系。柏拉图无法接受阿尔基塔斯（Archytas）所发现的6:5这一比例，因为5是一个“不和谐的”数字；正是由于柏拉图这一形而上学上的任性，中世纪音阶——按照波爱修斯（Boethius）的规定——才缺少了三度音程，并将其解释为不协和音。直到约1200年，这一音程才被重新发现——发现者是威尔士音乐学家，他们很可能得到了阿尔基塔斯残篇所提供的证据的帮助；这次重新发现堪称一场“文艺复兴”，其重要性不亚于开普勒重新发现源自希腊的日心体系；这也是自然战胜思辨的一次胜利：由此，三和弦才成为可能。此后，在15至16世纪又出现了进一步的发展（1482年，西班牙人巴托洛梅乌斯·拉米斯〔Bartolomaeus Ramis〕；1518年，弗兰基努斯·加富里乌斯〔Franchinus Gafurius〕，《论乐器音乐的和谐》（_De Harmonica Musicorum Instrumentorum_）；1529年，卢多维科·福利亚尼〔Ludovico Fogliani〕，《理论音乐》（_Musica Theoretica_））；三和弦开始受到捍卫，以对抗毕达哥拉斯学派的权威——以这一和弦为基础的现代音乐由此兴起。
 
-In the meantime medieval music was content with the three Platonic intervals, and medieval descriptions of religious music will insist upon them as guaranteeing an image of completeness: the “complete” music of the religious service is in unison with the completeness of God and his creation. In the Cambridge Songs (10th century) we find a poem De Pythagora (no. 12, ed. Strecker) in which the discovery of music is attributed to a Greek who, listening to the busy hammers in a blacksmith’s shop, discerned, per acumen mentis, that hammers of different weight give forth different sounds (evidently Archytas’ discovery is here attributed to Pythagoras):
+In the meantime medieval music was content with the three Platonic intervals, and medieval descriptions of religious music will insist upon them as guaranteeing an image of completeness: the “complete” music of the religious service is in unison with the completeness of God and his creation. In the Cambridge Songs (10th century) we find a poem De Pythagora (no. 12, ed. Strecker) in which the discovery of music is attributed to a Greek who, listening to the busy hammers in a blacksmith’s shop, discerned, per acumen mentis, that hammers of different weight give forth different sounds (evidently Archytas’ discovery is here attributed to Pythagoras): “Ad hanc [artem] simphonias [intervals] tres<br />subplendam istas fecit:<br />diatesseron, diapente, diapason, infra quaternarium<br />que pleniter armoniam sonant;<br />. . . et siderum motus<br />iussit continere, ma ten tetradam [cf. Mart. Cap. on μὰ τὴν τετράδα, perfectae rationis numerum], et nomine suo vocavit” (cf. also no. 45); in the same collection, no. 21 consists of the one single prose sentence: “Diapente et diatesseron simphonia et intenta et remissa pariter consonantia diapason modulatione consona reddunt.” In Deguileville’s French poem Trois pèlerinages (13th cent., v. Godefroy) we read: “Souvent estoit repris sanctus<br />Dévotement et sus et jus<br />Musique de rien oubliée<br />N’y avoit son [= the becoming, the necessary] diapanté,<br />Non, n’y aussi son diapason<br />Ne le doux diaptesseron”; and in Pierre’s Roman de lumere the completeness of God is openly revealed by the musical accord He has engineered in the world: “Que Deus acorde en diapason<br />E deus en diatessaron<br />E deus aussi en diapenté<br />Od semitons e toeus complenté”:the idea of God’s presence in the completeness of the world is hammered into the reader’s brain as well by the anaphoric repetition of His name as by the enumeration of the chords [I fail to understand the last two words of this quotation].
 
-> “Ad hanc [artem] simphonias [intervals] tres<br />subplendam istas fecit:<br />diatesseron, diapente, diapason, infra quaternarium<br />que pleniter armoniam sonant;<br />. . . et siderum motus<br />iussit continere, ma ten tetradam [cf. Mart. Cap. on μὰ τὴν τετράδα, perfectae rationis numerum], et nomine suo vocavit”
+ 
 
-<!-- 引文段落结束 -->
 
-(cf. also no. 45); in the same collection, no. 21 consists of the one single prose sentence:
 
-> “Diapente et diatesseron simphonia et intenta et remissa pariter consonantia diapason modulatione consona reddunt.”
 
-<!-- 引文段落结束 -->
 
-In Deguileville’s French poem Trois pèlerinages (13th cent., v. Godefroy) we read:
 
-> “Souvent estoit repris sanctus<br />Dévotement et sus et jus<br />Musique de rien oubliée<br />N’y avoit son [= the becoming, the necessary] diapanté,<br />Non, n’y aussi son diapason<br />Ne le doux diaptesseron”;
 
-<!-- 引文段落结束 -->
 
-and in Pierre’s Roman de lumere the completeness of God is openly revealed by the musical accord He has engineered in the world:
 
-> “Que Deus acorde en diapason<br />E deus en diatessaron<br />E deus aussi en diapenté<br />Od semitons e toeus complenté”:
 
-<!-- 引文段落结束 -->
 
-the idea of God’s presence in the completeness of the world is hammered into the reader’s brain as well by the anaphoric repetition of His name as by the enumeration of the chords [I fail to understand the last two words of this quotation].
-
-与此同时，中世纪音乐满足于柏拉图所确立的三个音程；中世纪有关宗教音乐的论述则坚持认为，这三个音程能够确保一种完整性的形象：宗教仪式中的“完整”音乐，与上帝及其创造物的完整性保持着和谐一致。在《剑桥歌集》（_Cambridge Songs_，10世纪）中，我们可以看到一首题为《毕达哥拉斯》（_De Pythagora_）的诗（第12首，斯特雷克尔〔Strecker〕编），其中将音乐的发现归功于一位希腊人：他听着铁匠铺里此起彼伏的锤击声，凭借心智的敏锐（_per acumen mentis_），察觉到重量不同的锤子会发出不同的声音（显然，这里将阿尔基塔斯〔Archytas〕的发现归到了毕达哥拉斯〔Pythagoras〕名下）：
-
-> “为了完善这门技艺，他创制了这三种协和音程：四度音程（diatesseron）、五度音程（diapente）、八度音程（diapason）；它们处于四元数之内，能够充分奏响和谐；……他还命令星辰的运行遵循四元数，并以自己的名字称之”
-
-<!-- 引文段落结束 -->
-
-（参见马尔提阿努斯·卡佩拉〔Martianus Capella〕关于 μὰ τὴν τετράδα（“以四元数起誓”，即完满理性之数）的论述；另参见第45首）；同一歌集中，第21首仅由一个散文句子构成：
-
-> “五度音程与四度音程这两种协和音程，无论是上行还是下行，都通过八度音程的调式，使声音获得和谐。”
-
-<!-- 引文段落结束 -->
-
-在德吉勒维尔（Deguileville）13世纪的法语诗歌《三重朝圣》（_Trois pèlerinages_，参见戈德弗鲁瓦〔Godefroy〕）中，我们读到：
-
-> “圣哉之歌（sanctus）常常被反复吟唱，虔诚地高声唱起，又低声唱下；音乐丝毫不曾被遗忘；其中既不缺少它的五度音程（diapanté）〔即适宜的、必需的音程〕，也不缺少它的八度音程（diapason），更不缺少那甜美的四度音程（diaptesseron）。”
-
-<!-- 引文段落结束 -->
-
-而在皮埃尔（Pierre）的《光之传奇》（_Roman de lumere_）中，上帝的完整性则通过祂在世界中精心安排的音乐和谐公开显现出来：
-
-> “上帝以八度音程实现和谐，又以四度音程实现和谐，上帝也以五度音程实现和谐，并以半音与全音使其臻于完满。”：
-
-<!-- 引文段落结束 -->
-
-上帝存在于世界完整性之中的观念，不仅通过上帝之名的首语重复（anaphora），也通过和弦的列举，被反复灌输到读者的头脑之中。〔我无法理解这段引文最后两个词的含义。〕
+与此同时，中世纪音乐满足于柏拉图所确立的三个音程；中世纪有关宗教音乐的论述则坚持认为，这三个音程能够确保一种完整性的形象：宗教仪式中的“完整”音乐，与上帝及其创造物的完整性保持着和谐一致。在《剑桥歌集》（_Cambridge Songs_，10世纪）中，我们可以看到一首题为《毕达哥拉斯》（_De Pythagora_）的诗（第12首，斯特雷克尔〔Strecker〕编），其中将音乐的发现归功于一位希腊人：他听着铁匠铺里此起彼伏的锤击声，凭借心智的敏锐（_per acumen mentis_），察觉到重量不同的锤子会发出不同的声音（显然，这里将阿尔基塔斯〔Archytas〕的发现归到了毕达哥拉斯〔Pythagoras〕名下）：“为了完善这门技艺，他创制了这三种协和音程：四度音程（diatesseron）、五度音程（diapente）、八度音程（diapason）；它们处于四元数之内，能够充分奏响和谐；……他还命令星辰的运行遵循四元数，并以自己的名字称之”（参见马尔提阿努斯·卡佩拉〔Martianus Capella〕关于 μὰ τὴν τετράδα（“以四元数起誓”，即完满理性之数）的论述；另参见第45首）；同一歌集中，第21首仅由一个散文句子构成：“五度音程与四度音程这两种协和音程，无论是上行还是下行，都通过八度音程的调式，使声音获得和谐。”在德吉勒维尔（Deguileville）13世纪的法语诗歌《三重朝圣》（_Trois pèlerinages_，参见戈德弗鲁瓦〔Godefroy〕）中，我们读到：“圣哉之歌（sanctus）常常被反复吟唱，虔诚地高声唱起，又低声唱下；音乐丝毫不曾被遗忘；其中既不缺少它的五度音程（diapanté）〔即适宜的、必需的音程〕，也不缺少它的八度音程（diapason），更不缺少那甜美的四度音程（diaptesseron）。”而在皮埃尔（Pierre）的《光之传奇》（_Roman de lumere_）中，上帝的完整性则通过祂在世界中精心安排的音乐和谐公开显现出来： “上帝以八度音程实现和谐，又以四度音程实现和谐，上帝也以五度音程实现和谐，并以半音与全音使其臻于完满。”：上帝存在于世界完整性之中的观念，不仅通过上帝之名的首语重复（anaphora），也通过和弦的列举，被反复灌输到读者的头脑之中。〔我无法理解这段引文最后两个词的含义。〕
 
 Furthermore, the verse from the thirty-second Psalm: “Confitemini Domino in cithara: in psalteriis decem chordarum”, suggested the idea of a moral world of harmony and completeness. Thus we find the inference, applied to the psalterium decem chordarum, that, just as every string of the psaltery must be in place, so not a single law of the moral code (or of the decalogue) may be missing (this explains the title of Joachim del Fiore). In Alanus ab Insulis, “Distinctiones”, s.v. chorda (Migne, P.L. 210, 738) we find:
 
