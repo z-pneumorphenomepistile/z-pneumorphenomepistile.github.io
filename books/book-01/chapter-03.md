@@ -53,6 +53,10 @@ In addition to the different scholars who contributed information to this articl
 
 除了多位为本文提供资料、并将在适当处提及的学者之外，我还要感谢老朋友汉斯·施佩尔贝（Hans Sperber）把手头关于 Stimmung 的卡片交给我，感谢安娜·格兰维尔·哈彻（Anna Granville Hatcher）博士提出犀利的批评——批评对她乃是一种必需，对被批评者却是奇妙的帮助；也感谢她最早察觉：原本只是我那篇论 MA<a id="b01-c03-ref-1-2" href="#b01-c03-note-1" style="font-weight:700;text-decoration:none;">【1】</a> 的文章中的一条注释，理应成为一篇独立的论文。
 
+
+
+
+
 ---
 
 It is a fact that the German word “Stimmung” as such is untranslatable. This does not mean that phrases such as in guter (schlechter) Stimmung sein could not easily be rendered by Fr. être en bonne (mauvaise) humeur, Eng. to be in a good (bad) humor, in a good (bad) mood; die Stimmung in diesem Bilde (Zimmer)<a id="b01-c03-ref-2-1" href="#b01-c03-note-2" style="font-weight:700;text-decoration:none;">【2】</a> by atmosphère de ce tableau (cette chambre), or l’ambiance …; Stimmung hervorrufen by to create, to give atmosphere, créer une atmosphère; die Stimmung der Börse by l’humeur, le climat de la bourse; für etwas Stimmung machen by to promote; die Seele zu Traurigkeit stimmen by disposer l’âme à la tristesse, etc. But what is missing in the main European languages is a term that would express the unity of feelings experienced by man face to face with his environment (a landscape, Nature, one’s fellow-man), and would comprehend and weld together the objective (factual) and the subjective (psychological) into one harmonious unity. The oft-quoted saying of the French-Swiss Amiel, “Le paysage est un état d’âme,”<a id="b01-c03-ref-3-1" href="#b01-c03-note-3" style="font-weight:700;text-decoration:none;">【3】</a>rather reveals by analysis than succeeds in bridging the fundamental dualism prescribed to him by his Romance language and which his Germanate pantheistic soul wished to overcome: for a German, Stimmung is fused with the landscape, which in turn is animated by the feeling of man—it is an indissoluble unit into which man and nature are integrated. The Frenchman can neither say \*l’humeur d’un paysage nor \*mon atmosphère (at least not without expressed justification), whereas the German has at his disposal both “the Stimmung of a landscape” and “my Stimmung.” And there is also in the German word a constant relationship with gestimmt sein, “to be tuned,” which, with its inference of a relative solidarity or agreement with something more comprehensive (a man, a landscape, must be tuned to “something”), differentiates it from state of mind, état d’âme, Gemütszustand, and presupposes a whole of the soul in its richness and variability; when Hegel, in his Vorlesungen über Ästhetik (published in Werke, Berlin, 1842–3) 10, 3, p. 424, defines the contents of lyric poetry, in the statement:
@@ -116,6 +120,8 @@ Plato, in the Timaeus, uses the exact schemes of Archytas to a purely speculativ
 柏拉图在《蒂迈欧篇》（_Timaeus_）中，将阿尔基塔斯（Archytas）的确切图式用于纯粹思辨的目的，并围绕这些数值思辨建立了一套新的宇宙生成论。世界灵魂（world-soul，一种宗教概念）、宇宙的秩序安排（regulation of the cosmos，一种物理学概念）、世界和谐（world harmony，一种音乐概念）以及人的灵魂（soul of man，一种心理学概念）如何融为一体，或许在《蒂迈欧篇》这一对话中得到了最好的展现（参见A. 里沃〔A. Rivaud〕为布代学会版所撰写的导言，第X页）。按照这一论述，既然灵魂通常是生命的原因，而生命则通过具有规律性、并依照某种目的加以组织的运动表现出来，那么，世界灵魂作为造物主（Demiurgos）最初、最古老的创造物，便是宇宙中有序运动的原则；因此，世界灵魂保障着天体的秩序——由此，我们便从神学推进到了天文学和物理学。这一世界灵魂与天球及其运动力量相等同，而其自身则是造物主所进行的一种混合的产物：他将一种不可分割、永恒稳定的本质（即太一〔the One〕；理念世界或永恒形式〔Eternal Forms〕），与一种可分割、可见且短暂的本质——一种元素的混合体——结合起来；随后，在第二次混合中，又加入了第一次混合本身的产物，即一种包含可分割与不可分割元素的混合体：这三种元素（在柏拉图那里，它们就是三种）按照A、B、C（= A/2 + B/2）²的比例混合在一起；在这一混合过程中，可分割者被造物主以“强制”的方式与不可分割者结合，从而形成一种和谐。由此形成的复合体被造物主分为七个部分，这些部分彼此之间的比例关系为1:2:4:8，或1:3:9:27——至此，我们已经从形而上学转向了数学。”<a id="b01-c03-ref-7-2" href="#b01-c03-note-7" style="font-weight:700;text-decoration:none;">【7】</a>造物主从这两组数列中构成了一个由七个数构成的序列：1、2、3、4、8、9、27；这就是古人描画成希腊字母兰姆达（Lambda）Λ形两支的“大四列十全”（great tetraktys）：
 
 <div style="text-align:center;white-space:pre-wrap;"><br />8    　27<br />4  　9<br />2 3<br />1</div>
+
+
 
 The intervals between these members have been filled by applying two μεσότητες, the arithmetic and the harmonic mean. In order to define the interval between two consecutive members, Plato now uses music: every member is a sound (φθόγγος) of the scale. The higher number does not correspond to the number of vibrations as in modern acoustics, but to the location in the lute: the highest string (ὑπάτη) gives the lowest tone. The problem of harmony consists, then, of “unifying” or “filling” the intervals of the scale by terms which have definite relationships with the original series. This operation is called ἁρμόττειν, harmonization, and the result is a συμφωνία. The choice of the numbers determining the intervals is effected, not by observation, but by a priori reasoning. This series so deduced, and comprehending all possible scales, is much longer than the one used in the musical scale—it must be so since it represents the World Soul which surpasses in harmony all the limited scales produced by imperfect human instruments. The ἁρμονία or διὰ πασῶν, the octave interval of five tones and two λείμματα (residues), representing two tetrachords, uses only the proportion 2:1, whereas the celestial harmony goes up to 27. These a priori constructed intervals are not, let us remember, tones susceptible of sensuous apperception, but absolute numerical consonances (cf. also Republic 531 C). Thus the element of numbers, guaranteeing beauty, order and measure to the cosmos, is the one important and lasting element of the world-soul—consequently, of the human soul: a beauty hidden to mortal man, though graspable by the mathematically trained philosopher and musicologist. Man must regulate his senses to the Nous underlying the revolutions of the celestial spheres and make straight the irregularity and disorder in the view of attaining harmony.
 
@@ -263,17 +269,17 @@ we have the same fusion of images as in the Hexaemeron: night and day are the ev
 
 The visible in Grace, the θέατρον in the literal sense of the word, and the all-accessible “catholic” in the mysteries of faith, are what the “Greek eye” of Ambrose, combined with an insistence on the practical and liturgical, were able to demonstrate; these truths can be shown to all people:
 
+恩典（Grace）中的可见之物、按词语本义理解的剧场（θέατρον），以及信仰奥秘中人人皆可参与的“大公性”（catholic），正是安布罗斯（Ambrose）的“希腊之眼”（Greek eye）所能够展示的内容，而这种展示又与他对实践和礼仪的坚持相结合；这些真理能够向所有人显明：
+
 > “Veni, redemptor gentium, Ostende partum virginis, Miretur omne saeculum: Talis decet partus deum”.
 
 <!-- 引文段落结束 -->
 
-Note the expressions of totality<a id="b01-c03-ref-13-1" href="#b01-c03-note-13" style="font-weight:700;text-decoration:none;">【13】</a> reaching to the outmost boundaries of the world, in the hymn attributed to Ambrose, A solis ortus cardine (Migne, 17, 1210):
-
-恩典（Grace）中的可见之物、按词语本义理解的剧场（θέατρον），以及信仰奥秘中人人皆可参与的“大公性”（catholic），正是安布罗斯（Ambrose）的“希腊之眼”（Greek eye）所能够展示的内容，而这种展示又与他对实践和礼仪的坚持相结合；这些真理能够向所有人显明：
-
 > “来吧，万民的救赎主（Veni, redemptor gentium），显明童贞女所生的圣子（Ostende partum virginis），愿整个世代都为之惊叹（Miretur omne saeculum）：这样的诞生实乃与上帝相称（Talis decet partus deum）。”
 
 <!-- 引文段落结束 -->
+
+Note the expressions of totality<a id="b01-c03-ref-13-1" href="#b01-c03-note-13" style="font-weight:700;text-decoration:none;">【13】</a> reaching to the outmost boundaries of the world, in the hymn attributed to Ambrose, A solis ortus cardine (Migne, 17, 1210):
 
 请注意，在归于安布罗斯名下的圣歌《从太阳升起之处》（_A solis ortus cardine_）（Migne，第17卷，第1210页）中，那些表达总体性<a id="b01-c03-ref-13-2" href="#b01-c03-note-13" style="font-weight:700;text-decoration:none;">【13】</a>、并延伸至世界最遥远边界的措辞：
 
