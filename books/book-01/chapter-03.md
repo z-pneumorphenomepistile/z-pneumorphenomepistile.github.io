@@ -14,23 +14,8 @@ permalink: /books/book-01/chapter-03/
 
 [← 返回全书目录]({{ '/books/book-01/' | relative_url }})
 
-CLASSICAL AND CHRISTIAN IDEAS OF WORLD HARMONY
 
-〈世界和谐的古典与基督教观念〉（Classical and Christian Ideas of World Harmony）
 
-Prolegomena to an Interpretation of the Word “Stimmung”
-
-〈“Stimmung”一词阐释导论〉（Prolegomena to an Interpretation of the Word “Stimmung”）
-
-Part I
-
-第一部分
-
-By LEO SPITZER
-
-利奥·斯皮策（Leo Spitzer）著
-
----
 
 > Die Sonne tönt, nach alter Weise<br />In Brudersphären Wettgesang. . . (Goethe, Faust)
 
