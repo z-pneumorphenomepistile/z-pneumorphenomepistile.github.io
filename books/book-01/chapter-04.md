@@ -1024,66 +1024,83 @@ To this Renaissance synesthesia of the classicists, who explain the sensuous by 
 
 While a literary example of a classic synesthesia is the passage from Shakespeare’s Merchant of Venice, V, 1:
 
+古典通感的文学例证，可见莎士比亚（Shakespeare）《威尼斯商人》（The Merchant of Venice）第五幕第一场：
+
 > How sweet the moonlight sleeps upon this bank!<br />Here will we sit, and let the sounds of music<br />Creep in our ears: soft stillness and the night<br />Become the touches of sweet harmony.<br />Sit, Jessica. Look, how the floor of heaven<br />Is thick inlaid with patines of bright gold [cf. the artesonada bóveda of Gracián]:<br />There’s not the smallest orb which thou behold’st<br />But in his motion like an angel sings,<br />Still quiring to the young-ey’d cherubins;—<br />Such harmony is in immortal souls;<br />But whilst this muddy vesture of decay<br />Doth grossly close it in, we cannot hear it;—
+
+<!-- 引文段落结束 -->
+
+> 月光在这河岸上睡得多甜美！<br />我们坐在这里，让音乐的声音<br />潜入耳中：柔和的寂静与夜色<br />化成甜美和声的触抚。<br />坐下，杰西卡（Jessica）。看那穹苍的地面<br />密密镶着明亮的金盘［参较格拉西安（Gracián）的镶嵌穹隆 artesonada bóveda］：<br />你所望见的最小的天球，<br />在运行中也像天使般歌唱，<br />永远应和着明眸的小天使；——<br />不朽的灵魂里确有这样的和谐；<br />可是当这朽坏的泥衣<br />把它严严封闭，我们便听不见；——
 
 <!-- 引文段落结束 -->
 
 we find a programmatic passage of the Baroque synesthesia in the verses of Crashaw:
 
+我们在克拉肖（Crashaw）的诗句中，发现了一段体现巴洛克通感（synesthesia）的纲领性文字：
+
 > “Eyes are vocal, tears have tongues,<br />And there are words not made with lungs.”
 
 <!-- 引文段落结束 -->
-
-For our problem of “Stimmung”, synesthesia is most important: it is thanks to this practice that the musical term could be freely used, not only in the other arts, but also in the realm of the human psyche. Consequently, we will find in Renaissance poetry many passages in which the poet (conceived of as a musician) is represented as “attuning his instrument” to accord with the song he is to sing; mindful of the Pierides . . . tempera of Horace, these poets thought of consonance of form together with contents. Régnier, in his satire on the Repas ridicule, calls upon his (satiric, and consequently, more pedestrian) Muse to choose a natural tuning:
-
-> “Laisse-moi, Phébus, chercher son aventure,<br />Laisse-moi son B mol, prends la clef de nature [evidently this is the major key, the key of health free from melancholy]<br />Et viens, simple, sans fard et sans ornement,<br />Pour accorder ma flûte avec ton instrument.”
-
-<!-- 引文段落结束 -->
-
-In satire IX, a slur directed at Malherbe and his school consists of the remark that they believe
-
-> “Que Phœbus à leur son accorde sa vielle” [i.e. that true poetry, Apollinian poetry, must choose their form]. 
-
-<!-- 引文段落结束 -->
-
-Even the little dog Peloton in Du Bellay’s Epitaphe d’un petit chien has, in his way, a concern with artistic performance: when he is catching flies he creates musical harmony:
-
-> “Faisant accorder ses dents<br />Au tintin de sa sonnette<br />Comme un clavier d’épinette.”
-
-<!-- 引文段落结束 -->
-
-D’Aubigné, when looking back (Tragiques, I, 73) to his own juvenilia in the style of Ronsard, remarks:
-
-> “Le luth que j’accordois avec mes chansonnettes<br />Est ores étouffé par l’esclat des trompettes” (the tuning, the Stimmung of the Tragiques will be different from that of his love poem, Le Printemps);
-
-<!-- 引文段落结束 -->
-
-ibid. 1347, the Protestant church music is “tuned to Him” with delight:
-
-> “Tu aimes de ses mains la parfaicte harmonie:<br />Notre luth chantera le principe de vie,<br />Nos doigts ne sont plus doigts que pour trouver tes tons,<br />Nos sons ne sont plus voix qu’à tes sainctes chansons;”(VI, 68:) “Que le haut ciel s’accorde en douces unissons<br />A la saincte fureur de mes vives chansons;”(VII, 1049:)“Où l’accord très parfaict des doulces unissons<br />A l’univers entier accorde ses chansons”[the astonishing feminine testifies to a feeling on the part of the poet that unisson is un-isson, an abstraction unitio “union”].
-
-<!-- 引文段落结束 -->
-
-
-古典通感的文学例证，可见莎士比亚（Shakespeare）《威尼斯商人》（The Merchant of Venice）第五幕第一场：<br /><br />月光在这河岸上睡得多甜美！<br />我们坐在这里，让音乐的声音<br />潜入耳中：柔和的寂静与夜色<br />化成甜美和声的触抚。<br />坐下，杰西卡（Jessica）。看那穹苍的地面<br />密密镶着明亮的金盘［参较格拉西安（Gracián）的镶嵌穹隆 artesonada bóveda］：<br />你所望见的最小的天球，<br />在运行中也像天使般歌唱，<br />永远应和着明眸的小天使；——<br />不朽的灵魂里确有这样的和谐；<br />可是当这朽坏的泥衣<br />把它严严封闭，我们便听不见；——<br /><br />巴洛克通感的纲领性段落，则见于克拉肖（Crashaw）的诗句：
 
 > “眼睛会说话，泪水有舌头<br />还有不用肺腑发出的言语。”
 
 <!-- 引文段落结束 -->
 
-对“Stimmung”问题而言，通感至为重要：正因为这种实践，音乐术语才能不仅自由用于其他艺术，也用于人的心灵领域。因此，文艺复兴诗歌中常见诗人被表现为“调准自己的乐器”，使之与自己将唱的歌相合；诗人按贺拉斯（Horace）的“Pierides……tempera”之意，把形式的协和与内容的协和一并考虑。雷尼耶（Régnier）在讽刺诗《可笑的宴席》（Repas ridicule）中，请他那位讽刺的、因而更近尘俗的缪斯选择自然的调律：
+For our problem of “Stimmung”, synesthesia is most important: it is thanks to this practice that the musical term could be freely used, not only in the other arts, but also in the realm of the human psyche. Consequently, we will find in Renaissance poetry many passages in which the poet (conceived of as a musician) is represented as “attuning his instrument” to accord with the song he is to sing; mindful of the Pierides . . . tempera of Horace, these poets thought of consonance of form together with contents. Régnier, in his satire on the Repas ridicule, calls upon his (satiric, and consequently, more pedestrian) Muse to choose a natural tuning:
 
-> “让福玻斯（Phébus）去追寻他的艳遇，<br />让我舍弃他的降B，取自然的音阶［显然指大调，指健康、免于忧郁的调式］<br />来吧，朴质无饰，<br />让我的笛子与你的乐器相调。”
+对于我们所探讨的“情调”（Stimmung）问题而言，通感（synesthesia）至关重要：正因为这种实践，音乐术语才能不仅自由用于其他艺术，也用于人的心灵领域。因此，文艺复兴诗歌中常见诗人被表现为“调准自己的乐器”，使之与自己将唱的歌相合；诗人按贺拉斯（Horace）的“Pierides……tempera”之意，把形式的协和与内容的协和一并考虑。雷尼耶（Régnier）在讽刺诗《可笑的宴席》（Repas ridicule）中，请他那位讽刺的、因而更近尘俗的缪斯选择自然的调律：
+
+> “Laisse-moi, Phébus, chercher son aventure,<br />Laisse-moi son B mol, prends la clef de nature [evidently this is the major key, the key of health free from melancholy]<br />Et viens, simple, sans fard et sans ornement,<br />Pour accorder ma flûte avec ton instrument.”
 
 <!-- 引文段落结束 -->
 
-第九首讽刺诗讥刺马莱布（Malherbe）及其学派，说他们竟相信“福玻斯（Phébus）会为他们的曲调调准自己的轮弦琴”，也就是认为真正的诗、阿波罗（Apollo）的诗必须采用他们的形式。甚至杜·贝莱（Du Bellay）《一只小狗的墓志铭》（Epitaphe d’un petit chien）里的小狗佩洛通（Peloton），也以自己的方式关心艺术表现：它追逐苍蝇时创造出音乐的和谐：
+> “让我，福玻斯（Phébus），去探寻它的情调，/让我舍弃它的降B调，取用自然之调式[显然，这指的是大调，即摆脱忧郁、体现健康状态的调式]；/请你前来，质朴无饰，不施粉黛，不加装点，/以便使我的长笛与你的乐器相协律。”
+
+<!-- 引文段落结束 -->
+
+In satire IX, a slur directed at Malherbe and his school consists of the remark that they believe
+
+在第九首讽刺诗中，对马莱伯（Malherbe）及其学派的贬斥，体现在这样一种评论上：他们认为
+
+> “Que Phœbus à leur son accorde sa vielle” [i.e. that true poetry, Apollinian poetry, must choose their form]. 
+
+<!-- 引文段落结束 -->
+
+> “愿福玻斯（Phœbus）按照他们的音调来调奏自己的维埃尔琴（vielle）。”［也就是说，真正的诗歌，即阿波罗式的诗歌，必须选择他们所采用的形式。］
+
+<!-- 引文段落结束 -->
+
+Even the little dog Peloton in Du Bellay’s Epitaphe d’un petit chien has, in his way, a concern with artistic performance: when he is catching flies he creates musical harmony:
+
+甚至杜·贝莱（Du Bellay）在《一只小狗的墓志铭》（*Epitaphe d’un petit chien*）中所描写的小狗佩洛东（Peloton），也以自己的方式关注着艺术表现：当它捕捉苍蝇时，便创造出音乐般的和谐：
+
+> “Faisant accorder ses dents<br />Au tintin de sa sonnette<br />Comme un clavier d’épinette.”
+
+<!-- 引文段落结束 -->
 
 > “让牙齿相和<br />应着小铃的叮当<br />如同一架小键琴。”
 
 <!-- 引文段落结束 -->
 
-多比涅（D’Aubigné）回顾自己模仿龙萨（Ronsard）的少年之作时写道（《悲剧集》（Tragiques）I，73）：“我曾用小曲调准的鲁特琴，如今已被号角的喧嚣窒息。”（《悲剧集》（Tragiques）的调律、Stimmung将不同于其爱情诗集《春天》（Le Printemps）。）同书第1347页，新教教会音乐喜悦地“向他调准”：
+D’Aubigné, when looking back (Tragiques, I, 73) to his own juvenilia in the style of Ronsard, remarks:
+
+多比涅（D’Aubigné）回顾自己模仿龙萨（Ronsard）的少年之作时写道（《悲剧集》（Tragiques）I，73）：
+
+> “Le luth que j’accordois avec mes chansonnettes<br />Est ores étouffé par l’esclat des trompettes” (the tuning, the Stimmung of the Tragiques will be different from that of his love poem, Le Printemps);
+
+<!-- 引文段落结束 -->
+
+> “我曾用小曲调准的鲁特琴，如今已被号角的喧嚣窒息。”（《悲剧集》（Tragiques）的调律、Stimmung将不同于其爱情诗集《春天》（Le Printemps））;
+
+<!-- 引文段落结束 -->
+
+ibid. 1347, the Protestant church music is “tuned to Him” with delight:
+
+同书第1347页，新教教会音乐喜悦地“向他调准”：
+
+> “Tu aimes de ses mains la parfaicte harmonie:<br />Notre luth chantera le principe de vie,<br />Nos doigts ne sont plus doigts que pour trouver tes tons,<br />Nos sons ne sont plus voix qu’à tes sainctes chansons;”(VI, 68:) “Que le haut ciel s’accorde en douces unissons<br />A la saincte fureur de mes vives chansons;”(VII, 1049:)“Où l’accord très parfaict des doulces unissons<br />A l’univers entier accorde ses chansons”[the astonishing feminine testifies to a feeling on the part of the poet that unisson is un-isson, an abstraction unitio “union”].
+
+<!-- 引文段落结束 -->
 
 > “你爱从你手中发出的完美和谐：<br />我们的鲁特琴要歌唱生命的原则，<br />我们的手指存在只为寻得你的音调，<br />我们的声音存在只为唱你的圣歌；”（VI，68） “愿高天以甜美的同音相和，<br />应和我热烈歌声的神圣狂喜；”（VII，1049） “愿甜美同音的至美协和<br />把它的歌唱调向整个宇宙。”［那个令人惊异的阴性形式透露出诗人的一种感受：unisson 就是 un-isson，是一种抽象的统一或联合（unitio）。］
 
@@ -1092,39 +1109,39 @@ ibid. 1347, the Protestant church music is “tuned to Him” with delight:
 
 In these examples we witness no longer the tuning of a musical (or, in the metaphor, poetic) instrument to the exigencies of a musical-poetic genre, but the tuning of man and nature to the mood of God the Archimusicus; with this use of the simile we are in the midst of Stimmung as a religious tuning of the soul—an idea which must have been dear to the fervent adherents of the new Protestantism. In the following passage from Milton, the poet, as he attunes his instrument, still obeys the laws of the poetic genre, but the genre itself is prescribed by God: The Passion (I) prescribes a particular tuning of the poet’s song and soul to the divine:<br /><br />Ere-while of Musick, and Ethereal mirth,<br />Wherewith the stage of Air and Earth did ring,<br />And joyous news of heav’nly Infant’s birth,<br />My Muse with angels did divide to sing<br />[this Milton had done in On the morning of Christ’s nativity, s. above]<br />. . .<br />For now to sorrow must I tune my song<br />And set my Harp to notes of saddest woe.<br /><br />Already in Bunyan’s The Shepherd Boy’s Song we find the figure of the instrument of the souls mystically attuned to God:
 
+在这些例证中，我们看见的不再是把音乐乐器（或隐喻中的诗歌乐器）调适于某种音乐—诗歌体裁的要求，而是把人与自然调适于大乐师上帝的心境；使用这一比喻时，我们已经置身于作为灵魂宗教性调谐的 Stimmung 之中——热忱信奉新教的人必定珍视这一观念。在下面弥尔顿（Milton）的段落中，诗人调准乐器时仍遵守诗歌体裁的法则，但体裁本身已由上帝规定：《受难》（The Passion）第一首为诗人的歌与灵魂规定了一种朝向神性的特定调律：<br /><br />不久前我还歌唱音乐与天上的欢欣，<br />空气与大地之台曾随之回响，<br />并歌唱天婴诞生的喜讯；<br />我的缪斯曾与天使分声而歌<br />［弥尔顿（Milton）已在《基督诞生的早晨》（On the morning of Christ’s nativity）中如此写过，见前文］<br />……<br />如今我必须把歌调向忧伤，<br />把竖琴调成最悲恸的哀音。<br /><br />班扬（Bunyan）《牧童歌》（The Shepherd Boy’s Song）已把灵魂写成奥秘地调向上帝的乐器：
+
 > “The first string that the musician usually touches is the bass, when he intends to put all in tune. God also plays on this string first, when he sets the soul in tune for himself.”
 
 <!-- 引文段落结束 -->
-
-It is with Donne (Sermons, II) that we can best observe the process by which the religious idea of the “tuning of the heart” in its Protestant version developed out of that of the world-lute:<br /><br />God made this whole world in such an uniformity, such a correspondency, such a concinnity of parts that it was an instrument perfectly in tune. We may say the trebles, the highest strings were disordered first [cf. above Shakespeare’s disorder’d strings: “the highest strings” = the ἀμέρη of Plato]; the best understandings [= intelligentiae], angels and men, put this instrument out of tune [= “Verstimmung”]. God rectified all again by putting in a new string, semen mulieris, the seed of the woman, the Messias. And only by sounding that string in your ears become we musicum carmen, true music, true harmony, true peace [= concordia] to you. [The world harmony, destroyed by original sin and the fall of the angels, was restored by Christ, the “new string”, to the “world-lute”.] (X): Heaven and earth are as a musical instrument; if you touch a string below, the motion goes to the top. Any good done to Christ’s poor members upon earth affects him in heaven.
-
-在这些例证中，我们看见的不再是把音乐乐器（或隐喻中的诗歌乐器）调适于某种音乐—诗歌体裁的要求，而是把人与自然调适于大乐师上帝的心境；使用这一比喻时，我们已经置身于作为灵魂宗教性调谐的 Stimmung 之中——热忱信奉新教的人必定珍视这一观念。在下面弥尔顿（Milton）的段落中，诗人调准乐器时仍遵守诗歌体裁的法则，但体裁本身已由上帝规定：《受难》（The Passion）第一首为诗人的歌与灵魂规定了一种朝向神性的特定调律：<br /><br />不久前我还歌唱音乐与天上的欢欣，<br />空气与大地之台曾随之回响，<br />并歌唱天婴诞生的喜讯；<br />我的缪斯曾与天使分声而歌<br />［弥尔顿（Milton）已在《基督诞生的早晨》（On the morning of Christ’s nativity）中如此写过，见前文］<br />……<br />如今我必须把歌调向忧伤，<br />把竖琴调成最悲恸的哀音。<br /><br />班扬（Bunyan）《牧童歌》（The Shepherd Boy’s Song）已把灵魂写成奥秘地调向上帝的乐器：
 
 > “乐师想使全体谐调时，通常先拨最低的弦；上帝要使灵魂与自己谐调，也先奏这根弦。”
 
 <!-- 引文段落结束 -->
 
+It is with Donne (Sermons, II) that we can best observe the process by which the religious idea of the “tuning of the heart” in its Protestant version developed out of that of the world-lute:<br /><br />God made this whole world in such an uniformity, such a correspondency, such a concinnity of parts that it was an instrument perfectly in tune. We may say the trebles, the highest strings were disordered first [cf. above Shakespeare’s disorder’d strings: “the highest strings” = the ἀμέρη of Plato]; the best understandings [= intelligentiae], angels and men, put this instrument out of tune [= “Verstimmung”]. God rectified all again by putting in a new string, semen mulieris, the seed of the woman, the Messias. And only by sounding that string in your ears become we musicum carmen, true music, true harmony, true peace [= concordia] to you. [The world harmony, destroyed by original sin and the fall of the angels, was restored by Christ, the “new string”, to the “world-lute”.] (X): Heaven and earth are as a musical instrument; if you touch a string below, the motion goes to the top. Any good done to Christ’s poor members upon earth affects him in heaven.
+
 通过多恩（Donne）《布道集》（Sermons）II，我们最能观察“心的调谐”这一宗教观念如何在新教版本中从“世界诗琴”的观念发展出来：<br /><br />上帝创造整个世界，使它如此齐一、如此相应、各部分如此协调，以致它是一件完美调准的乐器。我们可以说，最高的弦、童声部先失调了［参较上文莎士比亚（Shakespeare）失调的弦：“最高的弦”即柏拉图（Plato）的 ἀμέρη］；最好的理智［＝intelligentiae，诸智灵］，天使与人，把这件乐器弄走音［＝“Verstimmung”］。上帝放入一根新弦，semen mulieris，女人的后裔、弥赛亚，把一切重新校正。唯有这根弦在你们耳中鸣响，你们才成为 musicum carmen，成为真正的音乐、真正的和谐、真正的和平［＝concordia］。［被原罪与天使堕落所毁的世界和谐，由基督这根“新弦”在“世界诗琴”上恢复。］（第十篇）天地如同一件乐器；拨动下方一弦，运动便直达顶端。地上向基督贫穷肢体所行的任何善，都及于天上的他。
 
 Here the idea of a World Harmony of the Ficinian variety is combined with that of the corpus mysticum (the tertium comparationis is the sensitive reaction of a Whole when its parts are touched)—a development of the idea of the completeness of the instrument of the well-tempered body. M. A. Rugoff, Donne’s Imagery (1939), p. 104, quotes the passage:
+
+这里，斐奇诺（Ficino）式的世界和谐观念与“奥秘身体”（corpus mysticum）观念相结合：比较的第三项是整体在部分受到触动时的敏感反应——这是对调律良好的身体这件乐器之完整性观念的发展。M. A. 拉戈夫（M. A. Rugoff）《多恩的意象》（Donne’s Imagery，1939）第104页引用：
 
 > “God is a God of harmony and consent [= Lat. consensus], and in a musical instrument, if some strings be out of tune, we do not presently break all the strings, but reduce and tune those which are out of tune.”
 
 <!-- 引文段落结束 -->
 
-This moral maxim opens up a vast perspective of the possible “tunings” of the soul to the pitch of world harmony—and anticipates Stimmung. In the following passage (furnished me by Wolfgang Spitzer) from Donne’s Hymn to God, my God in my sickness, we see the faithful believer, in the throes of death, endeavoring to “tune” his soul, on this earth, before entering into the sanctum of God’s harmony in the Beyond:<br /><br />Since I am coming to that holy room<br />Where, with their choir of saints for evermore,<br />I shall be made thy music, as I come<br />I tune the instrument here at the door,<br />And what I must do then, think here before.<br /><br />A human soul vibrating to the tune of God must be a most delicate instrument, easily put “out of tune”.
-
-这里，菲奇诺（Ficino）式的世界和谐观念与“奥秘身体”（corpus mysticum）观念相结合：比较的第三项是整体在部分受到触动时的敏感反应——这是对调律良好的身体这件乐器之完整性观念的发展。M. A. 拉戈夫（M. A. Rugoff）《多恩的意象》（Donne’s Imagery，1939）第104页引用：
-
 > “上帝是和谐与同意的上帝［同意＝拉丁语 consensus］；在一件乐器上，若有几根弦走了音，我们不会立刻折断所有弦，而是把走音的弦重新调准。”
 
 <!-- 引文段落结束 -->
+
+This moral maxim opens up a vast perspective of the possible “tunings” of the soul to the pitch of world harmony—and anticipates Stimmung. In the following passage (furnished me by Wolfgang Spitzer) from Donne’s Hymn to God, my God in my sickness, we see the faithful believer, in the throes of death, endeavoring to “tune” his soul, on this earth, before entering into the sanctum of God’s harmony in the Beyond:<br /><br />Since I am coming to that holy room<br />Where, with their choir of saints for evermore,<br />I shall be made thy music, as I come<br />I tune the instrument here at the door,<br />And what I must do then, think here before.<br /><br />A human soul vibrating to the tune of God must be a most delicate instrument, easily put “out of tune”.
 
 这一道德箴言打开了灵魂向世界和谐音高作种种可能“调音”的广阔视野，并预示了 Stimmung。下文由沃尔夫冈·斯皮策（Wolfgang Spitzer）提供，出自多恩（Donne）《病中致上帝、我的上帝颂》（Hymn to God, my God in my sickness）；我们看到虔信者在死亡挣扎中，努力在此世先“调好”灵魂，然后进入彼岸上帝和声的至圣所：<br /><br />既然我正来到那神圣的居室，<br />在那里，与众圣徒的合唱永无穷尽，<br />我将成为你的音乐；我来的时候，<br />就在门口调准乐器，<br />那时我当作的事，如今先在此思量。<br /><br />随上帝的音调而振动的人灵，必是一件极其精微的乐器，极易“走音”。
 
 The Catholic mystics will dwell on the care that man should take to prevent his soul from being too easily diverted, by minor disturbances, from “attunedness to God”: a warning against such distraction (the divertissement so vehemently excoriated by Pascal) may be found with the Spanish mystic, Antonio de Rojas (I quote from the French translation of 1663, mentioned by Bremond, Prière et Poésie, p. 19):
 
-天主教神秘主义者会详细说明人应当如何谨慎，以免灵魂因细微的干扰便轻易偏离“对上帝的调谐”：这种分心——即帕斯卡（Pascal）曾激烈痛斥的 divertissement——之警告，可见于西班牙神秘主义者安东尼奥·德·罗哈斯（Antonio de Rojas）。以下引自1663年的法译本，布雷蒙（Bremond）在《祈祷与诗》（Prière et Poésie）第19页提及此译本：
+天主教神秘主义者会详细说明人应当如何谨慎，以免灵魂因细微的干扰便轻易偏离“对上帝的调谐”：这种分心——即帕斯卡（Pascal）曾激烈痛斥的 divertissement——之警告，可见于西班牙神秘主义者安东尼奥·德·罗哈斯（Antonio de Rojas）。（以下引自1663年的法译本，布雷蒙（Bremond）在《祈祷与诗》（Prière et Poésie）第19页提及此译本）：
 
 > Ne soyez pas semblables à ceux qui entendent l’aubade d’un agréable concert de musique et qui, pour jouir de cette douceur, se lèvent promptement du lit, et à demi habillés se mettent à la fenêtre. . . . Mais lorsque les musiciens . . . servent la meilleure pièce de leur sac, un petit vent leur venant à souffler au nez, aussitôt ils se retirent et ferment la fenêtre et s’en retournent au lit. . . . Non, non, n’imitez pas ces délicats ou ces inconstants. Dieu vous donne une musique céleste, non dans la rue, mais dans le Palais Royal de votre âme; vous l’entendez avec contentement, et vous dites qu’il vous est bon de vous approcher de ce souverain et incomparable musicien. . . . Mais qu’arrive-t-il? Un petit souffle d’une pensée importune, ou de plusieurs, qui vous combattent dans la jouissance de cette douce harmonie, et aussitôt vous laissez-là toute la musique, vous vous retirez au quartier des sens, où vous vous gelez davantage et vous laissez ce qui vous profite le plus . . .
 
