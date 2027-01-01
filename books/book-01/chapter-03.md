@@ -562,11 +562,11 @@ The equation “music (harmony) = God’s Grace” is found with Clemens Alexand
 
 世界和谐观念在中世纪的显现，不仅见于音乐在诸艺术中的优势地位，也不仅见于诗歌的音乐化，它还见于把音乐作为文学主题来处理。既然宇宙的和谐与音乐的和谐都是恩典的赐予，那么无论我们在何处遇到这四个词中的任何一个，它都会与其余三者密切相关：恩典—自然—音乐—和谐，构成一种四弦组，形成于世界的 musicum carmen（音乐之歌）之中。既然和谐与音乐可以被设想为一体，我们也会遇见恩典—自然—和谐这一三重组合。同样的主题在诺拉的保利努斯（Paulinus of Nola）著作中以若干变体出现，令人想起安布罗斯（Ambrose）（参库尔提乌斯［Curtius］，ZRPh LIX, 139、143）：（XX, 32）“At nobis ars una fides et musica Christus”；(43)“Ille igitur vero nobis est musicus auctor”；(59)
 
-> “toto Christi chelys aurea mundi Personat innumeris uno modulamine linguis Respondentque Deo paribus nova carmina nervis.”
+> “基督的金琴响彻整个世界，以同一种旋律奏出无数语言的歌声；新歌以相应的琴弦回应上帝。”
 
 <!-- 引文段落结束 -->
 
-（基督的金琴响彻整个世界，以同一种旋律奏出无数语言的歌声；新歌以相应的琴弦回应上帝。）“音乐（和谐）＝上帝的恩典”这一等式亦见于亚历山大的克莱门特（Clemens Alexandrinus，据优西比乌斯［Eusebius］《教会史》［H. E.］6, 14, 7 [3]）：福音书作者约翰的舌头被认为是受上帝恩典推动而运动，他的声音则出于整个音乐和谐的创造。
+“音乐（和谐）＝上帝的恩典”这一等式亦见于亚历山大的克莱门特（Clemens Alexandrinus，据优西比乌斯［Eusebius］《教会史》［H. E.］6, 14, 7 [3]）：福音书作者约翰的舌头被认为是受上帝恩典推动而运动，他的声音则出于整个音乐和谐的创造。
 
 In the 5–6th century Acta of the martyr Cecilia there is a passage describing Cecilia, touched by grace, at her prayers: Cantantibus organis Caecilia decantabat in corde suo (cf. Encicl. Ital. s.v. Cecilia). This expression was responsible for the later conclusion that Cecilia had invented the organ. Since, however, organum has meant, ever since the time of Augustine, not only “organ” but “musical instrument” (cf. DuCange; Gerold, La musique au moyen âge, p. 65), it seems evident to me that the correct interpretation would be “tuned to instrumental sounds”; in this way, the passage of the Acta is seen as paralleling the inward musical prayer of the saint with an orchestration of the universe (in the Ambrosian manner).<a id="b01-c03-ref-36-1" href="#b01-c03-note-36" style="font-weight:700;text-decoration:none;">【36】</a> The famous painting of Raphael, in which Cecilia, on hearing the angelic music of the Beyond, is shown as dropping, enraptured, her earthly organetto, while vielle, tambourin and other earthly instruments lie on the floor about her, has returned to the inwardness of the text of the Acta: she has “heard in her heart” heavenly music. By now vocal music, that is, the music of the human heart, is superior to instrumental music (according to Frey, p. 240, this was a contemporary tendency)—and, significantly enough, the equation “Music = Grace” is emphasized by the presence, in Raphael’s painting, not only of Saint Augustine (the author of De Musica), but also of Saint Paul (“Si linguis hominum loquar, et angelorum, charitatem autem non haberem ...”) and of John the Evangelist (the representative of the invasion by Grace, cf. Benz, Dtsch. Vierteljahrsschr. XII, 46), and, especially of Mary Magdalen, a saint who has never been shown in any direct relationship with music, but only with that Grace-which-is-music. Schopenhauer (Welt als Wille etc. I, 3, §52) has correctly defined this painting as marking the transition from the artist to the saint, from the playful beholder of beauty to the lover whom “der Ernst ergreift.” This “being grasped” by the transcendental music of Grace was described long before Raphael by the “father of English mysticism,” Richard Rolle (14th cent.) in his Incendium amoris (ed. Deansly, p. 189):
 
@@ -734,11 +734,11 @@ There is in such a passage the sweet and strong inspiration, at the same time wo
 
 于是，在奥古斯丁（Augustine）那里对立的鸟的自然音乐天赋（连同人对艺术的天真模仿）与有意识的艺术性，在贝尔塞奥（Berceo）处统一了。<a id="b01-c03-ref-41-2" href="#b01-c03-note-41" style="font-weight:700;text-decoration:none;">【41】</a>这里有奥古斯丁（Augustine）二元论的余响（鸟艺术地唱，圣徒自然地唱），但在贝尔塞奥（Berceo）与富尔贝尔（Fulbert）处被沟通。两位诗人都是教士（前者甚至夸耀 clerecía），可见中世纪艺术家何等“整合”：他是天真的学者，只能把夜莺设想为“博学的天真者”——现代人（以及奥古斯丁［Augustine］）分门别类者，在中世纪多已统一。奥古斯丁（Augustine）传统在此成了 E. 奥尔巴赫（E. Auerbach）所称的 Vulgärantike，保留区分，却坚称真信仰已废除区分。富尔贝尔（Fulbert）与贝尔塞奥（Berceo）的夜莺上了学，estudié en lor latin，甚至像教父一样歌唱；中世纪能从鸟鸣看出这一切，现代诗人如赫贝尔（Hebbel）只见歌唱活动而无歌的成就。若说鸟自始就是圣徒的寓意，我要说寓意建立得如此轻易恰有意义：我们岂会用甜鸟象征教父？这种寓言只可能在涵盖自然与艺术的世界和谐信仰中、在凡有爱与信便听见音乐的基督教倾向中成立。宗教崇拜关涉音乐，音乐又关联秩序、纪律与教育，所以鸟作学者之相（与寓言中动物的一般变形一致）对中世纪心灵并不突兀。鸟鸣只能是对上帝的赞美，人与鸟于此容易一致。只有疏离上帝的世界，动物与人才有鸿沟。情感与理智也不冲突：真爱必随正教，既智慧又天真。中世纪文本常有比主人更智慧的动物（狗 Husdent 比伊索尔德［Isolt］先认出特里斯坦［Tristan］；半动物的 bisclavret 在玛丽·德·法兰西［Marie de France］的 lai 中辨善恶）。但最智慧博学的必是鸟，因其“音乐”含有 numerus。古法语《世界映像》（Image du monde）关于布兰丹（Brandan）的一节（希尔卡［Hilka］编，Sammlung romanischer Übungstexte 13，第十章）与古西班牙文本相似：博学歌手是堕落天使，因未参与叛天，获准往返天地；诗篇歌唱时应和，时刻赞美上帝，如咏礼修士按时辰歌唱（“de bouche et d’eles”）：
 
-> “Au main et a tierce chantoient,<br />A midi, a none et a vespre<br />Looient Dieu le roi celestre,<br />A chascune eure sa chanson<br />Toute propre et de mout dous son,<br />Et toutes leur chansons estoient<br />Dou sautier dont les vers chantoient.”
+> “在晨祷时和第三时祷时，她们歌唱；在正午、第九时祷和晚祷时，她们赞美天上的君王上帝；每一个时辰，她们都有自己专属的歌曲，音调十分甜美，而她们所有的歌曲都取自《诗篇集》，她们吟唱其中的诗句。”
 
 <!-- 引文段落结束 -->
 
-（晨经、辰时、正午、申初、晚祷，各按其时唱诗篇。）这样的段落有安杰利科修士（Fra Angelico）既世俗又神圣、甜美强劲的灵感——他本人也是天真教士。<a id="b01-c03-ref-41a-2" href="#b01-c03-note-41a" style="font-weight:700;text-decoration:none;">【41a】</a>
+这样的段落有安杰利科修士（Fra Angelico）既世俗又神圣、甜美强劲的灵感——他本人也是天性率真的教士。<a id="b01-c03-ref-41a-2" href="#b01-c03-note-41a" style="font-weight:700;text-decoration:none;">【41a】</a>
 
 The Gospel passages promising the joy of salvation to mankind, such as the scene of Christ’s birth and the adoration of the shepherds (Luke 2, 8–14, esp. 13) offered to the medieval poet an invitation to shape a World Harmony in whose music all animals (not only birds, but also fishes and serpents!) participate. The Franco-Italian Ystoire de la Passion (B.N. Ms. fr. 821), which Dr. Edith A. Wright has published in the Hopkins Series, offers a description of the event of Christ’s birth, in which it is the shepherds’ horns, not the nightingale, which bid the animal orchestra chime in; and all the animals are well-versed in the Christian doctrine of the “sweet,” the “almighty” world Savior:
 
@@ -788,33 +788,45 @@ It is probably from religious Latin poetry, such as that of Fortunatus and Fulbe
 
 普罗旺斯（以及法国、德国）行吟诗歌所谓 Natureingang（自然开场）很可能源出宗教拉丁诗歌——如福尔图纳图斯（Fortunatus）与富尔贝尔（Fulbert）以春日世界和谐为主题的诗：爱情诗以程式化的春日自然描写（鸟鸣、花开等）开篇，情诗人受此背景启发而赞颂所爱。因此，这可以说是宗教世界和谐的世俗化改编：恩典—爱—自然—和谐—音乐的统一仍然在场，虽已世俗化，仍留神圣余韵；所爱女子虽是尘世中人，却在周围散发出天上魅力。舍卢德科（Scheludko，Zeitschr. f. franz. Sprache LX, 261）与 M. 卡塞拉（M. Casella，Arch. stor. ital. 11，1938：“Poesia e storia”）研究过普罗旺斯诗歌 Natureingang 的发展；后者明确提到世界和谐主题。我引他论若弗鲁瓦·鲁德尔（Jaufre Rudel）的几句，以见其何等贴合我们的论式：
 
-Così come è musica—Sant’ Agostino qui direbbe numerus—la vita che si dà la propria perfezione, in vista di una attività che si costruisce da se stessa. E questa attività è tanto l’azione immanente del vivente vegetativo che trascolora nel verde lucente o si schiude nel fiore, quanto l’azione transitiva dell’animale che cerca la sua compagna, mentre effonde il suo giubilo nel canto:
+> Così come è musica—Sant’ Agostino qui direbbe numerus—la vita che si dà la propria perfezione, in vista di una attività che si costruisce da se stessa. E questa attività è tanto l’azione immanente del vivente vegetativo che trascolora nel verde lucente o si schiude nel fiore, quanto l’azione transitiva dell’animale che cerca la sua compagna, mentre effonde il suo giubilo nel canto:
+
+<!-- 引文段落结束 -->
 
 > “Quan lo rossinhols, el folhos<br />dona d’amor e’n quier e’n pren,<br />e mou son chan jauzent joyos<br />e remira sa par soven;<br />e.l riu son clar e.l prat son gen<br />por novel deport que renha;<br />mi ven al cor grans joys jazer”
 
 <!-- 引文段落结束 -->
 
-(J. Rudel, 1-7). E questa musica è l’infinita della vita che il poeta vive nel proprio intimo, nel momento più vivo della sua interiore realtà, quand’ essa è realmente vita, perché agisce spontaneamente in lui come spirito creatore, come ordo amoris. E l’infinita realtà delle cose con le quali il poeta si sente indivisibilmente unito; e con le quali coopera con gioia, per un fine che è già suo, perché immanente e comune a tutte le singole creature.
+> (J. Rudel, 1-7). E questa musica è l’infinita della vita che il poeta vive nel proprio intimo, nel momento più vivo della sua interiore realtà, quand’ essa è realmente vita, perché agisce spontaneamente in lui come spirito creatore, come ordo amoris. E l’infinita realtà delle cose con le quali il poeta si sente indivisibilmente unito; e con le quali coopera con gioia, per un fine che è già suo, perché immanente e comune a tutte le singole creature.
+
+<!-- 引文段落结束 -->
 
 > “Quan lo rius de la fontana<br />s’esclarzis, si cum far sol,<br />e par la flors aiglentina,<br />e.l rossignoletz el ram<br />volf e refranch e aplana<br />son dous chantar et afina,<br />dreitz es qu’ieu lo mieu refranha:<br />—Amors de terra lonhdana . . .”
 
 <!-- 引文段落结束 -->
 
-... Il desiderio di una indicibile felicità lontana non è un’ illusione. È una presenza invisibile. È una realtà operante. È l’occulta vita.
+> ... Il desiderio di una indicibile felicità lontana non è un’ illusione. È una presenza invisibile. È una realtà operante. È l’occulta vita.
 
-生命如音乐——奥古斯丁（Agostino）会说 numerus——赋予自身完善，朝向一种自我建构的活动。这活动既是植物生命内在的行动——转成鲜绿或绽为花朵，也是动物寻觅伴侣的外向行动——在歌唱中倾泻欢欣：
+<!-- 引文段落结束 -->
+
+> 生命如音乐——奥古斯丁（Agostino）会说 numerus——赋予自身完善，朝向一种自我建构的活动。这活动既是植物生命内在的行动——转成鲜绿或绽为花朵，也是动物寻觅伴侣的外向行动——在歌唱中倾泻欢欣：
+
+<!-- 引文段落结束 -->
 
 > “当夜莺在枝叶间<br />因爱献身、求爱、占有，<br />欢欣地发出歌鸣<br />频频回望伴侣；<br />溪水清澄、草地秀美<br />因新生的欢愉而焕发；<br />巨大喜悦便降临我心。”
 
 <!-- 引文段落结束 -->
 
-这音乐是诗人内在生命的无限，在他内在真实最活跃的时刻，生命真正活着，因为它在诗人心中自发行动，如创造精神、如 ordo amoris（爱的秩序）。这也是万物无限的实在；诗人与万物不可分割地合一，并喜悦地与之协作，所向的目的已属于他，因为目的内在并共通于一切个别造物。
+> 这音乐是诗人内在生命的无限，在他内在真实最活跃的时刻，生命真正活着，因为它在诗人心中自发行动，如创造精神、如 ordo amoris（爱的秩序）。这也是万物无限的实在；诗人与万物不可分割地合一，并喜悦地与之协作，所向的目的已属于他，因为目的内在并共通于一切个别造物。
+
+<!-- 引文段落结束 -->
 
 > “当泉源清波<br />如常澄明，<br />野蔷薇花开，<br />枝头小夜莺<br />婉转、清亮、舒展<br />它的甜美歌声：<br />我正该回应歌唱：<br />——远方的爱……”
 
 <!-- 引文段落结束 -->
 
-对不可言说的遥远幸福的渴望并非幻象，而是无形在场、运作的真实、隐秘的生命。
+> 对不可言说的遥远幸福的渴望并非幻象，而是无形在场、运作的真实、隐秘的生命。
+
+<!-- 引文段落结束 -->
 
 The “great delight” of the troubadour is the musical revelation of Divine Grace (Presence) in Spring, Nature and Love—the revelation, also, of order, of the ordo amoris (Delectatio ordinat animam, delectatio quasi est pondus animae, Augustine). And “it is right for him” to sing in unison with the birds, as an echo (refranha)<a id="b01-c03-ref-43-1" href="#b01-c03-note-43" style="font-weight:700;text-decoration:none;">【43】</a> to World Harmony (cf. the fragor resultans of Ambrose), even though his Beloved is far away (an amors de terre lonhdana), beyond the grasp of the senses—as is God to the Christian believer. At one point Casella, with his translation of a line of Jaufre Rudel, ses res que i desconvenha, “without anything that would not fit,” suggests rightly, I think, that the Beloved, too, is a model of harmony (for whom we found the rendering convenientia in Cicero): “fiorente e fine è la sua persona, e tutta una armonia.” I have discussed some of these problems in my article, “L’amour lointain de Jaufré Rudel et le sens de la poésie des troubadours” (appendix to Studies in Philology, 1944), from which I shall quote only one passage: an aphorism (metáfora moral) of the Catalonian religious poet Raymond Lull, who (in his Libre de Amic e Amat, inserted into the novel Blanquerna), admits a mixture of abstractions in inner life (closeness and remoteness of lovers) according to the pattern of mixture in climate, and of wine with water:
 
@@ -854,11 +866,11 @@ In the argomento, which is put at the beginning of the sonnet: “Il pianto di L
 
 十四行诗前的 argomento（题意说明）说：“劳拉（Laura）的哭泣令太阳嫉妒，并使元素惊愕”，其中 fa invidia al sole 的细节被过分突出（诗中甚至未曾把嫉妒系于哭泣时刻）。诗中显然由视觉转向听觉（udi’，第7行），后者占据诗的后半。彼特拉克（Petrarch）审美地观照哭泣时，给所见与所闻同等分量：二者都显示劳拉（Laura）凌驾自然的超自然力量（美目令太阳嫉妒，言语的音乐有俄耳甫斯［Orpheus］之力）。她哭泣的听觉面是由道德抽象、美德（amor, senno, valor，本身即美）以及因劳拉（Laura）而美的悲痛奏出的“协奏”（concentus, harmonia）。毕达哥拉斯（Pythagoras）的天球音乐在人间向诗人开放，留给天上的只是沉默与惊叹：惊叹这既尘世又天上的和谐充满空气；正如劳拉（Laura）整个人是大气性的，她的音乐也只以“空气与风”为框。彼特拉克（Petrarch）首次在西方诗歌中把“空气”、氛围、一种世俗光环织在人物周围（参 MA 第21页论彼特拉克［Petrarch］用 aria）：人从此被由她发出又环绕她的个人 ambiente（氛围）包围。这环境虽轻盈，却“充满”不可称量的实质；它给视、嗅、听等内在感官新享受。于是我们达到音乐的空气（塔索［Tasso］将称 musica aria），或空气的音乐——二者都是基督教心灵成就，塔索（Tasso）或许还添了复兴泛神论色彩，倾向神化个体存在及其任何时刻、方面。彼特拉克（Petrarch）第134首十四行诗也建于眼耳享受合一之上：劳拉（Laura）欲唱时垂目叹息，声音“清亮、柔和、天使般、神圣”，灵魂虽渴望死亡，却因这甜美而安息于幸福；一瞬之间充满这爱所含的矛盾——既增生命又致死。
 
-> “Così mi vivo, e così avvolge e spiega<br />Lo stame de la vita, che m’è data,<br />Questa sola fra noi del ciel sirena”
+> “我便如此生活，而赋予我的生命之线，也正是如此缠绕、舒展；她是我们之间唯一来自天界的塞壬”
 
 <!-- 引文段落结束 -->
 
-(我便如此生活，而赋予我的生命之线，也正是如此缠绕、舒展；她是我们之间唯一来自天界的塞壬)：柏拉图（Plato）渊源的海妖与纺织爱人命运的怪异姐妹融合，而“del ciel”及“angelica, divina voce”又增基督教色彩，暗示天使。在阐明劳拉（Laura）之死的六则寓言（第24首坎佐内）中，两则写音乐现象，一则较为基督教，另一则较为异教：
+——源自柏拉图思想的海妖（siren），与编织恋人命运的女巫姊妹（weird sister）融合在了一起；与此同时，“del ciel”（来自天国）又增添了一层基督教色彩，它与“angelica, divina voce”（天使般的、神圣的声音）共同使人联想到天使。在描绘劳拉（Laura）之死的六则寓言（第24首歌谣）中，有两则是以音乐现象为主题的：其中一则似乎更具基督教色彩，另一则则更具异教色彩：
 
 > In un boschetto novo i rami santi<br />Fiorian d’un lauro giovenette e schietto,<br />Ch’un delli arbor parea di paradiso,<br />E di sua ombra uscian sì dolci canti<br />Di vari augelli e tant’ altro diletto,<br />Che dal mondo m’avean tutto diviso.
 
