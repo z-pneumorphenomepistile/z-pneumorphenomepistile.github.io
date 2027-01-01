@@ -57,10 +57,10 @@ layout: default
     {% assign paths = "/topics/yinpi-lianlei/|/topics/morphologie/|/topics/metaphorologie/|/topics/epistemologie/|/topics/rhetorik/|/topics/literaturwissenschaft/|/topics/wissenspoetik/" | split: "|" %}
     {% for topic in topics %}
       {% assign path = paths[forloop.index0] %}
+      {% assign items = site.posts | where: "subject", topic %}
       {% if topic == "Morphologie" %}
-        {% assign items = site.posts | where_exp: "post", "post.subject == 'Morphologie' or post.subject == 'Morphologie-Wissenspoetik'" %}
-      {% else %}
-        {% assign items = site.posts | where: "subject", topic %}
+        {% assign legacy_items = site.posts | where: "subject", "Morphologie-Wissenspoetik" %}
+        {% assign items = items | concat: legacy_items | sort: "date" | reverse %}
       {% endif %}
       {% if page.topic == topic %}
         {% assign topic_records = items %}
