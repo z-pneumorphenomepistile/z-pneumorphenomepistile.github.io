@@ -3,7 +3,7 @@ layout: post
 title: "附录 《美学基本概念：历史辞典 第5卷 后现代—联觉》： “Stimmung”"
 date: "2027-01-01"
 author: "戴维·韦尔伯里（David Wellbery）"
-translator: "英译：丽贝卡·波尔（Rebecca Pohl），中文初译：GPT-6 Luna"
+translator: "英译：丽贝卡·波尔（Rebecca Pohl），中文初译：ChatGPT"
 source_title: "David Wellbery, “Stimmung,” translated by Rebecca Pohl, *New Formations* 93 (2017), pp. 6–45."
 source_url: "https://doi.org/10.3898/NEWF:93.02.2017"
 translation_note: "德文原作发表于2003年。本篇中文译文据丽贝卡·波尔的英文译本翻译，已逐段审校并完成整篇终审。本著作之版权属于原作者本人及相关单位。该机翻译稿仅作最泛泛的普及之用，不用于商业用途；勿要将该译稿内容径直用于正式的学术发表之上，勿要稗贩章句、窜易首尾、以眩有司。若原作者本人或相关单位有任何不便，即行删除。"
@@ -15,8 +15,6 @@ permalink: /books/book-01/chapter-05/
 [← 返回全书目录]({{ '/books/book-01/' | relative_url }})
 
 ## 〈情调〉（Stimmung）
-
-David Wellbery
 
 戴维·韦尔伯里（David Wellbery）
 
@@ -556,6 +554,9 @@ Historical semantics looks to the past and it cannot be expected to predict the 
 
 历史语义学回望过去，不能指望它预测未来。然而，尤其鉴于上文所勾勒的情调话语已经枯竭，我们不禁要问：是否应当期待重新投入情调概念的研究？我们必须对此持怀疑态度，因为只要稍微看看美学领域的现状，就会发现，几乎没有什么机会能让情调概念作为重要术语重新焕发生机。尽管差异显著，当前占主导地位的理论模式——语言性诠释学（伽达默尔[Gadamer]）、分析哲学（古德曼[Goodman]、丹托[Danto]）、解构（德里达[Derrida]、门克[Menke]）、批判理论（阿多诺[Adorno]）和系统理论（卢曼[Luhmann]）——都认为审美情调现象无关紧要。除了一个例外，甚至连明确而有根据的反对意见也十分罕见。<a id="b01-c05-ref-53-2" href="#b01-c05-note-53" style="font-weight:700;text-decoration:none;">【53】</a>这种缺乏关注，最可能是因为上述所有理论模式都以交往过程的规范性为导向，即便它们这么做只是为了展示审美如何否定这些规范。换言之，“语言学转向”已在美学领域站稳脚跟，导致审美感觉——包括各种情调——被排除在理论可能探究的对象之外。情调概念从哲学探究中消失的另一个原因，或许是它在日常语言中遭到庸俗化。个体的自我理解已不再包含一套细致词汇，用来描述情调。人们很少辨识情调中的细微差别；只有好情调与坏情调之间粗略的区分；而情调概念在集体语境中的用法也毫不精细。我们可以说，情调的语义在二十世纪下半叶变得僵化，这也促成了它在哲学上的无关紧要。最后还应再次指出，在这里讨论的所有案例中，情调概念之所以具有哲学意义，是因为它的音乐内涵提供了不可或缺的工具，帮助人们对其进行概念化。因此，我们或许可以推测，情调概念从美学词汇中消失，与音乐隐喻不再能自然而然地用来描绘灵魂状态有关。如果确实如此，那么正如施皮策（Spitzer）的研究所显示的，一种可以追溯到古代的语义传统如今已经消亡。与此同时，我们对这一术语概念史的勾勒表明，情调概念始终能够在美学概念与范式的各种转变中发展出新的意义侧面。或许正是它的适应能力，使这一概念能够熬过当前的无关紧要，并在未来的语义构形中发展出意想不到的意义潜能。
 
+---
+---
+
 This article is a translation of David Wellbery, ‘Stimmung’, in K. Barck et al (eds), Ästhetische Grundbegriffe: Historisches Wörterbuch, Vol. 5, Postmoderne Synästhesie, Metzler, Stuttgart; Weimar, 2003.
 
 本文译自David Wellbery（David Wellbery），〈情调〉（“Stimmung”），载于K. Barck等编《美学基本概念：历史辞典》（Ästhetische Grundbegriffe: Historisches Wörterbuch），第5卷《后现代—联觉》（Postmoderne Synästhesie），Metzler，斯图加特（Stuttgart）；魏玛（Weimar），2003。
@@ -571,6 +572,9 @@ David Wellbery（David Wellbery）任芝加哥大学（University of Chicago）�
 Rebecca Pohl teaches literature at the University of Manchester.
 
 Rebecca Pohl（Rebecca Pohl）在曼彻斯特大学（University of Manchester）教授文学。
+
+---
+---
 
 ## FURTHER READING
 
@@ -612,6 +616,7 @@ Welsh, Caroline, Hirnhöhlenpoetiken: Theorien zur Wahrnehmung in Wissenschaft, 
 
 韦尔施，卡罗琳（Welsh, Caroline），《脑腔诗学：1800年前后科学、美学与文学中的感知理论》（Hirnhöhlenpoetiken: Theorien zur Wahrnehmung in Wissenschaft, Ästhetik und Literatur um 1800），弗赖堡（Freiburg），2003。
 
+---
 ---
 
 ## 章末原注（原注1–53）
