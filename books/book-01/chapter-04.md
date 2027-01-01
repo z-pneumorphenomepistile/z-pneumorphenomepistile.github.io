@@ -14,22 +14,11 @@ permalink: /books/book-01/chapter-04/
 
 [← 返回全书目录]({{ '/books/book-01/' | relative_url }})
 
-CLASSICAL AND CHRISTIAN IDEAS OF WORLD HARMONY
+Classical and Christian Ideas of World Harmony——Prolegomena to an Interpretation of the Word “Stimmung” (Part II)<a id="b01-c04-ref-star-1" href="#b01-c04-note-star" style="font-weight:700;text-decoration:none;">*</a>
 
-〈世界和谐的古典与基督教观念〉（Classical and Christian Ideas of World Harmony）
+〈世界和谐的古典与基督教观念——“Stimmung”一词阐释导论〉（Classical and Christian Ideas of World Harmony）（第二部分）<a id="b01-c04-ref-star-2" href="#b01-c04-note-star" style="font-weight:700;text-decoration:none;">*</a>
 
-Prolegomena to an Interpretation of the Word “Stimmung”
-
-〈“Stimmung”一词阐释导论〉（Prolegomena to an Interpretation of the Word “Stimmung”）
-
-(Part II)<a id="b01-c04-ref-star-1" href="#b01-c04-note-star" style="font-weight:700;text-decoration:none;">*</a>
-
-（第二部分）<a id="b01-c04-ref-star-2" href="#b01-c04-note-star" style="font-weight:700;text-decoration:none;">*</a>
-
-By LEO SPITZER
-
-利奥·斯皮策（Leo Spitzer）著
-
+---
 ---
 
 In discussing the idea of musical World Harmony we have had occasion to mention the tetrachord and the fourth (interval) in their symbolic or allegoric impact. The number 4 is a constitutive element in Pythagorean cosmology since the speculations on the “well-tempered” state—of the soul, of the body, or of the universe itself—rest on the harmonious combination of four elements. So let us return again to Greek primitive thought patterns, and examine the second skein of ideas mentioned above as influential in the shaping of “Stimmung”; we may avail ourselves of the guidance of H. Gomperz:
