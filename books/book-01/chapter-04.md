@@ -1155,9 +1155,21 @@ Here the idea of a World Harmony of the Ficinian variety is combined with that o
 
 <!-- 引文段落结束 -->
 
-This moral maxim opens up a vast perspective of the possible “tunings” of the soul to the pitch of world harmony—and anticipates Stimmung. In the following passage (furnished me by Wolfgang Spitzer) from Donne’s Hymn to God, my God in my sickness, we see the faithful believer, in the throes of death, endeavoring to “tune” his soul, on this earth, before entering into the sanctum of God’s harmony in the Beyond:<br /><br />Since I am coming to that holy room<br />Where, with their choir of saints for evermore,<br />I shall be made thy music, as I come<br />I tune the instrument here at the door,<br />And what I must do then, think here before.<br /><br />A human soul vibrating to the tune of God must be a most delicate instrument, easily put “out of tune”.
+This moral maxim opens up a vast perspective of the possible “tunings” of the soul to the pitch of world harmony—and anticipates Stimmung. In the following passage (furnished me by Wolfgang Spitzer) from Donne’s Hymn to God, my God in my sickness, we see the faithful believer, in the throes of death, endeavoring to “tune” his soul, on this earth, before entering into the sanctum of God’s harmony in the Beyond:
 
-这一道德箴言打开了灵魂向世界和谐音高作种种可能“调音”的广阔视野，并预示了 Stimmung。下文由沃尔夫冈·斯皮策（Wolfgang Spitzer）提供，出自多恩（Donne）《病中致上帝、我的上帝颂》（Hymn to God, my God in my sickness）；我们看到虔信者在死亡挣扎中，努力在此世先“调好”灵魂，然后进入彼岸上帝和声的至圣所：<br /><br />既然我正来到那神圣的居室，<br />在那里，与众圣徒的合唱永无穷尽，<br />我将成为你的音乐；我来的时候，<br />就在门口调准乐器，<br />那时我当作的事，如今先在此思量。<br /><br />随上帝的音调而振动的人灵，必是一件极其精微的乐器，极易“走音”。
+这一道德箴言为灵魂可能如何“调谐”（tunings），使之与世界和谐（world harmony）的音高相契合，展现了一个广阔的前景，并且预示了情调（Stimmung）这一观念。在下面这段引文中（由沃尔夫冈·施皮策〔Wolfgang Spitzer〕提供），出自多恩（Donne）的《献给上帝的赞美诗：我的上帝，在我病中》（*Hymn to God, my God in my sickness*），我们看到，一位虔诚的信徒在濒临死亡之际，努力在尘世间“调谐”自己的灵魂，以便进入彼岸上帝和谐的圣所：
+
+> Since I am coming to that holy room<br />Where, with their choir of saints for evermore,<br />I shall be made thy music, as I come<br />I tune the instrument here at the door,<br />And what I must do then, think here before.
+
+<!-- 引文段落结束 -->
+
+> <br /><br />既然我正来到那神圣的居室，<br />在那里，与众圣徒的合唱永无穷尽，<br />我将成为你的音乐；我来的时候，<br />就在门口调准乐器，<br />那时我当作的事，如今先在此思量。<br /><br />
+
+<!-- 引文段落结束 -->
+
+A human soul vibrating to the tune of God must be a most delicate instrument, easily put “out of tune”.
+
+随上帝的音调而振动的人灵，必是一件极其精微的乐器，极易“走音”。
 
 The Catholic mystics will dwell on the care that man should take to prevent his soul from being too easily diverted, by minor disturbances, from “attunedness to God”: a warning against such distraction (the divertissement so vehemently excoriated by Pascal) may be found with the Spanish mystic, Antonio de Rojas (I quote from the French translation of 1663, mentioned by Bremond, Prière et Poésie, p. 19):
 
