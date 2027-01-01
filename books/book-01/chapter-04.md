@@ -1107,9 +1107,21 @@ ibid. 1347, the Protestant church music is “tuned to Him” with delight:
 <!-- 引文段落结束 -->
 
 
-In these examples we witness no longer the tuning of a musical (or, in the metaphor, poetic) instrument to the exigencies of a musical-poetic genre, but the tuning of man and nature to the mood of God the Archimusicus; with this use of the simile we are in the midst of Stimmung as a religious tuning of the soul—an idea which must have been dear to the fervent adherents of the new Protestantism. In the following passage from Milton, the poet, as he attunes his instrument, still obeys the laws of the poetic genre, but the genre itself is prescribed by God: The Passion (I) prescribes a particular tuning of the poet’s song and soul to the divine:<br /><br />Ere-while of Musick, and Ethereal mirth,<br />Wherewith the stage of Air and Earth did ring,<br />And joyous news of heav’nly Infant’s birth,<br />My Muse with angels did divide to sing<br />[this Milton had done in On the morning of Christ’s nativity, s. above]<br />. . .<br />For now to sorrow must I tune my song<br />And set my Harp to notes of saddest woe.<br /><br />Already in Bunyan’s The Shepherd Boy’s Song we find the figure of the instrument of the souls mystically attuned to God:
+In these examples we witness no longer the tuning of a musical (or, in the metaphor, poetic) instrument to the exigencies of a musical-poetic genre, but the tuning of man and nature to the mood of God the Archimusicus; with this use of the simile we are in the midst of Stimmung as a religious tuning of the soul—an idea which must have been dear to the fervent adherents of the new Protestantism. In the following passage from Milton, the poet, as he attunes his instrument, still obeys the laws of the poetic genre, but the genre itself is prescribed by God: The Passion (I) prescribes a particular tuning of the poet’s song and soul to the divine:
 
-在这些例证中，我们看见的不再是把音乐乐器（或隐喻中的诗歌乐器）调适于某种音乐—诗歌体裁的要求，而是把人与自然调适于大乐师上帝的心境；使用这一比喻时，我们已经置身于作为灵魂宗教性调谐的 Stimmung 之中——热忱信奉新教的人必定珍视这一观念。在下面弥尔顿（Milton）的段落中，诗人调准乐器时仍遵守诗歌体裁的法则，但体裁本身已由上帝规定：《受难》（The Passion）第一首为诗人的歌与灵魂规定了一种朝向神性的特定调律：<br /><br />不久前我还歌唱音乐与天上的欢欣，<br />空气与大地之台曾随之回响，<br />并歌唱天婴诞生的喜讯；<br />我的缪斯曾与天使分声而歌<br />［弥尔顿（Milton）已在《基督诞生的早晨》（On the morning of Christ’s nativity）中如此写过，见前文］<br />……<br />如今我必须把歌调向忧伤，<br />把竖琴调成最悲恸的哀音。<br /><br />班扬（Bunyan）《牧童歌》（The Shepherd Boy’s Song）已把灵魂写成奥秘地调向上帝的乐器：
+在这些例子中，我们所见到的已不再是将一种音乐乐器（或者在隐喻意义上，将诗歌乐器）调谐，以适应某种音乐—诗歌体裁的要求，而是将人和自然调谐，使之契合上帝这位至高音乐家（Archimusicus）的情调（mood）。通过对这一比喻的运用，我们已置身于作为灵魂之宗教性调谐（religious tuning of the soul）的情调（Stimmung）观念之中——这一观念必定深受新教虔诚信徒的珍视。在弥尔顿（Milton）下面这段文字中，诗人在调谐自己的乐器时，仍然遵循诗歌体裁的规则，但体裁本身却是由上帝规定的：《受难》（*The Passion*）第一节规定了诗人的歌声与灵魂应当如何以一种特定的方式调谐，使之契合神圣者：
+
+> Ere-while of Musick, and Ethereal mirth,<br />Wherewith the stage of Air and Earth did ring,<br />And joyous news of heav’nly Infant’s birth,<br />My Muse with angels did divide to sing<br />[this Milton had done in On the morning of Christ’s nativity, s. above]<br />. . .<br />For now to sorrow must I tune my song<br />And set my Harp to notes of saddest woe.
+
+<!-- 引文段落结束 -->
+
+> 从前，我的诗神曾与天使们共同歌唱音乐与天界的欢悦，那时，天空与大地的舞台回荡着这欢乐的歌声，也歌唱天国婴孩诞生的喜讯，我的诗神曾与天使们分担这歌唱的使命[弥尔顿已在《基督诞生之晨》（On the Morning of Christ’s Nativity）中完成了这一创作，参见上文]……如今，我必须将歌声调向悲伤，将我的竖琴调至最为哀恸的音调。
+
+<!-- 引文段落结束 -->
+
+Already in Bunyan’s The Shepherd Boy’s Song we find the figure of the instrument of the souls mystically attuned to God:
+
+早在班扬（Bunyan）的《牧童之歌》（*The Shepherd Boy’s Song*）中，我们便已发现这样一种意象：灵魂的乐器经过神秘的调谐，与上帝达到和谐共鸣：
 
 > “The first string that the musician usually touches is the bass, when he intends to put all in tune. God also plays on this string first, when he sets the soul in tune for himself.”
 
@@ -1119,9 +1131,17 @@ In these examples we witness no longer the tuning of a musical (or, in the metap
 
 <!-- 引文段落结束 -->
 
-It is with Donne (Sermons, II) that we can best observe the process by which the religious idea of the “tuning of the heart” in its Protestant version developed out of that of the world-lute:<br /><br />God made this whole world in such an uniformity, such a correspondency, such a concinnity of parts that it was an instrument perfectly in tune. We may say the trebles, the highest strings were disordered first [cf. above Shakespeare’s disorder’d strings: “the highest strings” = the ἀμέρη of Plato]; the best understandings [= intelligentiae], angels and men, put this instrument out of tune [= “Verstimmung”]. God rectified all again by putting in a new string, semen mulieris, the seed of the woman, the Messias. And only by sounding that string in your ears become we musicum carmen, true music, true harmony, true peace [= concordia] to you. [The world harmony, destroyed by original sin and the fall of the angels, was restored by Christ, the “new string”, to the “world-lute”.] (X): Heaven and earth are as a musical instrument; if you touch a string below, the motion goes to the top. Any good done to Christ’s poor members upon earth affects him in heaven.
+It is with Donne (Sermons, II) that we can best observe the process by which the religious idea of the “tuning of the heart” in its Protestant version developed out of that of the world-lute:
 
-通过多恩（Donne）《布道集》（Sermons）II，我们最能观察“心的调谐”这一宗教观念如何在新教版本中从“世界诗琴”的观念发展出来：<br /><br />上帝创造整个世界，使它如此齐一、如此相应、各部分如此协调，以致它是一件完美调准的乐器。我们可以说，最高的弦、童声部先失调了［参较上文莎士比亚（Shakespeare）失调的弦：“最高的弦”即柏拉图（Plato）的 ἀμέρη］；最好的理智［＝intelligentiae，诸智灵］，天使与人，把这件乐器弄走音［＝“Verstimmung”］。上帝放入一根新弦，semen mulieris，女人的后裔、弥赛亚，把一切重新校正。唯有这根弦在你们耳中鸣响，你们才成为 musicum carmen，成为真正的音乐、真正的和谐、真正的和平［＝concordia］。［被原罪与天使堕落所毁的世界和谐，由基督这根“新弦”在“世界诗琴”上恢复。］（第十篇）天地如同一件乐器；拨动下方一弦，运动便直达顶端。地上向基督贫穷肢体所行的任何善，都及于天上的他。
+我们可以在多恩（Donne）的《布道集》（*Sermons*，第二卷）中，最清楚地观察到这样一个发展过程：新教版本中“心灵的调谐”（tuning of the heart）这一宗教观念，是如何从世界鲁特琴（world-lute）的观念中发展而来的：
+
+> God made this whole world in such an uniformity, such a correspondency, such a concinnity of parts that it was an instrument perfectly in tune. We may say the trebles, the highest strings were disordered first [cf. above Shakespeare’s disorder’d strings: “the highest strings” = the ἀμέρη of Plato]; the best understandings [= intelligentiae], angels and men, put this instrument out of tune [= “Verstimmung”]. God rectified all again by putting in a new string, semen mulieris, the seed of the woman, the Messias. And only by sounding that string in your ears become we musicum carmen, true music, true harmony, true peace [= concordia] to you. [The world harmony, destroyed by original sin and the fall of the angels, was restored by Christ, the “new string”, to the “world-lute”.] (X): Heaven and earth are as a musical instrument; if you touch a string below, the motion goes to the top. Any good done to Christ’s poor members upon earth affects him in heaven.
+
+<!-- 引文段落结束 -->
+
+> 上帝创造整个世界，使它如此齐一、如此相应、各部分如此协调，以致它是一件完美调准的乐器。我们可以说，最高的弦、童声部先失调了［参较上文莎士比亚（Shakespeare）失调的弦：“最高的弦”即柏拉图（Plato）的 ἀμέρη］；最好的理智［＝intelligentiae，诸智灵］，天使与人，把这件乐器弄走音［＝“Verstimmung”］。上帝放入一根新弦，semen mulieris，女人的后裔、弥赛亚，把一切重新校正。唯有这根弦在你们耳中鸣响，你们才成为 musicum carmen，成为真正的音乐、真正的和谐、真正的和平［＝concordia］。［被原罪与天使堕落所毁的世界和谐，由基督这根“新弦”在“世界鲁特琴”上恢复。］（第十篇）天地如同一件乐器；拨动下方一弦，运动便直达顶端。地上向基督贫苦肢体（即信徒）所行的任何善，都及于天上的他。
+
+<!-- 引文段落结束 -->
 
 Here the idea of a World Harmony of the Ficinian variety is combined with that of the corpus mysticum (the tertium comparationis is the sensitive reaction of a Whole when its parts are touched)—a development of the idea of the completeness of the instrument of the well-tempered body. M. A. Rugoff, Donne’s Imagery (1939), p. 104, quotes the passage:
 
