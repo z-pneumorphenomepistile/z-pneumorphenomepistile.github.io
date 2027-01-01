@@ -14,8 +14,23 @@ permalink: /books/book-01/chapter-03/
 
 [← 返回全书目录]({{ '/books/book-01/' | relative_url }})
 
+CLASSICAL AND CHRISTIAN IDEAS OF WORLD HARMONY
 
+〈世界和谐的古典与基督教观念〉（Classical and Christian Ideas of World Harmony）
 
+Prolegomena to an Interpretation of the Word “Stimmung”
+
+〈“Stimmung”一词阐释导论〉（Prolegomena to an Interpretation of the Word “Stimmung”）
+
+Part I
+
+第一部分
+
+By LEO SPITZER
+
+利奥·斯皮策（Leo Spitzer）著
+
+---
 
 > Die Sonne tönt, nach alter Weise<br />In Brudersphären Wettgesang. . . (Goethe, Faust)
 
@@ -52,10 +67,6 @@ I must express my gratefulness to the editors of Traditio for their acceptance o
 In addition to the different scholars who contributed information to this article and whom I shall mention in due place, I want to thank my old friend Hans Sperber for handing over to me his cards on Stimmung, and Dr. Anna Granville Hatcher for the keen criticism which is for her a necessity and for the criticized a marvelous help—and for having sensed first that what originally was a note in my article on MA<a id="b01-c03-ref-1-1" href="#b01-c03-note-1" style="font-weight:700;text-decoration:none;">【1】</a> should rather become an article in its own right.
 
 除了多位为本文提供资料、并将在适当处提及的学者之外，我还要感谢老朋友汉斯·施佩尔贝（Hans Sperber）把手头关于 Stimmung 的卡片交给我，感谢安娜·格兰维尔·哈彻（Anna Granville Hatcher）博士提出犀利的批评——批评对她乃是一种必需，对被批评者却是奇妙的帮助；也感谢她最早察觉：原本只是我那篇论 MA<a id="b01-c03-ref-1-2" href="#b01-c03-note-1" style="font-weight:700;text-decoration:none;">【1】</a> 的文章中的一条注释，理应成为一篇独立的论文。
-
-
-
-
 
 ---
 
@@ -120,8 +131,6 @@ Plato, in the Timaeus, uses the exact schemes of Archytas to a purely speculativ
 柏拉图在《蒂迈欧篇》（_Timaeus_）中，将阿尔基塔斯（Archytas）的确切图式用于纯粹思辨的目的，并围绕这些数值思辨建立了一套新的宇宙生成论。世界灵魂（world-soul，一种宗教概念）、宇宙的秩序安排（regulation of the cosmos，一种物理学概念）、世界和谐（world harmony，一种音乐概念）以及人的灵魂（soul of man，一种心理学概念）如何融为一体，或许在《蒂迈欧篇》这一对话中得到了最好的展现（参见A. 里沃〔A. Rivaud〕为布代学会版所撰写的导言，第X页）。按照这一论述，既然灵魂通常是生命的原因，而生命则通过具有规律性、并依照某种目的加以组织的运动表现出来，那么，世界灵魂作为造物主（Demiurgos）最初、最古老的创造物，便是宇宙中有序运动的原则；因此，世界灵魂保障着天体的秩序——由此，我们便从神学推进到了天文学和物理学。这一世界灵魂与天球及其运动力量相等同，而其自身则是造物主所进行的一种混合的产物：他将一种不可分割、永恒稳定的本质（即太一〔the One〕；理念世界或永恒形式〔Eternal Forms〕），与一种可分割、可见且短暂的本质——一种元素的混合体——结合起来；随后，在第二次混合中，又加入了第一次混合本身的产物，即一种包含可分割与不可分割元素的混合体：这三种元素（在柏拉图那里，它们就是三种）按照A、B、C（= A/2 + B/2）²的比例混合在一起；在这一混合过程中，可分割者被造物主以“强制”的方式与不可分割者结合，从而形成一种和谐。由此形成的复合体被造物主分为七个部分，这些部分彼此之间的比例关系为1:2:4:8，或1:3:9:27——至此，我们已经从形而上学转向了数学。”<a id="b01-c03-ref-7-2" href="#b01-c03-note-7" style="font-weight:700;text-decoration:none;">【7】</a>造物主从这两组数列中构成了一个由七个数构成的序列：1、2、3、4、8、9、27；这就是古人描画成希腊字母兰姆达（Lambda）Λ形两支的“大四列十全”（great tetraktys）：
 
 <div style="text-align:center;white-space:pre-wrap;"><br />8    　27<br />4  　9<br />2 3<br />1</div>
-
-
 
 The intervals between these members have been filled by applying two μεσότητες, the arithmetic and the harmonic mean. In order to define the interval between two consecutive members, Plato now uses music: every member is a sound (φθόγγος) of the scale. The higher number does not correspond to the number of vibrations as in modern acoustics, but to the location in the lute: the highest string (ὑπάτη) gives the lowest tone. The problem of harmony consists, then, of “unifying” or “filling” the intervals of the scale by terms which have definite relationships with the original series. This operation is called ἁρμόττειν, harmonization, and the result is a συμφωνία. The choice of the numbers determining the intervals is effected, not by observation, but by a priori reasoning. This series so deduced, and comprehending all possible scales, is much longer than the one used in the musical scale—it must be so since it represents the World Soul which surpasses in harmony all the limited scales produced by imperfect human instruments. The ἁρμονία or διὰ πασῶν, the octave interval of five tones and two λείμματα (residues), representing two tetrachords, uses only the proportion 2:1, whereas the celestial harmony goes up to 27. These a priori constructed intervals are not, let us remember, tones susceptible of sensuous apperception, but absolute numerical consonances (cf. also Republic 531 C). Thus the element of numbers, guaranteeing beauty, order and measure to the cosmos, is the one important and lasting element of the world-soul—consequently, of the human soul: a beauty hidden to mortal man, though graspable by the mathematically trained philosopher and musicologist. Man must regulate his senses to the Nous underlying the revolutions of the celestial spheres and make straight the irregularity and disorder in the view of attaining harmony.
 
@@ -269,17 +278,17 @@ we have the same fusion of images as in the Hexaemeron: night and day are the ev
 
 The visible in Grace, the θέατρον in the literal sense of the word, and the all-accessible “catholic” in the mysteries of faith, are what the “Greek eye” of Ambrose, combined with an insistence on the practical and liturgical, were able to demonstrate; these truths can be shown to all people:
 
-恩典（Grace）中的可见之物、按词语本义理解的剧场（θέατρον），以及信仰奥秘中人人皆可参与的“大公性”（catholic），正是安布罗斯（Ambrose）的“希腊之眼”（Greek eye）所能够展示的内容，而这种展示又与他对实践和礼仪的坚持相结合；这些真理能够向所有人显明：
-
 > “Veni, redemptor gentium, Ostende partum virginis, Miretur omne saeculum: Talis decet partus deum”.
 
 <!-- 引文段落结束 -->
 
+Note the expressions of totality<a id="b01-c03-ref-13-1" href="#b01-c03-note-13" style="font-weight:700;text-decoration:none;">【13】</a> reaching to the outmost boundaries of the world, in the hymn attributed to Ambrose, A solis ortus cardine (Migne, 17, 1210):
+
+恩典（Grace）中的可见之物、按词语本义理解的剧场（θέατρον），以及信仰奥秘中人人皆可参与的“大公性”（catholic），正是安布罗斯（Ambrose）的“希腊之眼”（Greek eye）所能够展示的内容，而这种展示又与他对实践和礼仪的坚持相结合；这些真理能够向所有人显明：
+
 > “来吧，万民的救赎主（Veni, redemptor gentium），显明童贞女所生的圣子（Ostende partum virginis），愿整个世代都为之惊叹（Miretur omne saeculum）：这样的诞生实乃与上帝相称（Talis decet partus deum）。”
 
 <!-- 引文段落结束 -->
-
-Note the expressions of totality<a id="b01-c03-ref-13-1" href="#b01-c03-note-13" style="font-weight:700;text-decoration:none;">【13】</a> reaching to the outmost boundaries of the world, in the hymn attributed to Ambrose, A solis ortus cardine (Migne, 17, 1210):
 
 请注意，在归于安布罗斯名下的圣歌《从太阳升起之处》（_A solis ortus cardine_）（Migne，第17卷，第1210页）中，那些表达总体性<a id="b01-c03-ref-13-2" href="#b01-c03-note-13" style="font-weight:700;text-decoration:none;">【13】</a>、并延伸至世界最遥远边界的措辞：
 
@@ -307,11 +316,45 @@ In this connection we may note a passage which Diels, Elementum, p. 59 claims to
 
 <!-- 引文段落结束 -->
 
-Evidently we change here from Polyhymnia to Terpsichore: the harmony between the four elements is revealed by qualities which every two of them have in common (e.g. fire with earth etc.), and in this passage dancing is introduced. The Greek source is, in fact, Saint Basil (4th cent.) who, in his homilies on the Hexaemeron (Migne, Patr. Gr. 29, c. 89), states of the elements which dance together (συστοιχούντων) that their name στοιχεῖα is well chosen (στοιχεῖα is the Greek word for “elements” and “letters”; κατὰ στοιχεῖον, “in order, in step”; the poet Alcman speaks of girls dancing in order as ὁμοστοίχους). But, when faced with remnants of Greek thought, we should rather think of the words engendered by a sensuous picture than the reverse: as the Greeks heard the ἁρμονία in the universe, they saw the χορεία of elements. The Christians will replace the dances of the spheres by the dances of angels; and thus it was logical, especially in the case of the Greek Fathers, that ritual dances were introduced into the Church: the apocryphal Acta Johannis<a id="b01-c03-ref-17-1" href="#b01-c03-note-17" style="font-weight:700;text-decoration:none;">【17】</a> represent Christ, after the Last Supper, inviting the apostles to form a circle around him, joining hands; then he sings to them a hymn with lines such as “Grace leads the chorus ... I will play the flute [the pagan instrument!]<a id="b01-c03-ref-18-1" href="#b01-c03-note-18" style="font-weight:700;text-decoration:none;">【18】</a>, dance ye all!” <a id="b01-c03-ref-19-1" href="#b01-c03-note-19" style="font-weight:700;text-decoration:none;">【19】</a> Saint Basil writes: “Quid itaque beatius esse poterit quam in terra tripudium angelorum imitari”; 
-Clement of Alexandria: “Idcirco et caput et manus in coelum extendimus et pedes excitamus in ultima acclamatione orationis”; and Saint Paulinus, likewise:  “Ferte Deo, pueri, laudem; pia solvite vota,<br />et pariter castis date festa choreis” (though Saint Augustine castigated the liturgic dances of the neophytes for their pagan implications). Thus the dance, in the oldest Church, was a means of proclaiming, by imitation, the harmony of the world: had not David sung and danced in praise of God?
+Evidently we change here from Polyhymnia to Terpsichore: the harmony between the four elements is revealed by qualities which every two of them have in common (e.g. fire with earth etc.), and in this passage dancing is introduced. The Greek source is, in fact, Saint Basil (4th cent.) who, in his homilies on the Hexaemeron (Migne, Patr. Gr. 29, c. 89), states of the elements which dance together (συστοιχούντων) that their name στοιχεῖα is well chosen (στοιχεῖα is the Greek word for “elements” and “letters”; κατὰ στοιχεῖον, “in order, in step”; the poet Alcman speaks of girls dancing in order as ὁμοστοίχους). But, when faced with remnants of Greek thought, we should rather think of the words engendered by a sensuous picture than the reverse: as the Greeks heard the ἁρμονία in the universe, they saw the χορεία of elements. The Christians will replace the dances of the spheres by the dances of angels; and thus it was logical, especially in the case of the Greek Fathers, that ritual dances were introduced into the Church: the apocryphal Acta Johannis<a id="b01-c03-ref-17-1" href="#b01-c03-note-17" style="font-weight:700;text-decoration:none;">【17】</a> represent Christ, after the Last Supper, inviting the apostles to form a circle around him, joining hands; then he sings to them a hymn with lines such as
 
+> “Grace leads the chorus ... I will play the flute [the pagan instrument!]<a id="b01-c03-ref-18-1" href="#b01-c03-note-18" style="font-weight:700;text-decoration:none;">【18】</a>, dance ye all!”
 
-这里显然已从波吕许谟尼亚（Polyhymnia）转向忒耳普西科瑞（Terpsichore）：四元素之间的和谐，由任意两者共有的性质显现出来（如火与土等等），而这段文字引入了舞蹈。其希腊来源实为圣巴西尔（Saint Basil，四世纪）；他在《六日创世记讲道集》（Hexaemeron；Migne, Patr. Gr. 29, c. 89）中谈到一同起舞的元素（συστοιχούντων），称其名称 στοιχεῖα 取得恰当——《στοιχεῖα》在希腊语中兼指“元素”与“字母”，κατὰ στοιχεῖον 意为“依次、按步伐”；诗人阿尔克曼（Aleman）曾把依序起舞的少女称为［希腊原字形待校］。不过，面对希腊思想的遗存，我们更应设想：是先有感官图景，才生出词语，而非相反；希腊人既在宇宙中听见 ἁρμονία（和谐），便看见元素的 χορεία（舞蹈）。基督徒随后以天使之舞取代天球之舞；因此，尤其在希腊教父那里，把礼仪舞蹈引入教会乃是合乎逻辑的：伪经《约翰行传》（Acta Johannis）<a id="b01-c03-ref-17-2" href="#b01-c03-note-17" style="font-weight:700;text-decoration:none;">【17】</a>写基督在最后的晚餐之后，请使徒们手牵手围成一圈，接着向他们唱道： “恩典引领歌舞队……我要吹奏笛子［异教的乐器！］<a id="b01-c03-ref-18-2" href="#b01-c03-note-18" style="font-weight:700;text-decoration:none;">【18】</a>，你们众人且跳舞！”<a id="b01-c03-ref-19-2" href="#b01-c03-note-19" style="font-weight:700;text-decoration:none;">【19】</a>圣巴西尔（Saint Basil）写道：“还有什么比在尘世模仿天使的欢舞更有福呢？”亚历山大里亚的克莱门特（Clement of Alexandria）说：“因此我们向上天举起头和手，在祈祷最后的欢呼中奋起双足。”圣保利努斯（Saint Paulinus）同样说： “孩子们，向上帝献上赞美；虔敬地还愿，/并一同以纯洁的歌舞庆祝节日。”尽管圣奥古斯丁（Saint Augustine）曾因新受洗者的礼仪舞蹈带有异教意味而加以斥责。由此可见，最古老的教会中，舞蹈是凭模仿宣告世界和谐的一种方式：大卫不也曾为赞美上帝而歌唱起舞吗？
+<!-- 引文段落结束 -->
+
+<a id="b01-c03-ref-19-1" href="#b01-c03-note-19" style="font-weight:700;text-decoration:none;">【19】</a> Saint Basil writes:
+
+> “Quid itaque beatius esse poterit quam in terra tripudium angelorum imitari”;
+
+<!-- 引文段落结束 -->
+
+Clement of Alexandria:
+
+> “Idcirco et caput et manus in coelum extendimus et pedes excitamus in ultima acclamatione orationis”;
+
+<!-- 引文段落结束 -->
+
+and Saint Paulinus, likewise:
+
+> “Ferte Deo, pueri, laudem; pia solvite vota,<br />et pariter castis date festa choreis”
+
+<!-- 引文段落结束 -->
+
+(though Saint Augustine castigated the liturgic dances of the neophytes for their pagan implications). Thus the dance, in the oldest Church, was a means of proclaiming, by imitation, the harmony of the world: had not David sung and danced in praise of God?
+
+这里显然已从波吕许谟尼亚（Polyhymnia）转向忒耳普西科瑞（Terpsichore）：四元素之间的和谐，由任意两者共有的性质显现出来（如火与土等等），而这段文字引入了舞蹈。其希腊来源实为圣巴西尔（Saint Basil，四世纪）；他在《六日创世记讲道集》（Hexaemeron；Migne, Patr. Gr. 29, c. 89）中谈到一同起舞的元素（συστοιχούντων），称其名称 στοιχεῖα 取得恰当——《στοιχεῖα》在希腊语中兼指“元素”与“字母”，κατὰ στοιχεῖον 意为“依次、按步伐”；诗人阿尔克曼（Aleman）曾把依序起舞的少女称为［希腊原字形待校］。不过，面对希腊思想的遗存，我们更应设想：是先有感官图景，才生出词语，而非相反；希腊人既在宇宙中听见 ἁρμονία（和谐），便看见元素的 χορεία（舞蹈）。基督徒随后以天使之舞取代天球之舞；因此，尤其在希腊教父那里，把礼仪舞蹈引入教会乃是合乎逻辑的：伪经《约翰行传》（Acta Johannis）<a id="b01-c03-ref-17-2" href="#b01-c03-note-17" style="font-weight:700;text-decoration:none;">【17】</a>写基督在最后的晚餐之后，请使徒们手牵手围成一圈，接着向他们唱道：
+
+> “恩典引领歌舞队……我要吹奏笛子［异教的乐器！］<a id="b01-c03-ref-18-2" href="#b01-c03-note-18" style="font-weight:700;text-decoration:none;">【18】</a>，你们众人且跳舞！”
+
+<!-- 引文段落结束 -->
+
+<a id="b01-c03-ref-19-2" href="#b01-c03-note-19" style="font-weight:700;text-decoration:none;">【19】</a>圣巴西尔（Saint Basil）写道：“还有什么比在尘世模仿天使的欢舞更有福呢？”亚历山大里亚的克莱门特（Clement of Alexandria）说：“因此我们向上天举起头和手，在祈祷最后的欢呼中奋起双足。”圣保利努斯（Saint Paulinus）同样说：
+
+> “孩子们，向上帝献上赞美；虔敬地还愿，<br />并一同以纯洁的歌舞庆祝节日。”
+
+<!-- 引文段落结束 -->
+
+尽管圣奥古斯丁（Saint Augustine）曾因新受洗者的礼仪舞蹈带有异教意味而加以斥责。由此可见，最古老的教会中，舞蹈是凭模仿宣告世界和谐的一种方式：大卫不也曾为赞美上帝而歌唱起舞吗？
 
 The feeling of World Harmony is conceived quite differently with Saint Augustine: whereas it is the practise of Ambrose to show the ordered richness and plenitude of the world, and his choirs are the polyphonic responses of a spatially immense universe filled with Grace, with Augustine the emphasis is on the monodie, on the one pervading order of the richness as it reveals itself in the linear succession of time. Borrowing the laws of numbers (numeri)<a id="b01-c03-ref-20-1" href="#b01-c03-note-20" style="font-weight:700;text-decoration:none;">【20】</a> from the Pythagoreans, he, experienced as he was in the succession of civilizations which he himself had seen rise and fall, thought in terms of a creation created in a certain time and developing in time: his creation has a beginning, a middle and an end, it moves on the line of history. Who thinks of time thinks of memory, as we see it again in Bergson; over a millennium before Bergson had given his explanation of the durée intérieure<a id="b01-c03-ref-21-1" href="#b01-c03-note-21" style="font-weight:700;text-decoration:none;">【21】</a> which can be grasped as a whole only by the simile of a poem, Augustine showed the part played by memory in the rhythm or musical apperception of the unit of a poetic line: his example is the characteristic Ambrosian line Deus creator omnium with its indication of space and world-wideness; sensitive as he is to succession in time, he shows how the understanding of the line is conditioned by memory (since the syllables in the moment are still retained by memory after they have ceased to sound). The laws of numbers are important to Augustine because only by their objective, mathematical certainty can we demonstrate the certainty of God—and by applying the numbers to a stretch of time he succeeds in making man conscious of himself as a being living in time. Man can find only in himself the numeri testifying to the existence of God. Music (and metrical poetry)<a id="b01-c03-ref-22-1" href="#b01-c03-note-22" style="font-weight:700;text-decoration:none;">【22】</a> is based on numbers and develops in time: how could music not bear witness of God?<a id="b01-c03-ref-23-1" href="#b01-c03-note-23" style="font-weight:700;text-decoration:none;">【23】</a>In one of his letters (Migne, 33, 527) Augustine speaks of World Harmony, of the universi saeculi pulchritudo, the magnum carmen creatoris et moderatoris, as conceived in terms of time: it is a hymn scanned by God, since God allots the convenient things to the convenient time: no wonder that he expresses the continuous “moderations” or interventions of God by a series of verbs, the “Zeitwörter” par excellence:
 
@@ -401,19 +444,15 @@ If, indeed, we think now of our problem of historical semantics: “World Harmon
 
 确实，现在若从历史语义学的问题“世界和谐＞Stimmung”来思考，便会发现：安布罗斯（Ambrose）相对更多贡献于世界和谐概念，奥古斯丁（Augustine）更多贡献于 Stimmung 概念——但没有前者，后者不可想象。标题所提示的二元性，实际上反映一种历史与文化的递嬗：古代的丰富世界必须先呈现在人的灵魂面前，灵魂才能走向统一；这是丰富的统一，而非贫乏的统一。空间性的 cum- 必须先被看见，完成性的 cum- 才可能被构想。另一方面，Stimmung 侧重内在世界性，从奥古斯丁（Augustine）处所得最多；直至路德（Luther）时代仍存在的世界和谐泛音，在近代德语中逐渐消逝。十八世纪德语 Stimmung 在词汇学上定型，同时也是“美丽灵魂”（schöne Seele）的虔敬主义时代；这种虔敬主义最终上溯至奥古斯丁主义，并非偶然。安布罗斯式的世界和谐今天也未死亡：十九世纪的人若离开自己 Stimmung 的净室，也许会在山顶、海滨，或沐浴于瓦格纳（Wagner）的音乐波涛时看见一种 Stimmung；只是他周遭的直接生活、他的环境已变得非诗性，仅是 ambiente、milieu、Umwelt，虽有空间性，却狭窄，且不再渗透上帝的理念。这正是我在平行研究 MA 中考察的情境。
 
-
-
-
-
 ---
 
 The Augustinian trend was continued into the Middle Ages by one of the “founders” of this age (as Rand calls them), Boethius. In regard to the problem discussed by the ancient Greeks—whether differences of sound are due to the physiological perception of the ear, of the senses (Aristoxenos), or to the ratio and proportio, i.e. to mathematical data (Pythagoras)—Boethius, like Augustine, sides more with the latter school of thought: “Consonantiam vero licet aurium quoque sensus diiudicet, tamen ratio pependit”; “consonantia dissimilium inter se vocum in unum redacta *concordia*” <a id="b01-c03-ref-26-1" href="#b01-c03-note-26" style="font-weight:700;text-decoration:none;">【26】</a>(and he coined the word unisonus after the pattern of unanimis etc.); “acuti soni gravisque mixtura suaviter uniformiterque auris accidens” (this is the temperatura of Aristoxenos who speaks of a mixture of two half-tones in any tone). The four strings of the tetrachord reflect the “music of the world”, i.e. world harmony as portrayed in Plato’s Timaeus: “ad imitationem [= plagas] musicae mundanae quae ex quattuor elementis constat”; Boethius emphasizes Plato’s saying “mundi animam musica convenientia fuisse coniunctam”: the world-soul is a musical, harmonious soul, and to this our human soul is tuned: “musicam naturaliter nobis coniunctam”; the musica humana sings the accord of body and soul and, with the application of the concept of καλοκαγαθία, we come easily to the influence of music on human morals (“non solum speculationi, verum etiam moralitati coniuncta”). The purely speculative character of this musicology is revealed by the fact that vocal art is missing from the consideration of human music. <a id="b01-c03-ref-27-1" href="#b01-c03-note-27" style="font-weight:700;text-decoration:none;">【27】</a>The musica instrumentalis tends to stress the mechanical and acoustic aspects of music; the study of these different aspects is not the reservation of the musical artist but the concern of any man that reflects about music—of the philosopher: hence the high place assigned to music in the medieval educational system of the quadrivium. The patterning of human and instrumental music upon the musica mundana and the musica elementalis, that is, upon the music of the world, had as a consequence the development of earthly music—to speak in Miltonian terms:
 
-奥古斯丁（Augustine）的路线由中世纪的一位“奠基者”（兰德尔 Rand 等人如此称呼）波爱修斯（Boethius）继承下来。古代希腊人讨论声音的差异究竟源于耳朵、感官的生理知觉（阿里斯多克塞诺斯 Aristoxenos），还是源于比例与相称关系，亦即数学根据（毕达哥拉斯 Pythagoras）；在这场争论中，波爱修斯（Boethius）同奥古斯丁（Augustine）一样，更倾向于后一学派：“协和虽亦由耳之感官判别，然其根据却在理性”；“协和乃彼此相异之诸声化归为一的和谐”<a id="b01-c03-ref-26-2" href="#b01-c03-note-26" style="font-weight:700;text-decoration:none;">【26】</a>（并且他仿照 unanimis 等构词创造了 unisonus［同音］一词）；“高音与低音的混合，柔和而均匀地进入耳中”（这就是阿里斯多克塞诺斯 Aristoxenos 所说的 temperatura，他谈到每一音中两个半音的结合）。四弦组的四根弦映照“世界的音乐”，即柏拉图（Plato）《蒂迈欧篇》（Timaeus）所描绘的世界和谐：“模仿由四元素构成的世俗音乐”；波爱修斯（Boethius）强调柏拉图（Plato）的话：“世界的灵魂是由音乐的和谐联结而成的。”世界灵魂是音乐的、和谐的灵魂，我们人的灵魂则与此调谐：“音乐天然与我们联结”；musica humana［人的音乐］歌唱身体与灵魂的协和，而一旦应用美善合一（καλοκαγαθία； kalokagathia）这一概念，我们便自然走向音乐对人类道德的影响：“不仅与思辨相联，而且与道德相联。”这种音乐学纯思辨的性质，表现在它考察人的音乐时完全不见声乐艺术。<a id="b01-c03-ref-27-2" href="#b01-c03-note-27" style="font-weight:700;text-decoration:none;">【27】</a>musica instrumentalis［器乐］倾向强调音乐的机械与声学面向；对这些不同面向的研究并非音乐艺术家的专属，而是一切思考音乐者的关切——是哲学家的关切：因此音乐在中世纪四艺（quadrivium）教育体系中占有崇高地位。人的音乐与器乐以 musica mundana［宇宙音乐］和 musica elementalis［元素音乐］，也就是以世界的音乐为范型，其结果是尘世音乐的发展——用弥尔顿（Milton）的话说：
-
 > “with heav’nly touch of instrumental sounds In full harmonic number join’d”.
 
 <!-- 引文段落结束 -->
+
+奥古斯丁（Augustine）的路线由中世纪的一位“奠基者”（兰德尔 Rand 等人如此称呼）波爱修斯（Boethius）继承下来。古代希腊人讨论声音的差异究竟源于耳朵、感官的生理知觉（阿里斯多克塞诺斯 Aristoxenos），还是源于比例与相称关系，亦即数学根据（毕达哥拉斯 Pythagoras）；在这场争论中，波爱修斯（Boethius）同奥古斯丁（Augustine）一样，更倾向于后一学派：“协和虽亦由耳之感官判别，然其根据却在理性”；“协和乃彼此相异之诸声化归为一的和谐”<a id="b01-c03-ref-26-2" href="#b01-c03-note-26" style="font-weight:700;text-decoration:none;">【26】</a>（并且他仿照 unanimis 等构词创造了 unisonus［同音］一词）；“高音与低音的混合，柔和而均匀地进入耳中”（这就是阿里斯多克塞诺斯 Aristoxenos 所说的 temperatura，他谈到每一音中两个半音的结合）。四弦组的四根弦映照“世界的音乐”，即柏拉图（Plato）《蒂迈欧篇》（Timaeus）所描绘的世界和谐：“模仿由四元素构成的世俗音乐”；波爱修斯（Boethius）强调柏拉图（Plato）的话：“世界的灵魂是由音乐的和谐联结而成的。”世界灵魂是音乐的、和谐的灵魂，我们人的灵魂则与此调谐：“音乐天然与我们联结”；musica humana［人的音乐］歌唱身体与灵魂的协和，而一旦应用美善合一（καλοκαγαθία； kalokagathia）这一概念，我们便自然走向音乐对人类道德的影响：“不仅与思辨相联，而且与道德相联。”这种音乐学纯思辨的性质，表现在它考察人的音乐时完全不见声乐艺术。<a id="b01-c03-ref-27-2" href="#b01-c03-note-27" style="font-weight:700;text-decoration:none;">【27】</a>musica instrumentalis［器乐］倾向强调音乐的机械与声学面向；对这些不同面向的研究并非音乐艺术家的专属，而是一切思考音乐者的关切——是哲学家的关切：因此音乐在中世纪四艺（quadrivium）教育体系中占有崇高地位。人的音乐与器乐以 musica mundana［宇宙音乐］和 musica elementalis［元素音乐］，也就是以世界的音乐为范型，其结果是尘世音乐的发展——用弥尔顿（Milton）的话说：
 
 > “以天上的手指触动器乐之声，融入完满和谐的数中。”
 
@@ -439,21 +478,57 @@ One aspect of the musica mundana of the world lute, as handed down by the Pythag
 
 毕达哥拉斯学派（Pythagoreans）传至中世纪的世界鲁特琴之宇宙音乐（musica mundana），其一个方面是关于“世界乐器”完整性的观念：其中任何一根琴弦的缺失，都会损害整体的和谐。在这里，我们可以辨认出中世纪关于有限而统一的总体（summa）的观念；因此，音乐音阶，或者说一件乐器全部琴弦的总体，被视为灵魂总体性的代表，也就不足为奇了（灵魂在此既可以指世界灵魂，也可以指人的灵魂），而灵魂正是通过这种方式在其中得到映照：借助八度音程，以及另外两个主要音程——五度音程和四度音程——总体性便能够以形象化的方式得到表现。<a id="b01-c03-ref-28-2" href="#b01-c03-note-28" style="font-weight:700;text-decoration:none;">【28】</a>中世纪保留了由维特鲁威（Vitruvius）传承下来的八度音程的希腊名称：“自然所能调和的协和音程，在希腊语中称为 συμφωνίαι，共有六种，即四度音程（Diatesseron）、五度音程（Diapente）、八度音程（Diapason）、八度加四度音程（Diapason cum Diatesseron）、八度加五度音程（Diapason cum Diapente）以及双八度音程（Disdiapason）”（马尔提阿努斯·卡佩拉〔Martianus Capella〕也有类似论述，参见杜康日词典〔DuCange〕和《拉丁语词汇总汇》（ThLL）；diapason = ἡ διὰ πασῶν [συμφωνία]，diatesseron = ἡ διὰ τεσσέρων，等等）。希腊人依据其和谐化的思想，也将 diapente 和 diatesseron 分别用于医学领域，指由五种或四种元素构成的混合物；此外，diatesseron 还是建筑学中一种柱式的名称。现代音乐学家会注意到，这份音程清单中缺少了三度音程；E. 弗兰克（E. Frank）在前引著作第18页指出，这一缺失可以追溯到柏拉图的数论思辨。尽管亚里士多德及其学生阿里斯托克塞诺斯（Aristoxenos）曾对这种思辨提出批评，但它最终还是取得了胜利，并被接受为“规范性”（canonic）体系。柏拉图无法接受阿尔基塔斯（Archytas）所发现的6:5这一比例，因为5是一个“不和谐的”数字；正是由于柏拉图这一形而上学上的任性，中世纪音阶——按照波爱修斯（Boethius）的规定——才缺少了三度音程，并将其解释为不协和音。直到约1200年，这一音程才被重新发现——发现者是威尔士音乐学家，他们很可能得到了阿尔基塔斯残篇所提供的证据的帮助；这次重新发现堪称一场“文艺复兴”，其重要性不亚于开普勒重新发现源自希腊的日心体系；这也是自然战胜思辨的一次胜利：由此，三和弦才成为可能。此后，在15至16世纪又出现了进一步的发展（1482年，西班牙人巴托洛梅乌斯·拉米斯〔Bartolomaeus Ramis〕；1518年，弗兰基努斯·加富里乌斯〔Franchinus Gafurius〕，《论乐器音乐的和谐》（_De Harmonica Musicorum Instrumentorum_）；1529年，卢多维科·福利亚尼〔Ludovico Fogliani〕，《理论音乐》（_Musica Theoretica_））；三和弦开始受到捍卫，以对抗毕达哥拉斯学派的权威——以这一和弦为基础的现代音乐由此兴起。
 
-In the meantime medieval music was content with the three Platonic intervals, and medieval descriptions of religious music will insist upon them as guaranteeing an image of completeness: the “complete” music of the religious service is in unison with the completeness of God and his creation. In the Cambridge Songs (10th century) we find a poem De Pythagora (no. 12, ed. Strecker) in which the discovery of music is attributed to a Greek who, listening to the busy hammers in a blacksmith’s shop, discerned, per acumen mentis, that hammers of different weight give forth different sounds (evidently Archytas’ discovery is here attributed to Pythagoras): “Ad hanc [artem] simphonias [intervals] tres<br />subplendam istas fecit:<br />diatesseron, diapente, diapason, infra quaternarium<br />que pleniter armoniam sonant;<br />. . . et siderum motus<br />iussit continere, ma ten tetradam [cf. Mart. Cap. on μὰ τὴν τετράδα, perfectae rationis numerum], et nomine suo vocavit” (cf. also no. 45); in the same collection, no. 21 consists of the one single prose sentence: “Diapente et diatesseron simphonia et intenta et remissa pariter consonantia diapason modulatione consona reddunt.” In Deguileville’s French poem Trois pèlerinages (13th cent., v. Godefroy) we read: “Souvent estoit repris sanctus<br />Dévotement et sus et jus<br />Musique de rien oubliée<br />N’y avoit son [= the becoming, the necessary] diapanté,<br />Non, n’y aussi son diapason<br />Ne le doux diaptesseron”; and in Pierre’s Roman de lumere the completeness of God is openly revealed by the musical accord He has engineered in the world: “Que Deus acorde en diapason<br />E deus en diatessaron<br />E deus aussi en diapenté<br />Od semitons e toeus complenté”:the idea of God’s presence in the completeness of the world is hammered into the reader’s brain as well by the anaphoric repetition of His name as by the enumeration of the chords [I fail to understand the last two words of this quotation].
+In the meantime medieval music was content with the three Platonic intervals, and medieval descriptions of religious music will insist upon them as guaranteeing an image of completeness: the “complete” music of the religious service is in unison with the completeness of God and his creation. In the Cambridge Songs (10th century) we find a poem De Pythagora (no. 12, ed. Strecker) in which the discovery of music is attributed to a Greek who, listening to the busy hammers in a blacksmith’s shop, discerned, per acumen mentis, that hammers of different weight give forth different sounds (evidently Archytas’ discovery is here attributed to Pythagoras):
 
- 
+> “Ad hanc [artem] simphonias [intervals] tres<br />subplendam istas fecit:<br />diatesseron, diapente, diapason, infra quaternarium<br />que pleniter armoniam sonant;<br />. . . et siderum motus<br />iussit continere, ma ten tetradam [cf. Mart. Cap. on μὰ τὴν τετράδα, perfectae rationis numerum], et nomine suo vocavit”
 
+<!-- 引文段落结束 -->
 
+(cf. also no. 45); in the same collection, no. 21 consists of the one single prose sentence:
 
+> “Diapente et diatesseron simphonia et intenta et remissa pariter consonantia diapason modulatione consona reddunt.”
 
+<!-- 引文段落结束 -->
 
+In Deguileville’s French poem Trois pèlerinages (13th cent., v. Godefroy) we read:
 
+> “Souvent estoit repris sanctus<br />Dévotement et sus et jus<br />Musique de rien oubliée<br />N’y avoit son [= the becoming, the necessary] diapanté,<br />Non, n’y aussi son diapason<br />Ne le doux diaptesseron”;
 
+<!-- 引文段落结束 -->
 
+and in Pierre’s Roman de lumere the completeness of God is openly revealed by the musical accord He has engineered in the world:
 
+> “Que Deus acorde en diapason<br />E deus en diatessaron<br />E deus aussi en diapenté<br />Od semitons e toeus complenté”:
 
+<!-- 引文段落结束 -->
 
-与此同时，中世纪音乐满足于柏拉图所确立的三个音程；中世纪有关宗教音乐的论述则坚持认为，这三个音程能够确保一种完整性的形象：宗教仪式中的“完整”音乐，与上帝及其创造物的完整性保持着和谐一致。在《剑桥歌集》（_Cambridge Songs_，10世纪）中，我们可以看到一首题为《毕达哥拉斯》（_De Pythagora_）的诗（第12首，斯特雷克尔〔Strecker〕编），其中将音乐的发现归功于一位希腊人：他听着铁匠铺里此起彼伏的锤击声，凭借心智的敏锐（_per acumen mentis_），察觉到重量不同的锤子会发出不同的声音（显然，这里将阿尔基塔斯〔Archytas〕的发现归到了毕达哥拉斯〔Pythagoras〕名下）：“为了完善这门技艺，他创制了这三种协和音程：四度音程（diatesseron）、五度音程（diapente）、八度音程（diapason）；它们处于四元数之内，能够充分奏响和谐；……他还命令星辰的运行遵循四元数，并以自己的名字称之”（参见马尔提阿努斯·卡佩拉〔Martianus Capella〕关于 μὰ τὴν τετράδα（“以四元数起誓”，即完满理性之数）的论述；另参见第45首）；同一歌集中，第21首仅由一个散文句子构成：“五度音程与四度音程这两种协和音程，无论是上行还是下行，都通过八度音程的调式，使声音获得和谐。”在德吉勒维尔（Deguileville）13世纪的法语诗歌《三重朝圣》（_Trois pèlerinages_，参见戈德弗鲁瓦〔Godefroy〕）中，我们读到：“圣哉之歌（sanctus）常常被反复吟唱，虔诚地高声唱起，又低声唱下；音乐丝毫不曾被遗忘；其中既不缺少它的五度音程（diapanté）〔即适宜的、必需的音程〕，也不缺少它的八度音程（diapason），更不缺少那甜美的四度音程（diaptesseron）。”而在皮埃尔（Pierre）的《光之传奇》（_Roman de lumere_）中，上帝的完整性则通过祂在世界中精心安排的音乐和谐公开显现出来： “上帝以八度音程实现和谐，又以四度音程实现和谐，上帝也以五度音程实现和谐，并以半音与全音使其臻于完满。”：上帝存在于世界完整性之中的观念，不仅通过上帝之名的首语重复（anaphora），也通过和弦的列举，被反复灌输到读者的头脑之中。〔我无法理解这段引文最后两个词的含义。〕
+the idea of God’s presence in the completeness of the world is hammered into the reader’s brain as well by the anaphoric repetition of His name as by the enumeration of the chords [I fail to understand the last two words of this quotation].
+
+与此同时，中世纪音乐满足于柏拉图所确立的三个音程；中世纪有关宗教音乐的论述则坚持认为，这三个音程能够确保一种完整性的形象：宗教仪式中的“完整”音乐，与上帝及其创造物的完整性保持着和谐一致。在《剑桥歌集》（_Cambridge Songs_，10世纪）中，我们可以看到一首题为《毕达哥拉斯》（_De Pythagora_）的诗（第12首，斯特雷克尔〔Strecker〕编），其中将音乐的发现归功于一位希腊人：他听着铁匠铺里此起彼伏的锤击声，凭借心智的敏锐（_per acumen mentis_），察觉到重量不同的锤子会发出不同的声音（显然，这里将阿尔基塔斯〔Archytas〕的发现归到了毕达哥拉斯〔Pythagoras〕名下）：
+
+> “为了完善这门技艺，他创制了这三种协和音程：四度音程（diatesseron）、五度音程（diapente）、八度音程（diapason）；它们处于四元数之内，能够充分奏响和谐；……他还命令星辰的运行遵循四元数，并以自己的名字称之”
+
+<!-- 引文段落结束 -->
+
+（参见马尔提阿努斯·卡佩拉〔Martianus Capella〕关于 μὰ τὴν τετράδα（“以四元数起誓”，即完满理性之数）的论述；另参见第45首）；同一歌集中，第21首仅由一个散文句子构成：
+
+> “五度音程与四度音程这两种协和音程，无论是上行还是下行，都通过八度音程的调式，使声音获得和谐。”
+
+<!-- 引文段落结束 -->
+
+在德吉勒维尔（Deguileville）13世纪的法语诗歌《三重朝圣》（_Trois pèlerinages_，参见戈德弗鲁瓦〔Godefroy〕）中，我们读到：
+
+> “圣哉之歌（sanctus）常常被反复吟唱，虔诚地高声唱起，又低声唱下；音乐丝毫不曾被遗忘；其中既不缺少它的五度音程（diapanté）〔即适宜的、必需的音程〕，也不缺少它的八度音程（diapason），更不缺少那甜美的四度音程（diaptesseron）。”
+
+<!-- 引文段落结束 -->
+
+而在皮埃尔（Pierre）的《光之传奇》（_Roman de lumere_）中，上帝的完整性则通过祂在世界中精心安排的音乐和谐公开显现出来：
+
+> “上帝以八度音程实现和谐，又以四度音程实现和谐，上帝也以五度音程实现和谐，并以半音与全音使其臻于完满。”：
+
+<!-- 引文段落结束 -->
+
+上帝存在于世界完整性之中的观念，不仅通过上帝之名的首语重复（anaphora），也通过和弦的列举，被反复灌输到读者的头脑之中。〔我无法理解这段引文最后两个词的含义。〕
 
 Furthermore, the verse from the thirty-second Psalm: “Confitemini Domino in cithara: in psalteriis decem chordarum”, suggested the idea of a moral world of harmony and completeness. Thus we find the inference, applied to the psalterium decem chordarum, that, just as every string of the psaltery must be in place, so not a single law of the moral code (or of the decalogue) may be missing (this explains the title of Joachim del Fiore). In Alanus ab Insulis, “Distinctiones”, s.v. chorda (Migne, P.L. 210, 738) we find:
 
