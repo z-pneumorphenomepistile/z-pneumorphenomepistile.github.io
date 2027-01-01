@@ -307,45 +307,11 @@ In this connection we may note a passage which Diels, Elementum, p. 59 claims to
 
 <!-- 引文段落结束 -->
 
-Evidently we change here from Polyhymnia to Terpsichore: the harmony between the four elements is revealed by qualities which every two of them have in common (e.g. fire with earth etc.), and in this passage dancing is introduced. The Greek source is, in fact, Saint Basil (4th cent.) who, in his homilies on the Hexaemeron (Migne, Patr. Gr. 29, c. 89), states of the elements which dance together (συστοιχούντων) that their name στοιχεῖα is well chosen (στοιχεῖα is the Greek word for “elements” and “letters”; κατὰ στοιχεῖον, “in order, in step”; the poet Alcman speaks of girls dancing in order as ὁμοστοίχους). But, when faced with remnants of Greek thought, we should rather think of the words engendered by a sensuous picture than the reverse: as the Greeks heard the ἁρμονία in the universe, they saw the χορεία of elements. The Christians will replace the dances of the spheres by the dances of angels; and thus it was logical, especially in the case of the Greek Fathers, that ritual dances were introduced into the Church: the apocryphal Acta Johannis<a id="b01-c03-ref-17-1" href="#b01-c03-note-17" style="font-weight:700;text-decoration:none;">【17】</a> represent Christ, after the Last Supper, inviting the apostles to form a circle around him, joining hands; then he sings to them a hymn with lines such as
+Evidently we change here from Polyhymnia to Terpsichore: the harmony between the four elements is revealed by qualities which every two of them have in common (e.g. fire with earth etc.), and in this passage dancing is introduced. The Greek source is, in fact, Saint Basil (4th cent.) who, in his homilies on the Hexaemeron (Migne, Patr. Gr. 29, c. 89), states of the elements which dance together (συστοιχούντων) that their name στοιχεῖα is well chosen (στοιχεῖα is the Greek word for “elements” and “letters”; κατὰ στοιχεῖον, “in order, in step”; the poet Alcman speaks of girls dancing in order as ὁμοστοίχους). But, when faced with remnants of Greek thought, we should rather think of the words engendered by a sensuous picture than the reverse: as the Greeks heard the ἁρμονία in the universe, they saw the χορεία of elements. The Christians will replace the dances of the spheres by the dances of angels; and thus it was logical, especially in the case of the Greek Fathers, that ritual dances were introduced into the Church: the apocryphal Acta Johannis<a id="b01-c03-ref-17-1" href="#b01-c03-note-17" style="font-weight:700;text-decoration:none;">【17】</a> represent Christ, after the Last Supper, inviting the apostles to form a circle around him, joining hands; then he sings to them a hymn with lines such as “Grace leads the chorus ... I will play the flute [the pagan instrument!]<a id="b01-c03-ref-18-1" href="#b01-c03-note-18" style="font-weight:700;text-decoration:none;">【18】</a>, dance ye all!” <a id="b01-c03-ref-19-1" href="#b01-c03-note-19" style="font-weight:700;text-decoration:none;">【19】</a> Saint Basil writes: “Quid itaque beatius esse poterit quam in terra tripudium angelorum imitari”; 
+Clement of Alexandria: “Idcirco et caput et manus in coelum extendimus et pedes excitamus in ultima acclamatione orationis”; and Saint Paulinus, likewise:  “Ferte Deo, pueri, laudem; pia solvite vota,<br />et pariter castis date festa choreis” (though Saint Augustine castigated the liturgic dances of the neophytes for their pagan implications). Thus the dance, in the oldest Church, was a means of proclaiming, by imitation, the harmony of the world: had not David sung and danced in praise of God?
 
-> “Grace leads the chorus ... I will play the flute [the pagan instrument!]<a id="b01-c03-ref-18-1" href="#b01-c03-note-18" style="font-weight:700;text-decoration:none;">【18】</a>, dance ye all!”
 
-<!-- 引文段落结束 -->
-
-<a id="b01-c03-ref-19-1" href="#b01-c03-note-19" style="font-weight:700;text-decoration:none;">【19】</a> Saint Basil writes:
-
-> “Quid itaque beatius esse poterit quam in terra tripudium angelorum imitari”;
-
-<!-- 引文段落结束 -->
-
-Clement of Alexandria:
-
-> “Idcirco et caput et manus in coelum extendimus et pedes excitamus in ultima acclamatione orationis”;
-
-<!-- 引文段落结束 -->
-
-and Saint Paulinus, likewise:
-
-> “Ferte Deo, pueri, laudem; pia solvite vota,<br />et pariter castis date festa choreis”
-
-<!-- 引文段落结束 -->
-
-(though Saint Augustine castigated the liturgic dances of the neophytes for their pagan implications). Thus the dance, in the oldest Church, was a means of proclaiming, by imitation, the harmony of the world: had not David sung and danced in praise of God?
-
-这里显然已从波吕许谟尼亚（Polyhymnia）转向忒耳普西科瑞（Terpsichore）：四元素之间的和谐，由任意两者共有的性质显现出来（如火与土等等），而这段文字引入了舞蹈。其希腊来源实为圣巴西尔（Saint Basil，四世纪）；他在《六日创世记讲道集》（Hexaemeron；Migne, Patr. Gr. 29, c. 89）中谈到一同起舞的元素（συστοιχούντων），称其名称 στοιχεῖα 取得恰当——《στοιχεῖα》在希腊语中兼指“元素”与“字母”，κατὰ στοιχεῖον 意为“依次、按步伐”；诗人阿尔克曼（Aleman）曾把依序起舞的少女称为［希腊原字形待校］。不过，面对希腊思想的遗存，我们更应设想：是先有感官图景，才生出词语，而非相反；希腊人既在宇宙中听见 ἁρμονία（和谐），便看见元素的 χορεία（舞蹈）。基督徒随后以天使之舞取代天球之舞；因此，尤其在希腊教父那里，把礼仪舞蹈引入教会乃是合乎逻辑的：伪经《约翰行传》（Acta Johannis）<a id="b01-c03-ref-17-2" href="#b01-c03-note-17" style="font-weight:700;text-decoration:none;">【17】</a>写基督在最后的晚餐之后，请使徒们手牵手围成一圈，接着向他们唱道：
-
-> “恩典引领歌舞队……我要吹奏笛子［异教的乐器！］<a id="b01-c03-ref-18-2" href="#b01-c03-note-18" style="font-weight:700;text-decoration:none;">【18】</a>，你们众人且跳舞！”
-
-<!-- 引文段落结束 -->
-
-<a id="b01-c03-ref-19-2" href="#b01-c03-note-19" style="font-weight:700;text-decoration:none;">【19】</a>圣巴西尔（Saint Basil）写道：“还有什么比在尘世模仿天使的欢舞更有福呢？”亚历山大里亚的克莱门特（Clement of Alexandria）说：“因此我们向上天举起头和手，在祈祷最后的欢呼中奋起双足。”圣保利努斯（Saint Paulinus）同样说：
-
-> “孩子们，向上帝献上赞美；虔敬地还愿，<br />并一同以纯洁的歌舞庆祝节日。”
-
-<!-- 引文段落结束 -->
-
-尽管圣奥古斯丁（Saint Augustine）曾因新受洗者的礼仪舞蹈带有异教意味而加以斥责。由此可见，最古老的教会中，舞蹈是凭模仿宣告世界和谐的一种方式：大卫不也曾为赞美上帝而歌唱起舞吗？
+这里显然已从波吕许谟尼亚（Polyhymnia）转向忒耳普西科瑞（Terpsichore）：四元素之间的和谐，由任意两者共有的性质显现出来（如火与土等等），而这段文字引入了舞蹈。其希腊来源实为圣巴西尔（Saint Basil，四世纪）；他在《六日创世记讲道集》（Hexaemeron；Migne, Patr. Gr. 29, c. 89）中谈到一同起舞的元素（συστοιχούντων），称其名称 στοιχεῖα 取得恰当——《στοιχεῖα》在希腊语中兼指“元素”与“字母”，κατὰ στοιχεῖον 意为“依次、按步伐”；诗人阿尔克曼（Aleman）曾把依序起舞的少女称为［希腊原字形待校］。不过，面对希腊思想的遗存，我们更应设想：是先有感官图景，才生出词语，而非相反；希腊人既在宇宙中听见 ἁρμονία（和谐），便看见元素的 χορεία（舞蹈）。基督徒随后以天使之舞取代天球之舞；因此，尤其在希腊教父那里，把礼仪舞蹈引入教会乃是合乎逻辑的：伪经《约翰行传》（Acta Johannis）<a id="b01-c03-ref-17-2" href="#b01-c03-note-17" style="font-weight:700;text-decoration:none;">【17】</a>写基督在最后的晚餐之后，请使徒们手牵手围成一圈，接着向他们唱道： “恩典引领歌舞队……我要吹奏笛子［异教的乐器！］<a id="b01-c03-ref-18-2" href="#b01-c03-note-18" style="font-weight:700;text-decoration:none;">【18】</a>，你们众人且跳舞！”<a id="b01-c03-ref-19-2" href="#b01-c03-note-19" style="font-weight:700;text-decoration:none;">【19】</a>圣巴西尔（Saint Basil）写道：“还有什么比在尘世模仿天使的欢舞更有福呢？”亚历山大里亚的克莱门特（Clement of Alexandria）说：“因此我们向上天举起头和手，在祈祷最后的欢呼中奋起双足。”圣保利努斯（Saint Paulinus）同样说： “孩子们，向上帝献上赞美；虔敬地还愿，/并一同以纯洁的歌舞庆祝节日。”尽管圣奥古斯丁（Saint Augustine）曾因新受洗者的礼仪舞蹈带有异教意味而加以斥责。由此可见，最古老的教会中，舞蹈是凭模仿宣告世界和谐的一种方式：大卫不也曾为赞美上帝而歌唱起舞吗？
 
 The feeling of World Harmony is conceived quite differently with Saint Augustine: whereas it is the practise of Ambrose to show the ordered richness and plenitude of the world, and his choirs are the polyphonic responses of a spatially immense universe filled with Grace, with Augustine the emphasis is on the monodie, on the one pervading order of the richness as it reveals itself in the linear succession of time. Borrowing the laws of numbers (numeri)<a id="b01-c03-ref-20-1" href="#b01-c03-note-20" style="font-weight:700;text-decoration:none;">【20】</a> from the Pythagoreans, he, experienced as he was in the succession of civilizations which he himself had seen rise and fall, thought in terms of a creation created in a certain time and developing in time: his creation has a beginning, a middle and an end, it moves on the line of history. Who thinks of time thinks of memory, as we see it again in Bergson; over a millennium before Bergson had given his explanation of the durée intérieure<a id="b01-c03-ref-21-1" href="#b01-c03-note-21" style="font-weight:700;text-decoration:none;">【21】</a> which can be grasped as a whole only by the simile of a poem, Augustine showed the part played by memory in the rhythm or musical apperception of the unit of a poetic line: his example is the characteristic Ambrosian line Deus creator omnium with its indication of space and world-wideness; sensitive as he is to succession in time, he shows how the understanding of the line is conditioned by memory (since the syllables in the moment are still retained by memory after they have ceased to sound). The laws of numbers are important to Augustine because only by their objective, mathematical certainty can we demonstrate the certainty of God—and by applying the numbers to a stretch of time he succeeds in making man conscious of himself as a being living in time. Man can find only in himself the numeri testifying to the existence of God. Music (and metrical poetry)<a id="b01-c03-ref-22-1" href="#b01-c03-note-22" style="font-weight:700;text-decoration:none;">【22】</a> is based on numbers and develops in time: how could music not bear witness of God?<a id="b01-c03-ref-23-1" href="#b01-c03-note-23" style="font-weight:700;text-decoration:none;">【23】</a>In one of his letters (Migne, 33, 527) Augustine speaks of World Harmony, of the universi saeculi pulchritudo, the magnum carmen creatoris et moderatoris, as conceived in terms of time: it is a hymn scanned by God, since God allots the convenient things to the convenient time: no wonder that he expresses the continuous “moderations” or interventions of God by a series of verbs, the “Zeitwörter” par excellence:
 
@@ -434,6 +400,10 @@ Different from Ambrose with his world choirs, Augustine forges the human soul to
 If, indeed, we think now of our problem of historical semantics: “World Harmony > Stimmung”, we discover that Ambrose has done relatively more for the concept of World Harmony, Augustine for that of Stimmung—but without the former the latter is unthinkable. The dualism suggested by my title reflects indeed a historical and cultural succession: the (ancient) fullness of the world had to be present to the human soul before it could proceed toward its unification: a unification of richness, not of poverty. The spatial cum- had to be visualized before the perfective cum- could be conceived. On the other hand, Stimmung, with its stress on innerworldliness, has derived the most from Augustine; and the world-harmonic overtones, still present at the time of Luther, will fade out in modern times in German: it is no chance that the eighteenth century, when German Stimmung was lexicologically constituted, was among other things the period of a pietism of the schöne Seele which ultimately harks back to Augustinianism. Nor is the Ambrosian world harmony dead today: if the man of the nineteenth century leaves behind the cell of his Stimmung, he may perhaps see a Stimmung on the top of a mountain, at a seashore, or when he bathes in the waves of music (in Wagner), only the immediate life around him, his environment, has become unpoetic; it is only ambiente, a milieu, an Umwelt, spatial, yes, but narrow and not pervaded by the Idea of God; this is the situation which I studied in my parallel work, MA.
 
 确实，现在若从历史语义学的问题“世界和谐＞Stimmung”来思考，便会发现：安布罗斯（Ambrose）相对更多贡献于世界和谐概念，奥古斯丁（Augustine）更多贡献于 Stimmung 概念——但没有前者，后者不可想象。标题所提示的二元性，实际上反映一种历史与文化的递嬗：古代的丰富世界必须先呈现在人的灵魂面前，灵魂才能走向统一；这是丰富的统一，而非贫乏的统一。空间性的 cum- 必须先被看见，完成性的 cum- 才可能被构想。另一方面，Stimmung 侧重内在世界性，从奥古斯丁（Augustine）处所得最多；直至路德（Luther）时代仍存在的世界和谐泛音，在近代德语中逐渐消逝。十八世纪德语 Stimmung 在词汇学上定型，同时也是“美丽灵魂”（schöne Seele）的虔敬主义时代；这种虔敬主义最终上溯至奥古斯丁主义，并非偶然。安布罗斯式的世界和谐今天也未死亡：十九世纪的人若离开自己 Stimmung 的净室，也许会在山顶、海滨，或沐浴于瓦格纳（Wagner）的音乐波涛时看见一种 Stimmung；只是他周遭的直接生活、他的环境已变得非诗性，仅是 ambiente、milieu、Umwelt，虽有空间性，却狭窄，且不再渗透上帝的理念。这正是我在平行研究 MA 中考察的情境。
+
+
+
+
 
 ---
 
